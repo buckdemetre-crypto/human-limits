@@ -39,7 +39,7 @@ jobs:
             for f in $(ls -d youtube/batches/*/ 2>/dev/null | sort -r); do
               d=$(basename "$f"); [ -f "$f/story.json" ] || continue
               grep -q '"uploaded": true' "$f/state.json" 2>/dev/null && continue
-              [ -f "$f/ready" ] && [ -z "$YT_REFRESH_TOKEN" ] && continue
+              [ -f "$f/released" ] && [ -z "$YT_REFRESH_TOKEN" ] && continue
               D=$d; break
             done
           fi
@@ -102,17 +102,24 @@ jobs:
             work/*_sheet.jpg
             work/*_narration.wav
             work/post_text.txt
-      - name: Upload to YouTube
+      - name: Upload to YouTube (only if this repo has the YouTube keys)
         if: steps.gate.outputs.go == 'yes' && steps.gate.outputs.upload == 'yes'
         run: |
           echo "STEP=upload" >> $GITHUB_ENV
           python youtube/pipeline/upload.py
+      - name: Hand the videos to human-limits-uploader (it has the YouTube keys)
+        if: steps.gate.outputs.go == 'yes' && steps.gate.outputs.upload != 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "STEP=release" >> $GITHUB_ENV
+          python youtube/pipeline/release.py
       - name: Update the hub
         if: steps.gate.outputs.go == 'yes'
         run: |
           echo "STEP=hub" >> $GITHUB_ENV
           if [ "${{ steps.gate.outputs.upload }}" = yes ]; then youtube/pipeline/commit.sh ok
-          else touch "youtube/batches/$BATCH_DATE/ready"; youtube/pipeline/commit.sh ready; fi
+          else touch "youtube/batches/$BATCH_DATE/released"; youtube/pipeline/commit.sh released; fi
       - name: Alert in the hub
         if: failure() && steps.gate.outputs.go == 'yes'
         run: youtube/pipeline/commit.sh fail "${STEP:-setup}" "$RUN_URL"
