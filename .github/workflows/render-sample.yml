@@ -1,0 +1,55 @@
+name: Render sample (compare renderers)
+# Voices youtube/samples/<name>/story.json (part 1 only) with the real voice, renders it with both the old
+# PIL renderer and the HyperFrames renderer (hf.py, free local CLI), and keeps both as a run artifact.
+# Never uploads anything.
+on:
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "Folder under youtube/samples"
+        default: "hf-demo"
+  push:
+    branches: [main]
+    paths: ["youtube/samples/**/story.json"]
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      WORK: ${{ github.workspace }}/work
+      HF_HUB_DISABLE_XET: "1"
+      HYPERFRAMES_NO_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip, cache-dependency-path: youtube/requirements.txt }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-models-v1 }
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q -r youtube/requirements.txt
+          curl -sSL -o "youtube/assets/Montserrat[wght].ttf" "https://github.com/JulietaUla/Montserrat/raw/master/fonts/variable/Montserrat%5Bwght%5D.ttf" || true
+          npx --yes hyperframes@0.10.25 browser ensure || true
+      - name: Voice
+        run: |
+          mkdir -p "$WORK"; cp "youtube/samples/${{ inputs.sample || 'hf-demo' }}/story.json" "$WORK/story.json"
+          python youtube/pipeline/voice.py
+      - name: Render (old)
+        run: |
+          python youtube/pipeline/render.py 1 && mv "$WORK/Part1.mp4" "$WORK/old_Part1.mp4"
+      - name: Render (HyperFrames)
+        run: |
+          python youtube/pipeline/hf.py 1 && mv "$WORK/Part1.mp4" "$WORK/hyperframes_Part1.mp4"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sample
+          retention-days: 7
+          path: |
+            work/*_Part1.mp4
+            work/Part1_narration.wav

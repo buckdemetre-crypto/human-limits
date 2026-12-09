@@ -617,7 +617,7 @@ def _grain():
 GRAIN = _grain()
 
 
-def cross_section(scene, p, t, seed):
+def cross_section(scene, p, t, seed, marker=True, info=None):
     """Cut-away diagram: surface and sky on top, a shaft or water column going down, a dashed depth line
     and a glowing marker that descends with the narration (the early videos' signature shot)."""
     rng = np.random.default_rng(seed)
@@ -649,6 +649,8 @@ def cross_section(scene, p, t, seed):
         if abs(x - cx) > 220: d.ellipse([x, top - 28, x + 70, top + 4], fill=(56, 74, 52, 255))
     # dashed depth line with ticks
     lx = cx + 10
+    if info is not None: info.update(x=lx, top=top, bottom=H - 120, water=water)
+    if not marker: return img
     for y in range(top, H - 40, 36): d.line([(lx, y), (lx, y + 18)], fill=(255, 255, 255, 200), width=4)
     my = top + (H - top - 120) * ease(min(1, p * 1.1))
     img.alpha_composite(glow(160, (255, 230, 150), 255), (int(lx - 80), int(my - 80)))
@@ -658,6 +660,21 @@ def cross_section(scene, p, t, seed):
             by = my - ((t * 120 + k * 60) % 400); bx = lx + 18 * math.sin(t * 2 + k)
             d.ellipse([bx - 5, by - 5, bx + 5, by + 5], outline=(220, 240, 255, 180), width=2)
     return img
+
+
+def mix_audio(n, tmp, total):
+    """Voice + synthesized music bed, mixed as approved, muxed onto the silent video tmp."""
+    import soundfile as sf
+    mus = WORK / f"Part{n}_music.wav"; sf.write(mus, music.make(total + 3, seed=n), music.SR)
+    out_tmp = WORK / f"Part{n}.tmp.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(WORK / f"Part{n}_narration.wav"), "-i", str(mus), "-filter_complex",
+                    f"[1:a]apad,atrim=0:{total:.3f},asplit=2[v][key];"
+                    "[2:a]highpass=f=60,equalizer=f=250:t=q:w=0.7:g=-6,equalizer=f=500:t=q:w=0.7:g=-6,equalizer=f=1000:t=q:w=0.7:g=-6,"
+                    "equalizer=f=2200:t=q:w=0.7:g=-6,lowpass=f=4000,volume=0.58[m];"
+                    "[m][key]sidechaincompress=threshold=0.02:ratio=3:attack=15:release=600[md];"
+                    f"[v][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5,atrim=0:{total:.3f}[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", str(out_tmp)], check=True)
+    return out_tmp
 
 
 def render_part(n):
@@ -741,17 +758,7 @@ def render_part(n):
         cols = 6; rows = math.ceil(len(sheet) / cols); cs = Image.new("RGB", (270 * cols, 480 * rows))
         for i, s in enumerate(sheet): cs.paste(s, (i % cols * 270, i // cols * 480))
         cs.save(WORK / f"Part{n}_sheet.jpg", quality=80)
-    # audio: voice + music bed, mixed as approved
-    import soundfile as sf
-    mus = WORK / f"Part{n}_music.wav"; sf.write(mus, music.make(total + 3, seed=n), music.SR)
-    out_tmp = WORK / f"Part{n}.tmp.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(WORK / f"Part{n}_narration.wav"), "-i", str(mus), "-filter_complex",
-                    f"[1:a]apad,atrim=0:{total:.3f},asplit=2[v][key];"
-                    "[2:a]highpass=f=60,equalizer=f=250:t=q:w=0.7:g=-6,equalizer=f=500:t=q:w=0.7:g=-6,equalizer=f=1000:t=q:w=0.7:g=-6,"
-                    "equalizer=f=2200:t=q:w=0.7:g=-6,lowpass=f=4000,volume=0.58[m];"
-                    "[m][key]sidechaincompress=threshold=0.02:ratio=3:attack=15:release=600[md];"
-                    f"[v][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5,atrim=0:{total:.3f}[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", str(out_tmp)], check=True)
+    out_tmp = mix_audio(n, tmp, total)
     out = WORK / f"Part{n}.mp4"; out_tmp.rename(out); tmp.unlink()
     mb = out.stat().st_size / 1e6
     print(f"Part{n}.mp4 {total:.1f}s {mb:.1f} MB")

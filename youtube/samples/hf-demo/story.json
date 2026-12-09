@@ -1,0 +1,23 @@
+{"story": "Dave Shaw, Bushman's Hole (2004) - render sample", "summary": "Sample only, never uploaded: compares the HyperFrames renderer with the old one.", "date": "sample",
+ "sources": ["https://en.wikipedia.org/wiki/David_Shaw_(diver)", "https://en.wikipedia.org/wiki/Bushman%27s_Hole"], "check": ["Sample only"],
+ "parts": [{"part": 1, "summary": "Shaw reaches the bottom of Bushman's Hole and finds Deon Dreyer.", "titles": ["Sample"], "description": "", "hashtags": ["survival"],
+  "beats": [
+   {"text": "In October 2004, Dave Shaw sank deeper into a flooded cave than almost anyone alive.", "spoken": "In October two thousand four, Dave Shaw sank deeper into a flooded cave than almost anyone alive.", "reveal": false,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "cross_section", "shot": "close", "stamp": "Bushman's Hole, Oct 28 2004"}, "hud": {"label": "DEPTH", "value": 0, "unit": "FT", "sub": "Northern Cape, South Africa"}},
+   {"text": "Shaw was an airline pilot from Australia. Cave diving was what he did on his days off.", "spoken": "Shaw was an airline pilot from Australia. Cave diving was what he did on his days off.", "reveal": false,
+    "scene": {"setting": "desert", "time": "dusk", "weather": "dust", "subject": "figure", "shot": "wide", "stamp": ""}, "hud": {"label": "DEPTH", "value": 0, "unit": "FT", "sub": "Northern Cape, South Africa"}},
+   {"text": "Bushman's Hole is a sinkhole in the Kalahari. Its water drops almost three hundred meters straight down.", "spoken": "Bushman's Hole is a sinkhole in the Kalahari. Its water drops almost three hundred meters, straight down.", "reveal": false,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "gauge", "shot": "close", "stamp": ""}, "hud": {"label": "DEPTH", "value": 300, "unit": "FT", "sub": "= 91 m"}, "tag": "DEPTH RECORD ATTEMPT"},
+   {"text": "He breathed from a rebreather, a machine that recycles every breath, and kept sinking.", "spoken": "He breathed from a rebreather, a machine that recycles every breath... and kept sinking.", "reveal": false,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "cross_section", "shot": "close", "stamp": ""}, "hud": {"label": "DEPTH", "value": 600, "unit": "FT", "sub": "= 183 m"}},
+   {"text": "At two hundred seventy meters, his light hit the bottom.", "spoken": "At two hundred seventy meters, his light hit the bottom.", "reveal": false,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "lamp_face", "shot": "close", "stamp": ""}, "hud": {"label": "DEPTH", "value": 886, "unit": "FT", "sub": "= 270 m"}},
+   {"text": "And something lying on it.", "spoken": "And something... lying on it.", "reveal": true,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "lamp_face", "shot": "close", "stamp": ""}, "hud": {"label": "DEPTH", "value": 886, "unit": "FT", "sub": "= 270 m"}},
+   {"text": "It was Deon Dreyer, a twenty-year-old diver who had vanished here ten years earlier.", "spoken": "It was Dee-on Dray-er, a twenty-year-old diver who had vanished here ten years earlier.", "reveal": false,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "calendar", "shot": "close", "stamp": "Dec 17 1994"}, "hud": {"label": "DEPTH", "value": 886, "unit": "FT", "sub": "= 270 m"}, "tag": "MISSING SINCE 1994"},
+   {"text": "Shaw tied a line to him. But at that depth, he couldn't bring him up.", "spoken": "Shaw tied a line to him. But at that depth, he couldn't bring him up.", "reveal": false,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "rope_hands", "shot": "close", "stamp": ""}, "hud": {"label": "DEPTH", "value": 886, "unit": "FT", "sub": "= 270 m"}},
+   {"text": "So in January 2005, he went back down for him. And his helmet camera recorded everything.", "spoken": "So in January two thousand five, he went back down for him. And his helmet camera... recorded everything.", "reveal": true,
+    "scene": {"setting": "cave", "time": "night", "weather": "bubbles", "subject": "cross_section", "shot": "close", "stamp": "Jan 8 2005"}, "hud": {"label": "DEPTH", "value": 886, "unit": "FT", "sub": "= 270 m"}}
+  ]}]}
