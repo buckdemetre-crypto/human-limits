@@ -32,6 +32,8 @@ jobs:
       - name: Install
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q "numpy<2" cython setuptools wheel
+          pip install -q --no-build-isolation pkuseg   # its sdist needs numpy at build time
           pip install -q -r youtube/requirements.txt
           curl -sSL -o "youtube/assets/Montserrat[wght].ttf" "https://github.com/JulietaUla/Montserrat/raw/master/fonts/variable/Montserrat%5Bwght%5D.ttf" || true
           npx --yes hyperframes@0.10.25 browser ensure || true
