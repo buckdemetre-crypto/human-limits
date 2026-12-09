@@ -1,0 +1,16 @@
+{
+ "alert": {
+  "t": 1796815654535,
+  "text": "Dec 9 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why.",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/actions/runs/48291556925"
+ },
+ "status": "Pipeline failed",
+ "events": [
+  {
+   "t": 1796815654535,
+   "text": "⚠ Dec 9 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why. https://github.com/buckdemetre-crypto/human-limits/actions/runs/48291556925"
+  }
+ ],
+ "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
+ "updatedAt": "2026-12-09T11:27:34Z"
+}
