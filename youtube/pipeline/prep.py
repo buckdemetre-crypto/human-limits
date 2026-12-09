@@ -6,7 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATE = os.environ["BATCH_DATE"]
 WORK = pathlib.Path(os.environ.get("WORK", "work")); WORK.mkdir(parents=True, exist_ok=True)
 SETTINGS = ["mountain", "ocean", "jungle", "cave", "space", "arctic", "desert", "mine", "sky", "city"]
-SUBJECTS = ["figure", "two_figures", "group", "raft", "boat", "plane", "capsule", "lamp_face", "gauge", "calendar", "map", "rope_hands", "radio"]
+SUBJECTS = ["figure", "two_figures", "group", "raft", "boat", "plane", "capsule", "lamp_face", "gauge", "calendar", "map", "rope_hands", "radio", "cross_section"]
 
 src = ROOT / "batches" / DATE / "story.json"
 if not src.exists():
@@ -21,6 +21,12 @@ for p in s["parts"]:
         sc = b.setdefault("scene", {})
         if sc.get("setting") not in SETTINGS: sc["setting"] = "mountain"
         if sc.get("subject") not in SUBJECTS: sc["subject"] = "figure"
+        h = b.get("hud")
+        try:
+            h["value"] = float(str(h["value"]).replace(",", "")); h["label"] = str(h.get("label", ""))[:14]
+        except Exception:
+            b.pop("hud", None)
+        if b.get("tag"): b["tag"] = str(b["tag"])[:30]
 (WORK / "story.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
 
 lines = [f"STORY: {s['story']}", ""]

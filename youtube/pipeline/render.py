@@ -41,7 +41,7 @@ SKY = {  # top, bottom
     "dusk": ((14, 22, 48), (92, 104, 140)),
     "day": ((40, 66, 104), (150, 172, 198)),
 }
-JACKETS = [(214, 92, 52), (232, 196, 64), (70, 150, 210), (190, 60, 70), (120, 170, 110)]
+JACKETS = [(196, 104, 64), (206, 178, 84), (84, 132, 176), (170, 76, 80), (112, 146, 108)]  # muted, documentary
 
 
 def ease(p):
@@ -376,6 +376,8 @@ def closeup(kind, scene, p, t, rng_seed):
         dm = ImageDraw.Draw(m); dm.ellipse([ex - pr, ey - pr, ex + pr, ey + pr], outline=(255, 120, 90, 255), width=6)
         mask = Image.new("L", m.size, 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, 900, 1100], 40, fill=255)
         img.paste(m, (cx - 450, cy - 560), mask)
+    elif kind == "cross_section":
+        img.alpha_composite(cross_section(scene, p, t, rng_seed))
     elif kind in ("lamp_face", "rope_hands", "radio"):
         if kind == "lamp_face":
             pr = person(JACKETS[0], "stand", lamp=True, scale=2.6)
@@ -409,7 +411,7 @@ class Shot:
         rng = np.random.default_rng(seed)
         self.rng_seed = seed
         self.layers = layers_for(scene, rng)
-        self.close = scene.get("subject") in ("lamp_face", "gauge", "calendar", "map", "rope_hands", "radio")
+        self.close = scene.get("subject") in ("lamp_face", "gauge", "calendar", "map", "rope_hands", "radio", "cross_section")
         shot = scene.get("shot", "medium")
         if variant: shot = {"wide": "medium", "medium": "close", "close": "medium"}.get(shot, "medium")
         self.zoom = {"wide": (1.0, 1.06), "medium": (1.08, 1.16), "close": (1.18, 1.3)}.get(shot, (1.05, 1.12))
@@ -425,7 +427,7 @@ class Shot:
             if self.layers: self.layers = [(L.filter(ImageFilter.GaussianBlur(10)), dp) for L, dp in self.layers]
         self.weather = scene.get("weather", "clear")
         if scene.get("setting") == "space": self.weather = "stars"
-        n = {"snow": 220, "rain": 260, "dust": 120, "bubbles": 70, "stars": 0, "clear": 50}.get(self.weather, 50)
+        n = {"snow": 220, "rain": 260, "dust": 90, "bubbles": 70, "stars": 0, "clear": 18}.get(self.weather, 18)
         self.parts = rng.uniform(0, 1, (n, 4))
         self.stamp = (scene.get("stamp") or "").strip() if not variant else ""
 
@@ -466,7 +468,7 @@ class Shot:
                 d.ellipse([x * W - r, yy * H - r, x * W + r, yy * H + r], outline=(200, 230, 255, 140), width=2)
             else:  # drifting dust motes
                 yy = (y + t * .01 * (v - .5)) % 1; xx = (x + t * .012 * (s + .2)) % 1; r = 1.5 + s * 2.5
-                d.ellipse([xx * W - r, yy * H - r, xx * W + r, yy * H + r], fill=(230, 230, 240, int(60 + 80 * v)))
+                d.ellipse([xx * W - r, yy * H - r, xx * W + r, yy * H + r], fill=(230, 230, 240, int(30 + 50 * v)))
         return canvas
 
 
@@ -507,21 +509,27 @@ KEY = re.compile(r"\d|^[A-Z][a-z]+$")
 
 
 def caption_img(words):
-    f = font(78)
+    f = font(92)
     hi = [bool(KEY.search(w.strip(".,!?;:\"'"))) and i > 0 or bool(re.search(r"\d", w)) for i, w in enumerate(words)]
     if not any(hi): hi[max(range(len(words)), key=lambda i: len(words[i]))] = True
     lines, cur = [], []
     for w, h in zip(words, hi):
         test = " ".join(x for x, _ in cur + [(w, h)])
-        if cur and f.getlength(test.upper()) > 820: lines.append(cur); cur = []
+        if cur and f.getlength(test.upper()) > 880: lines.append(cur); cur = []
         cur.append((w, h))
     lines.append(cur)
-    img = Image.new("RGBA", (900, 110 * len(lines) + 40)); d = ImageDraw.Draw(img)
+    img = Image.new("RGBA", (960, 116 * len(lines) + 60)); d = ImageDraw.Draw(img)
+    sh = Image.new("RGBA", img.size); ds = ImageDraw.Draw(sh)
     for li, line in enumerate(lines):
-        total = f.getlength(" ".join(w for w, _ in line).upper()); x = 450 - total / 2; y = 20 + li * 110
+        total = f.getlength(" ".join(w for w, _ in line).upper()); x = 480 - total / 2; y = 30 + li * 116
+        for w, _ in line:
+            ds.text((x + 4, y + 8), w.upper(), font=f, fill=(0, 0, 0, 230)); x += f.getlength(w.upper() + " ")
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
+    for li, line in enumerate(lines):
+        total = f.getlength(" ".join(w for w, _ in line).upper()); x = 480 - total / 2; y = 30 + li * 116
         for w, h in line:
             s = w.upper()
-            d.text((x, y), s, font=f, fill=(255, 214, 64) if h else (255, 255, 255), stroke_width=7, stroke_fill=(0, 0, 0))
+            d.text((x, y), s, font=f, fill=(255, 214, 64) if h else (255, 255, 255), stroke_width=3, stroke_fill=(10, 10, 14))
             x += f.getlength(s + " ")
     return img
 
@@ -539,6 +547,116 @@ def end_card(t):
     a = min(1, t / .3)
     d.text((W // 2, int(H * .38)), "HUMAN LIMITS", font=font(110), fill=(255, 255, 255, int(255 * a)), anchor="mm")
     d.text((W // 2, int(H * .38) + 110), "True stories. Follow for more.", font=font(46), fill=(200, 210, 228, int(255 * a)), anchor="mm")
+    return img
+
+
+def mono(size):
+    for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",):
+        if os.path.exists(f): return ImageFont.truetype(f, size)
+    return font(size)
+
+
+def part_badge(n):
+    f = mono(30); txt = f"PART {n} / 3"
+    img = Image.new("RGBA", (int(f.getlength(txt)) + 40, 56)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([1, 1, img.width - 2, 54], 10, fill=(8, 10, 16, 170), outline=(255, 205, 64, 255), width=3)
+    d.text((20, 10), txt, font=f, fill=(255, 220, 110))
+    return img
+
+
+_HUD = {}
+
+
+def hud_panel(h, start, dt_):
+    """Glassy data panel: LABEL / big number counting up / sub line (e.g. DEPTH 886 FT = 270 M)."""
+    v = h.get("value")
+    if isinstance(v, (int, float)) and start is not None:
+        k = ease(min(1, dt_ / 1.4)); cur = start + (v - start) * k
+        val = f"{cur:,.0f}" if abs(v) >= 10 or float(v).is_integer() else f"{cur:.1f}"
+    else:
+        val = str(v if v is not None else "")
+    key = (h.get("label"), val, h.get("unit"), h.get("sub"))
+    if key in _HUD: return _HUD[key]
+    fl, fv, fs = mono(26), font(84), mono(26)
+    unit = (" " + h["unit"]) if h.get("unit") else ""
+    w = int(max(fl.getlength(str(h.get("label", "")).upper()), fv.getlength(val) + font(48).getlength(unit), fs.getlength(str(h.get("sub", ""))))) + 56
+    img = Image.new("RGBA", (w, 190 if h.get("sub") else 150)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([1, 1, w - 2, img.height - 2], 14, fill=(10, 16, 28, 175), outline=(140, 190, 255, 110), width=2)
+    d.text((26, 16), str(h.get("label", "")).upper(), font=fl, fill=(150, 196, 255))
+    d.text((24, 44), val, font=fv, fill=(255, 255, 255))
+    if unit: d.text((30 + fv.getlength(val), 74), unit.strip(), font=font(48), fill=(255, 255, 255))
+    if h.get("sub"): d.text((26, 146), str(h["sub"]), font=fs, fill=(190, 200, 215))
+    if len(_HUD) > 400: _HUD.clear()
+    _HUD[key] = img
+    return img
+
+
+_TAG = {}
+
+
+def tag_img(txt):
+    if txt in _TAG: return _TAG[txt]
+    f = mono(30); txt2 = txt.upper()[:40]
+    img = Image.new("RGBA", (int(f.getlength(txt2)) + 36, 54)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, img.width - 1, 53], 6, fill=(255, 196, 40, 235))
+    d.text((18, 10), txt2, font=f, fill=(14, 14, 18))
+    _TAG[txt] = img
+    return img
+
+
+def _grain():
+    rng = np.random.default_rng(3); out = []
+    for _ in range(6):
+        g = rng.normal(0, 1, (H // 2, W // 2))
+        a = np.zeros((H // 2, W // 2, 4), np.uint8)
+        a[..., :3] = np.where(g[..., None] > 0, 255, 0); a[..., 3] = np.clip(np.abs(g) * 9, 0, 22).astype(np.uint8)
+        out.append(Image.fromarray(a).resize((W, H), Image.NEAREST))
+    return out
+
+
+GRAIN = _grain()
+
+
+def cross_section(scene, p, t, seed):
+    """Cut-away diagram: surface and sky on top, a shaft or water column going down, a dashed depth line
+    and a glowing marker that descends with the narration (the early videos' signature shot)."""
+    rng = np.random.default_rng(seed)
+    st = scene.get("setting", "cave")
+    img = gradient(W, H, (18, 24, 38), (6, 8, 14)); d = ImageDraw.Draw(img)
+    top = int(H * .30)
+    sky = gradient(W, top, (70, 92, 124), (190, 160, 130)); img.alpha_composite(sky, (0, 0))
+    ground = Image.new("RGBA", (W, H - top), (78, 66, 56, 255))
+    ground = textured(ground, rng, 22); img.alpha_composite(ground, (0, top))
+    d = ImageDraw.Draw(img)
+    for _ in range(14):  # strata lines
+        y = top + rng.uniform(30, H - top); d.line([(0, y), (W, y + rng.uniform(-30, 30))], fill=(60, 50, 42, 120), width=3)
+    cx = W / 2 + rng.uniform(-60, 60); pts_l, pts_r = [], []
+    for k in range(13):
+        y = top - 6 + k * (H - top) / 12
+        wdt = 120 + 160 * math.sin(k / 12 * math.pi) + rng.uniform(-30, 30)
+        pts_l.append((cx - wdt + rng.uniform(-20, 20), y)); pts_r.append((cx + wdt + rng.uniform(-20, 20), y))
+    poly = pts_l + pts_r[::-1]
+    water = st in ("ocean", "cave")
+    fill = gradient(W, H, (40, 120, 170), (6, 26, 48)) if water else gradient(W, H, (40, 40, 46), (10, 10, 14))
+    mask = Image.new("L", (W, H), 0); ImageDraw.Draw(mask).polygon(poly, fill=255); mask = mask.filter(ImageFilter.GaussianBlur(3))
+    img.paste(fill, (0, 0), mask)
+    img.alpha_composite(beam(500, H - top, (200, 230, 255), 60), (int(cx - 250), top))
+    d = ImageDraw.Draw(img)
+    d.line(pts_l, fill=(24, 20, 16, 255), width=8, joint="curve"); d.line(pts_r, fill=(24, 20, 16, 255), width=8, joint="curve")
+    if water: d.line([(pts_l[0][0], top + 4), (pts_r[0][0], top + 4)], fill=(170, 220, 255, 220), width=5)
+    # surface details
+    for x in range(0, W, 90):
+        if abs(x - cx) > 220: d.ellipse([x, top - 28, x + 70, top + 4], fill=(56, 74, 52, 255))
+    # dashed depth line with ticks
+    lx = cx + 10
+    for y in range(top, H - 40, 36): d.line([(lx, y), (lx, y + 18)], fill=(255, 255, 255, 200), width=4)
+    my = top + (H - top - 120) * ease(min(1, p * 1.1))
+    img.alpha_composite(glow(160, (255, 230, 150), 255), (int(lx - 80), int(my - 80)))
+    d.ellipse([lx - 12, my - 12, lx + 12, my + 12], fill=(255, 245, 210))
+    for k in range(10):  # bubbles rising from the marker
+        if water:
+            by = my - ((t * 120 + k * 60) % 400); bx = lx + 18 * math.sin(t * 2 + k)
+            d.ellipse([bx - 5, by - 5, bx + 5, by + 5], outline=(220, 240, 255, 180), width=2)
     return img
 
 
@@ -561,8 +679,19 @@ def render_part(n):
             seed += 1
             shots.append(Shot(b.get("scene", {}), t0 + (t1 - t0) * j / k, t0 + (t1 - t0) * (j + 1) / k, seed, j % 2 == 1))
     chs = chunks(beats); srt(chs, WORK / f"Part{n}.srt")
+    # data panel (HUD) per beat, counting from the previous value with the same label
+    huds, prev = [], {}
+    for b, bt in zip(part["beats"], beats):
+        h = b.get("hud") or (huds[-1][2] if huds else None)
+        if h and isinstance(h.get("value"), (int, float)):
+            start = prev.get(h.get("label"), 0 if not huds else h["value"])
+            huds.append((bt["start"], start, h)); prev[h.get("label")] = h["value"]
+        else:
+            huds.append((bt["start"], None, h))
+    tags = [(bt["start"], b.get("tag", "")) for b, bt in zip(part["beats"], beats)]
+    badge = part_badge(n)
     cap_cache = {}
-    fontst = font(40)
+    fontst = font(36)
     tmp = WORK / f"Part{n}.video.tmp.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-x264-params", "aq-mode=3",
@@ -582,11 +711,22 @@ def render_part(n):
                 fr = Image.blend(fr, nxt.frame(t), (t - (nxt.t0 - XF)) / XF)
             if abs(t - (sh.t0 + sh.t1) / 2) < .5 / FPS: sheet.append(fr.convert("RGB").resize((270, 480)))
             fr.alpha_composite(vignette())
+            fr.alpha_composite(GRAIN[fi % len(GRAIN)])
+            fr.alpha_composite(badge, (56, 120))
+            hi = max([i for i, h in enumerate(huds) if h[0] <= t] or [0])
+            if huds and huds[hi][2]:
+                fr.alpha_composite(hud_panel(huds[hi][2], huds[hi][1], t - huds[hi][0]), (56, 196))
+            ti = max([i for i, x in enumerate(tags) if x[0] <= t] or [0])
+            if tags and tags[ti][1] and t - tags[ti][0] < 3.5:
+                tg = tag_img(tags[ti][1]).copy(); a = min(1, (t - tags[ti][0]) / .25, (3.5 - (t - tags[ti][0])) / .3)
+                tg.putalpha(tg.getchannel("A").point(lambda v: int(v * a)))
+                fr.alpha_composite(tg, (int(W / 2 - tg.width / 2), 330))
             d = ImageDraw.Draw(fr)
             if sh.stamp and t - sh.t0 < 2.8:
                 a = int(255 * min(1, (t - sh.t0) / .3, (2.8 - (t - sh.t0)) / .3))
-                d.rounded_rectangle([60, 150, 80 + fontst.getlength(sh.stamp.upper()), 210], 8, fill=(10, 14, 24, int(a * .6)))
-                d.text((70, 158), sh.stamp.upper(), font=fontst, fill=(230, 236, 246, a))
+                y0 = 1560
+                d.rectangle([60, y0, 66, y0 + 46], fill=(255, 205, 64, a))
+                d.text((80, y0 + 2), sh.stamp.upper(), font=fontst, fill=(236, 240, 248, a))
             c = next((c for c in chs if c["start"] <= t < c["end"] + .05), None)
             if c:
                 key = id(c)
@@ -594,7 +734,7 @@ def render_part(n):
                 ci = cap_cache[key]
                 sc = .9 + .1 * min(1, (t - c["start"]) / .12)
                 cim = ci.resize((int(ci.width * sc), int(ci.height * sc)), Image.BILINEAR) if sc < 1 else ci
-                fr.alpha_composite(cim, (int(500 - cim.width / 2), int(1230 - cim.height / 2)))
+                fr.alpha_composite(cim, (int(W / 2 - cim.width / 2), int(1290 - cim.height / 2)))
         enc.stdin.write(fr.convert("RGB").tobytes())
     enc.stdin.close(); assert enc.wait() == 0, "video encode failed"
     if sheet:
