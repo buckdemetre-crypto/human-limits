@@ -1,24 +1,18 @@
 # Human Limits on GitHub: one-time setup (all free)
 
-Every night at 1:17 AM ET, GitHub writes a new story with Gemini's free tier (fact-checked with Google Search), voices it with Chatterbox ("voice G"), renders three Shorts, uploads them to YouTube scheduled for 9:30, 10:30 and 11:30 PM ET, and reports to your hub. If a step fails, the hub shows a red "Needs attention" alert and GitHub tries again at 4:17 AM.
+Every night at 1:17 AM ET, your Claude scheduled task "Human Limits nightly videos (cloud)" researches a new true survival story and writes the 3-part script. It commits the result to this repo as `youtube/batches/<date>/story.json`, using your Claude plan, so there's no API bill. That commit starts the GitHub Action. The Action voices the script with Chatterbox ("voice G"), renders three Shorts with captions and music, uploads them to YouTube scheduled for 9:30, 10:30 and 11:30 PM ET, and reports to your hub. If a step fails, the hub shows a red "Needs attention" alert. GitHub tries again at 4:47 AM, and the alert also fires if no story arrived that night.
 
 **Why nothing costs money**
-- It runs in a separate **public** repo, `human-limits`. GitHub Actions minutes are unlimited and free for public repos. The repo holds only the pipeline code and the story log. Your keys stay in encrypted GitHub secrets that nobody can read, and your hub data stays in the private `project-hub` repo.
-- Gemini: free tier, with no billing turned on.
-- YouTube Data API, Chatterbox, Whisper and ffmpeg are all free.
-- The private repo only runs a small hourly sync of about 1 minute, which uses roughly 720 of its 2,000 free minutes a month.
+- This repo is public, so GitHub Actions minutes are unlimited and free. It holds only the pipeline code, the scripts and the story log. Your YouTube keys sit in encrypted GitHub secrets that nobody can read, and your hub data stays in the private `project-hub` repo.
+- The scripts come from your existing Claude plan.
+- The YouTube Data API, Chatterbox, Whisper and ffmpeg are all free.
 
 ## 1. The public repo
 Done: https://github.com/buckdemetre-crypto/human-limits (Claude has access).
 
 Add the secrets below at https://github.com/buckdemetre-crypto/human-limits/settings/secrets/actions (**human-limits → Settings → Secrets and variables → Actions → New repository secret**).
 
-## 2. Gemini key (2 minutes)
-1. Go to https://aistudio.google.com/apikey and create a key, or reuse the one you have for the hub.
-2. Save it as the secret `GEMINI_API_KEY`.
-3. Keep it free: make sure the key's Google Cloud project has **no billing account** linked. In AI Studio it should say "Free tier". If billing is linked, Google charges for use.
-
-## 3. YouTube upload token (about 15 minutes)
+## 2. YouTube upload token (the only keys you add, about 15 minutes)
 1. Go to https://console.cloud.google.com and create a project named "Human Limits uploader". It doesn't need billing.
 2. APIs & Services → Library → **YouTube Data API v3** → Enable.
 3. OAuth consent screen (Google Auth Platform): choose External, app name "Human Limits uploader", and your email. Under **Audience**, click **Publish app** so it's "In production". If you leave it in Testing, the token stops working after 7 days.
@@ -32,10 +26,7 @@ Add the secrets below at https://github.com/buckdemetre-crypto/human-limits/sett
 
 **Important:** YouTube keeps uploads from a new Google project private until the project passes a free API audit. Send the form at https://support.google.com/youtube/contact/yt_api_form (purpose: "scheduled uploads to my own channel"). Until it's approved, the videos still upload and the hub tells you to make them public in YouTube Studio.
 
-## 4. Test, then switch it on
-1. In human-limits, go to Actions → **Human Limits nightly Shorts** → Run workflow. Leave the date blank to post tonight, or enter tomorrow's date.
+## 3. Test
+1. In human-limits, go to Actions → **Human Limits nightly Shorts** → Run workflow, and leave the date blank. It makes the newest story that isn't posted yet. Until the YouTube keys are added, every run still makes the videos: download them from the run's Artifacts and post them by hand.
 2. When it finishes (about an hour), check YouTube Studio for three scheduled Shorts. You can download the files from the run's Artifacts to listen.
-3. To turn on the nightly schedule, go to Settings → Secrets and variables → Actions → **Variables** and add `HL_AUTO` = `on`.
-4. Tell Claude to turn off the old "Human Limits nightly videos (cloud)" task, so you don't get two stories a night.
-
-To pause the nightly runs, set `HL_AUTO` to `off`. Every story made so far is in `youtube/stories.json`. Each night's files and video IDs are in `youtube/batches/<date>/`.
+That's it. To pause everything, pause the Claude scheduled task. Every story made so far is in `youtube/stories.json`. Each night's files and video IDs are in `youtube/batches/<date>/`.
