@@ -1,12 +1,37 @@
 {
  "note": "Every story already made for Human Limits. The nightly pipeline never repeats one and adds each new story here.",
  "covered": [
-  {"story": "Juliane Koepcke, survived a fall from LANSA Flight 508 into the Amazon (1971)", "date": "2026-12-02"},
-  {"story": "Harrison Okene, trapped in a sunken tugboat off Nigeria (2013)", "date": "2026-12-03"},
-  {"story": "The 33 Chilean miners trapped for 69 days at San Jose mine (2010)", "date": "2026-12-04"},
-  {"story": "Lincoln Hall, left for dead near the summit of Everest (2006)", "date": "2026-12-05"},
-  {"story": "Tham Luang cave rescue, 12 boys and their coach in Thailand (2018)", "date": "2026-12-06"},
-  {"story": "Steven Callahan, 76 days adrift on a rubber raft in the Atlantic (1982)", "date": "2026-12-07"},
-  {"story": "Apollo 13, oxygen tank explosion on the way to the Moon (1970)", "date": "2026-12-08"}
+  {
+   "story": "Juliane Koepcke, survived a fall from LANSA Flight 508 into the Amazon (1971)",
+   "date": "2026-12-02"
+  },
+  {
+   "story": "Harrison Okene, trapped in a sunken tugboat off Nigeria (2013)",
+   "date": "2026-12-03"
+  },
+  {
+   "story": "The 33 Chilean miners trapped for 69 days at San Jose mine (2010)",
+   "date": "2026-12-04"
+  },
+  {
+   "story": "Lincoln Hall, left for dead near the summit of Everest (2006)",
+   "date": "2026-12-05"
+  },
+  {
+   "story": "Tham Luang cave rescue, 12 boys and their coach in Thailand (2018)",
+   "date": "2026-12-06"
+  },
+  {
+   "story": "Steven Callahan, 76 days adrift on a rubber raft in the Atlantic (1982)",
+   "date": "2026-12-07"
+  },
+  {
+   "story": "Apollo 13, oxygen tank explosion on the way to the Moon (1970)",
+   "date": "2026-12-08"
+  },
+  {
+   "story": "Joe Simpson, the rope cut on Siula Grande (1985)",
+   "date": "2026-12-09"
+  }
  ]
 }

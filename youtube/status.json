@@ -1,16 +1,66 @@
 {
- "alert": {
-  "t": 1796815654535,
-  "text": "Dec 9 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why.",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/actions/runs/48291556925"
- },
- "status": "Pipeline failed",
+ "alert": null,
+ "status": "Batch ready",
  "events": [
   {
    "t": 1796815654535,
    "text": "⚠ Dec 9 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why. https://github.com/buckdemetre-crypto/human-limits/actions/runs/48291556925"
+  },
+  {
+   "t": 1796832401789,
+   "text": "New batch: Joe Simpson, the rope cut on Siula Grande (1985). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-09T11:27:34Z"
+ "updatedAt": "2026-12-09T16:06:41Z",
+ "summary": [
+  "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
+  "Latest batch (Dec 9): Joe Simpson, the rope cut on Siula Grande (1985).",
+  "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
+ ],
+ "latest": {
+  "status": "Dec 9",
+  "desc": "Joe Simpson, the rope cut on Siula Grande (1985), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-09",
+  "details": [
+   "Part 1: Joe Simpson breaks his leg high on Siula Grande and Simon Yates lowers him down, until the rope stops moving.",
+   "Part 2: Joe hangs over a cliff for more than an hour and a half until Simon cuts the rope, and Joe falls into a crevasse.",
+   "Part 3: Joe climbs deeper to escape the crevasse, crawls about five miles over three days, and reaches camp hours before his friends leave.",
+   "Check: Crawl length: Wikipedia (book) says three days without food; ExplorersWeb says three to four days; Simon Yates' Wikipedia says he reached camp four days later. Script says three days.",
+   "Check: Fall depth into the crevasse varies by source (about 50 ft to the entrance, 'more than 200 ft', or about 80 ft to the ledge); script gives no number.",
+   "Check: Time hanging: Yates estimated 'more than an hour and a half'; HUD minute values in Part 2 are approximate steps toward 90.",
+   "Voice: Chatterbox (voice G)",
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.77)): \"It was nineteen eighty-five. Joe Simpson and Simon Yates had\"",
+   "Voice note: Part 1, beat 3 never got a clean take (rushed): \"But on the way down the North Ridge, Joe fell from an ice cl\"",
+   "Voice note: Part 1, beat 9 never got a clean take (words off (0.88)): \"A storm moved in. Darkness fell. They kept going, almost thr\""
+  ]
+ },
+ "story_log": [
+  "Dec 9: Joe Simpson, the rope cut on Siula Grande (1985)",
+  "Dec 8: Apollo 13, oxygen tank explosion on the way to the Moon (1970)",
+  "Dec 7: Steven Callahan, 76 days adrift on a rubber raft in the Atlantic (1982)",
+  "Dec 6: Tham Luang cave rescue, 12 boys and their coach in Thailand (2018)",
+  "Dec 5: Lincoln Hall, left for dead near the summit of Everest (2006)",
+  "Dec 4: The 33 Chilean miners trapped for 69 days at San Jose mine (2010)",
+  "Dec 3: Harrison Okene, trapped in a sunken tugboat off Nigeria (2013)",
+  "Dec 2: Juliane Koepcke, survived a fall from LANSA Flight 508 into the Amazon (1971)"
+ ],
+ "next": [
+  {
+   "t": 1796869800000,
+   "text": "Part 1 posts"
+  },
+  {
+   "t": 1796873400000,
+   "text": "Part 2 posts"
+  },
+  {
+   "t": 1796877000000,
+   "text": "Part 3 posts"
+  },
+  {
+   "t": 1796883420000,
+   "text": "Next nightly batch"
+  }
+ ]
 }
