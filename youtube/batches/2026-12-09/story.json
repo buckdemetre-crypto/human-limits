@@ -1,0 +1,655 @@
+{
+ "story": "Joe Simpson, the rope cut on Siula Grande (1985)",
+ "summary": "After a first ascent in Peru, Joe Simpson breaks his leg, his partner cuts the rope, and he crawls out of a crevasse and five miles back to camp.",
+ "date": "2026-12-09",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Touching_the_Void_(book)",
+  "https://en.wikipedia.org/wiki/Simon_Yates_(mountaineer)",
+  "https://en.wikipedia.org/wiki/Joe_Simpson_(mountaineer)",
+  "https://explorersweb.com/great-solo-self-rescues-in-mountaineering/",
+  "https://www.npr.org/2004/01/27/1619340/climber-and-author-joe-simpson",
+  "https://businessinsider.in/science/when-things-go-wrong-at-20000-feet-one-of-the-most-remarkable-survival-stories-ever/slidelist/28399207.cms"
+ ],
+ "check": [
+  "Crawl length: Wikipedia (book) says three days without food; ExplorersWeb says three to four days; Simon Yates' Wikipedia says he reached camp four days later. Script says three days.",
+  "Fall depth into the crevasse varies by source (about 50 ft to the entrance, 'more than 200 ft', or about 80 ft to the ledge); script gives no number.",
+  "Time hanging: Yates estimated 'more than an hour and a half'; HUD minute values in Part 2 are approximate steps toward 90.",
+  "Arrival 'late at night' is from the book's widely retold account, not stated in the fetched sources."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Joe Simpson breaks his leg high on Siula Grande and Simon Yates lowers him down, until the rope stops moving.",
+   "titles": [
+    "He Broke His Leg at 20,000 Feet. Part 1",
+    "Lowered Down a Mountain 300 Feet at a Time (Part 1)",
+    "The Andes Climb That Went Wrong on the Way Down, Part 1"
+   ],
+   "description": "In 1985, two young climbers made the first ascent of Siula Grande's west face in Peru. On the way down, one of them broke his leg, and his partner tried to lower him off the mountain in a storm.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mountaineering",
+    "climbing",
+    "touchingthevoid",
+    "joesimpson",
+    "andes",
+    "peru",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "At twenty thousand feet in the Peruvian Andes, a climber shattered his leg, and the nearest help was days away.",
+     "spoken": "At twenty thousand feet in the Peruvian Andes, a climber shattered his leg, and the nearest help was days away.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": "Andes, Peru 1985"
+     },
+     "hud": {
+      "label": "LOWERED",
+      "value": 0,
+      "unit": "FT",
+      "sub": "20,000 ft up · 6,344 m summit"
+     }
+    },
+    {
+     "text": "It was nineteen eighty-five. Joe Simpson and Simon Yates had just done what no one had ever done. They climbed the west face of Siula Grande.",
+     "spoken": "It was nineteen eighty-five. Joe Simpson and Simon Yates had just done what no one had ever done. They climbed the west face of See-OO-lah Grahn-day.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "medium",
+      "stamp": "Siula Grande, 6,344 m"
+     },
+     "tag": "FIRST ASCENT · WEST FACE"
+    },
+    {
+     "text": "But on the way down the North Ridge, Joe fell from an ice cliff.",
+     "spoken": "But on the way down the North Ridge, Joe fell from an ice cliff.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "His right leg broke. The bone was driven up into his knee.",
+     "spoken": "His right leg broke. The bone was driven up into his knee.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "tag": "RIGHT LEG BROKEN"
+    },
+    {
+     "text": "On a mountain like this, alone with one partner, a broken leg usually means you die.",
+     "spoken": "On a mountain like this, alone with one partner, a broken leg usually means you die.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "two_figures",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Simon refused to leave.",
+     "spoken": "Simon refused to leave.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He tied their two ropes together, three hundred feet long, and braced himself in the snow.",
+     "spoken": "He tied their two ropes together, three hundred feet long, and braced himself in the snow.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "LOWERED",
+      "value": 300,
+      "unit": "FT",
+      "sub": "two 150 ft ropes, tied"
+     }
+    },
+    {
+     "text": "Then he lowered Joe down the mountain. Three hundred feet. Stop. Simon climbs down to him. Again.",
+     "spoken": "Then he lowered Joe down the mountain. Three hundred feet... Stop. Simon climbs down to him. Again.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "LOWERED",
+      "value": 1500,
+      "unit": "FT",
+      "sub": "300 ft at a time"
+     }
+    },
+    {
+     "text": "A storm moved in. Darkness fell. They kept going, almost three thousand feet.",
+     "spoken": "A storm moved in. Darkness fell. They kept going, almost three thousand feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "LOWERED",
+      "value": 2700,
+      "unit": "FT",
+      "sub": "about 900 m down the face"
+     },
+     "tag": "STORM · NIGHT"
+    },
+    {
+     "text": "Then the rope stopped moving.",
+     "spoken": "Then the rope stopped moving.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Joe had gone over an edge Simon could not see. And he was hanging in empty air.",
+     "spoken": "Joe had gone over an edge Simon could not see. And he was hanging... in empty air.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "LOWERED",
+      "value": 3000,
+      "unit": "FT",
+      "sub": "hanging free over a cliff"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Joe hangs over a cliff for more than an hour and a half until Simon cuts the rope, and Joe falls into a crevasse.",
+   "titles": [
+    "The Night He Had to Cut the Rope. Part 2",
+    "90 Minutes Holding His Partner Over a Cliff (Part 2)",
+    "Alive at the Bottom of a Crevasse, Part 2"
+   ],
+   "description": "Hanging over an ice cliff in the dark, Joe Simpson could not move and Simon Yates was being dragged toward the edge. Then Simon made the hardest choice in mountaineering.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mountaineering",
+    "climbing",
+    "touchingthevoid",
+    "joesimpson",
+    "andes",
+    "peru",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Joe Simpson was hanging free off an ice cliff in the dark, with a broken leg.",
+     "spoken": "Joe Simpson was hanging free off an ice cliff in the dark, with a broken leg.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": "Siula Grande, 1985"
+     },
+     "hud": {
+      "label": "HANGING",
+      "value": 0,
+      "unit": "MIN",
+      "sub": "about 80 ft above the glacier"
+     }
+    },
+    {
+     "text": "Below him, a glacier. Above him, out of sight, his only partner.",
+     "spoken": "Below him, a glacier. Above him, out of sight, his only partner.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Simon Yates was one hundred fifty feet up the slope, with no anchor, holding Joe's full weight.",
+     "spoken": "Simon Yates was one hundred fifty feet up the slope, with no anchor, holding Joe's full weight.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HANGING",
+      "value": 20,
+      "unit": "MIN",
+      "sub": "Simon 150 ft above, no anchor"
+     },
+     "tag": "NO ANCHOR"
+    },
+    {
+     "text": "The snow under him was giving way. Inch by inch, he was being pulled toward the edge.",
+     "spoken": "The snow under him was giving way. Inch by inch, he was being pulled toward the edge.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HANGING",
+      "value": 45,
+      "unit": "MIN",
+      "sub": "both men on one rope"
+     }
+    },
+    {
+     "text": "Joe could not take his weight off the rope. Simon could not pull him up, or lower him further.",
+     "spoken": "Joe could not take his weight off the rope. Simon could not pull him up, or lower him further.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "They stayed like that for more than an hour and a half.",
+     "spoken": "They stayed like that for more than an hour and a half.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HANGING",
+      "value": 90,
+      "unit": "MIN",
+      "sub": "more than 1.5 hours"
+     },
+     "tag": "90+ MINUTES"
+    },
+    {
+     "text": "If nothing changed, both of them would fall.",
+     "spoken": "If nothing changed, both of them would fall.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Simon reached for his knife.",
+     "spoken": "Simon reached for his knife.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He pressed the blade to the rope. And he cut it.",
+     "spoken": "He pressed the blade to the rope... And he cut it.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "tag": "ROPE CUT"
+    },
+    {
+     "text": "Joe dropped into the dark and crashed into a huge crevasse, onto a narrow ledge of ice.",
+     "spoken": "Joe dropped into the dark and crashed into a huge crevasse, onto a narrow ledge of ice.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HANGING",
+      "value": 95,
+      "unit": "MIN",
+      "sub": "the fall ends inside a crevasse"
+     }
+    },
+    {
+     "text": "Alive. Alone. With no way up.",
+     "spoken": "Alive. Alone. With no way up.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "stars",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The next morning, Simon climbed down, searched, and could not find him. He was sure his friend was dead.",
+     "spoken": "The next morning, Simon climbed down, searched, and could not find him. He was sure his friend was dead.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "So who was going to save Joe now?",
+     "spoken": "So who was going to save Joe now?",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Joe climbs deeper to escape the crevasse, crawls about five miles over three days, and reaches camp hours before his friends leave.",
+   "titles": [
+    "He Crawled Five Miles on a Broken Leg. Part 3",
+    "How He Escaped the Crevasse by Going Deeper (Part 3)",
+    "Hours From Being Left Behind Forever, Part 3"
+   ],
+   "description": "Left for dead inside a crevasse, Joe Simpson chose to go down instead of up. What followed was one of the greatest self-rescues in climbing history.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mountaineering",
+    "climbing",
+    "touchingthevoid",
+    "joesimpson",
+    "andes",
+    "peru",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Joe Simpson woke on an ice ledge deep inside a crevasse, and nobody was coming for him.",
+     "spoken": "Joe Simpson woke on an ice ledge deep inside a crevasse, and nobody was coming for him.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": "Siula Grande, 1985"
+     },
+     "hud": {
+      "label": "TO CAMP",
+      "value": 5,
+      "unit": "MI",
+      "sub": "about 8 km away"
+     }
+    },
+    {
+     "text": "He shouted for help for hours. Nothing.",
+     "spoken": "He shouted for help for hours. Nothing.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Climbing up on one leg was impossible. So he did the unthinkable.",
+     "spoken": "Climbing up on one leg was impossible. So he did the unthinkable.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "He lowered himself deeper, into the dark.",
+     "spoken": "He lowered himself deeper... into the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "tag": "GOING DOWN TO GET OUT"
+    },
+    {
+     "text": "At the bottom, he found a small hole of light, and dragged himself out onto the glacier.",
+     "spoken": "At the bottom, he found a small hole of light, and dragged himself out onto the glacier.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Base camp was about five miles away, across crevasses and loose moraine. No food. Almost no water.",
+     "spoken": "Base camp was about five miles away, across crevasses and loose moh-raine. No food. Almost no water.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Huayhuash, Peru"
+     },
+     "hud": {
+      "label": "TO CAMP",
+      "value": 5,
+      "unit": "MI",
+      "sub": "no food, almost no water"
+     },
+     "tag": "NO FOOD"
+    },
+    {
+     "text": "He set himself tiny goals. Reach that rock in twenty minutes. Then the next one.",
+     "spoken": "He set himself tiny goals. Reach that rock in twenty minutes. Then the next one.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TO CAMP",
+      "value": 4,
+      "unit": "MI",
+      "sub": "twenty minutes per goal"
+     }
+    },
+    {
+     "text": "He crawled, hopped and slid, for three days.",
+     "spoken": "He crawled, hopped and slid, for three days.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "Day 3"
+     },
+     "tag": "3 DAYS CRAWLING"
+    },
+    {
+     "text": "Meanwhile, Simon and their friend Richard Hawking were getting ready to leave.",
+     "spoken": "Meanwhile, Simon and their friend Richard Hawking were getting ready to leave.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Late at night, Joe reached the edge of camp, calling out in the dark.",
+     "spoken": "Late at night, Joe reached the edge of camp, calling out in the dark.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TO CAMP",
+      "value": 0,
+      "unit": "MI",
+      "sub": "base camp reached"
+     }
+    },
+    {
+     "text": "They found him a few hours before they would have been gone.",
+     "spoken": "They found him a few hours before they would have been gone.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TO CAMP",
+      "value": 0,
+      "unit": "MI",
+      "sub": "hours before they left"
+     }
+    },
+    {
+     "text": "Joe needed six operations. Doctors said he would never climb again. Two years later, he was climbing.",
+     "spoken": "Joe needed six operations. Doctors said he would never climb again. Two years later, he was climbing.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "1987"
+     }
+    },
+    {
+     "text": "And he always defended the man who cut the rope.",
+     "spoken": "And he always defended the man who cut the rope.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
