@@ -1,0 +1,10 @@
+chatterbox-tts
+pocket-tts
+faster-whisper
+soundfile
+scipy
+numpy
+pillow
+requests
+google-api-python-client
+google-auth

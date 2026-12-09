@@ -1,0 +1,100 @@
+name: Human Limits nightly Shorts
+# Free: runs in the public repo (unlimited Actions minutes) and uses Gemini's free tier.
+# Writes a new true survival story, voices it, renders 3 vertical Shorts, uploads them to YouTube scheduled
+# for 9:30, 10:30 and 11:30 PM ET, and updates the hub. Setup: youtube/SETUP.md
+on:
+  schedule:
+    - cron: "17 6 * * *"   # 1:17 AM EST (2:17 AM EDT)
+    - cron: "17 9 * * *"   # retry slot: only does work if tonight's batch didn't finish
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Batch date YYYY-MM-DD (blank = today, Eastern). Videos post at 9:30/10:30/11:30 PM that day."
+        required: false
+permissions:
+  contents: write
+concurrency: human-limits
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      WORK: ${{ github.workspace }}/work
+      HF_HUB_DISABLE_XET: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      WORKFLOW_URL: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/human-limits.yml
+    steps:
+      - uses: actions/checkout@v4
+      - name: Should this run?
+        id: gate
+        run: |
+          D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=America/New_York date +%F)
+          echo "BATCH_DATE=$D" >> $GITHUB_ENV
+          go=yes
+          if [ "${{ github.event_name }}" = schedule ] && [ "${{ vars.HL_AUTO }}" != on ]; then echo "Nightly runs are off (repo variable HL_AUTO is not 'on')."; go=no; fi
+          if [ -z "$GEMINI_API_KEY" ] || [ -z "$YT_REFRESH_TOKEN" ]; then echo "Secrets not set yet, see youtube/SETUP.md"; go=no; fi
+          if grep -q '"uploaded": true' "youtube/batches/$D/state.json" 2>/dev/null; then echo "Batch $D already done."; go=no; fi
+          [ "${{ github.event.schedule }}" = "17 9 * * *" ] && echo "ATTEMPT=2" >> $GITHUB_ENV || echo "ATTEMPT=1" >> $GITHUB_ENV
+          echo "go=$go" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'yes'
+        with: { python-version: "3.11", cache: pip, cache-dependency-path: youtube/requirements.txt }
+      - uses: actions/cache@v4
+        if: steps.gate.outputs.go == 'yes'
+        with: { path: ~/.cache/huggingface, key: hf-models-v1 }
+      - name: Install
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          echo "STEP=install" >> $GITHUB_ENV
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q -r youtube/requirements.txt
+          curl -sSL -o youtube/assets/Montserrat[wght].ttf "https://github.com/JulietaUla/Montserrat/raw/master/fonts/variable/Montserrat%5Bwght%5D.ttf" || true
+          mkdir -p "$WORK"
+      - name: Write the story
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          echo "STEP=story" >> $GITHUB_ENV
+          python youtube/pipeline/write_story.py
+          youtube/pipeline/commit.sh none
+      - name: Voice
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          echo "STEP=voice" >> $GITHUB_ENV
+          python youtube/pipeline/voice.py
+          cp "$WORK/voice_report.json" "youtube/batches/$BATCH_DATE/" ; cp "$WORK/post_text.txt" "youtube/batches/$BATCH_DATE/" || true
+      - name: Render videos
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          echo "STEP=render" >> $GITHUB_ENV
+          python youtube/pipeline/render.py
+      - name: Keep the files for 7 days (download from this run)
+        if: steps.gate.outputs.go == 'yes' && always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: human-limits-${{ env.BATCH_DATE }}
+          retention-days: 7
+          if-no-files-found: ignore
+          path: |
+            work/*.mp4
+            work/*.srt
+            work/*_sheet.jpg
+            work/*_narration.wav
+            work/post_text.txt
+            work/story.json
+      - name: Upload to YouTube
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          echo "STEP=upload" >> $GITHUB_ENV
+          python youtube/pipeline/upload.py
+      - name: Update the hub
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          echo "STEP=hub" >> $GITHUB_ENV
+          youtube/pipeline/commit.sh ok
+      - name: Alert in the hub
+        if: failure() && steps.gate.outputs.go == 'yes'
+        run: youtube/pipeline/commit.sh fail "${STEP:-setup}" "$RUN_URL"
