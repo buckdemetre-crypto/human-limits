@@ -1,0 +1,617 @@
+{
+ "story": "Baby Jessica, 58 hours trapped in a Texas well (1987)",
+ "summary": "An 18-month-old falls 22 feet into an 8-inch well in Midland, Texas, and oil-country volunteers cut through solid rock for 58 hours to reach her.",
+ "date": "2026-12-10",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rescue_of_Jessica_McClure",
+  "https://www.history.com/this-day-in-history/october-16/baby-jessica-rescued-from-a-well-as-the-world-watches",
+  "https://time.com/archive/6710670/one-went-right",
+  "https://abc13.com/baby-jessica-fell-down-a-well-32-years-ago/1555516/",
+  "https://www.deseret.com/utah/2024/10/16/deseret-news-archives-baby-jessica-rescued-from-well-after-58-hours",
+  "https://spokesman.com/stories/1997/oct/14/world-remembers-what-jessica-cant-ten-years-ago",
+  "https://allthatsinteresting.com/baby-jessica"
+ ],
+ "check": [
+  "Depth: most sources say 22 ft; a 1987 Deseret News report says she was lodged 19 ft down.",
+  "Rescue time: TIME says nearly 8 p.m. Friday; a Deseret News archive says afternoon. Script says 'Friday night'.",
+  "Rescue completion: Wikipedia says shaft and tunnel finished 45 hours after the fall; TIME says breakthrough (2-inch hole) after more than 40 hours, Friday 4 a.m. Script uses both.",
+  "Hud hours 14, 24, 50 and 57 are approximate positions on the timeline, not reported figures.",
+  "Mother's age differs (17 in TIME, 18 in Spokesman-Review); the aunt's name differs between sources, so neither is used."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Jessica falls into an 8-inch well, wedges 22 feet down, and rescuers hit solid rock.",
+   "titles": [
+    "She Fell Into a Hole Eight Inches Wide (Part 1)",
+    "Part 1: The Backyard Well That Stopped America",
+    "22 Feet Down an 8-Inch Pipe, Part 1"
+   ],
+   "description": "In 1987, an eighteen-month-old girl slipped into an abandoned well in Midland, Texas. Rescuers thought they would reach her in hours, until they hit the rock.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "rescue",
+    "history",
+    "babyjessica",
+    "midlandtexas",
+    "1987",
+    "truestories",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "October fourteenth, nineteen eighty-seven. An eighteen-month-old girl falls into a hole just eight inches wide.",
+     "spoken": "October fourteenth, nineteen eighty-seven. An eighteen-month-old girl falls into a hole just eight inches wide.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": "Midland, Texas, Oct 14 1987"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "8-inch opening, 20 cm"
+     },
+     "tag": "OCT 14 · 9:30 AM"
+    },
+    {
+     "text": "It's around nine thirty in the morning in Midland, Texas. Jessica McClure is playing in her aunt's backyard with other children.",
+     "spoken": "It's around nine thirty in the morning in Midland, Texas. Jessica McClure is playing in her aunt's backyard with other children.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Midland, Texas"
+     }
+    },
+    {
+     "text": "Her mother steps inside to answer the phone.",
+     "spoken": "Her mother steps inside to answer the phone.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "In those few minutes, Jessica finds the hole.",
+     "spoken": "In those few minutes, Jessica finds the hole.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "It's an old, abandoned water well. Its opening was covered only by a flowerpot.",
+     "spoken": "It's an old, abandoned water well. Its opening was covered only by a flowerpot.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 8,
+      "unit": "FT",
+      "sub": "sliding down the pipe"
+     }
+    },
+    {
+     "text": "Twenty-two feet down, the pipe bends. Jessica is wedged in that bend, one leg forced up above her head.",
+     "spoken": "Twenty-two feet down, the pipe bends. Jessica is wedged in that bend, one leg forced up above her head.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 22,
+      "unit": "FT",
+      "sub": "7 m below the backyard"
+     },
+     "tag": "WEDGED IN A DOGLEG"
+    },
+    {
+     "text": "Rescuers lower a microphone into the dark. They hear crying. She's alive.",
+     "spoken": "Rescuers lower a microphone into the dark. They hear crying. She's alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 22,
+      "unit": "FT",
+      "sub": "alive and conscious"
+     }
+    },
+    {
+     "text": "The plan sounds simple. Drill a second shaft beside the well, then tunnel sideways to reach her.",
+     "spoken": "The plan sounds simple. Drill a second shaft beside the well, then tunnel sideways to reach her.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 22,
+      "unit": "FT",
+      "sub": "parallel shaft + side tunnel"
+     }
+    },
+    {
+     "text": "Midland is oil country. Drillers and volunteers pour in with heavy rigs.",
+     "spoken": "Midland is oil country. Drillers and volunteers pour in with heavy rigs.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "By that night, about ten hours in, they're within two feet of her. Three more hours, they think.",
+     "spoken": "By that night, about ten hours in, they're within two feet of her. Three more hours, they think.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "tag": "10 HOURS IN"
+    },
+    {
+     "text": "They're wrong. Under that backyard sits solid rock.",
+     "spoken": "They're wrong. Under that backyard sits solid rock.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Limestone breaks the drills; she sings Winnie-the-Pooh; the breakthrough is only two inches wide.",
+   "titles": [
+    "The Song From the Bottom of the Well (Part 2)",
+    "Part 2: Forty Hours Through Solid Rock",
+    "Part 2: They Broke Through, But Only Two Inches"
+   ],
+   "description": "Volunteers with jackhammers fought through limestone while a microphone carried a toddler's voice up from twenty-two feet down. After more than forty hours, they finally broke through.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "rescue",
+    "history",
+    "babyjessica",
+    "midlandtexas",
+    "1987",
+    "truestories",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "The rock under Midland is tough limestone. It snaps expensive diamond-tipped drill bits.",
+     "spoken": "The rock under Midland is tough limestone. It snaps expensive diamond-tipped drill bits.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 10,
+      "unit": "H",
+      "sub": "Wednesday night"
+     },
+     "tag": "LIMESTONE"
+    },
+    {
+     "text": "So volunteers crawl into a tunnel about twenty inches across and attack it with thirty-pound jackhammers.",
+     "spoken": "So volunteers crawl into a tunnel about twenty inches across and attack it with thirty-pound jackhammers.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 14,
+      "unit": "H",
+      "sub": "tunnel 20 in / 51 cm wide"
+     }
+    },
+    {
+     "text": "Those jackhammers were built to drill down, not sideways. Every inch is a fight.",
+     "spoken": "Those jackhammers were built to drill down, not sideways. Every inch is a fight.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "A mining engineer arrives to run the dig. Crews work around the clock in shifts.",
+     "spoken": "A mining engineer arrives to run the dig. Crews work around the clock in shifts.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 24,
+      "unit": "H",
+      "sub": "Thursday"
+     },
+     "tag": "ROUND-THE-CLOCK SHIFTS"
+    },
+    {
+     "text": "Down in the dark, Jessica cries out for her mommy.",
+     "spoken": "Down in the dark, Jessica cries out for her mommy.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then something else comes up the microphone. She's humming. A Winnie-the-Pooh song.",
+     "spoken": "Then something else comes up the microphone. She's humming. A Winnie-the-Pooh song.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Up top, they listen. As long as she's singing, she's alive.",
+     "spoken": "Up top, they listen. As long as she's singing, she's alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Friday, four in the morning. More than forty hours in. The crew finally breaks through to her shaft.",
+     "spoken": "Friday, four in the morning. More than forty hours in. The crew finally breaks through to her shaft.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "Oct 16 1987"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 42,
+      "unit": "H",
+      "sub": "Friday, 4:00 a.m."
+     }
+    },
+    {
+     "text": "But the opening is only two inches wide.",
+     "spoken": "But the opening is only two inches wide.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 42,
+      "unit": "H",
+      "sub": "hole: 2 in / 5 cm"
+     },
+     "tag": "2-INCH OPENING"
+    },
+    {
+     "text": "And Jessica is still pinned in the bend, her leg above her head, blood barely reaching her foot.",
+     "spoken": "And Jessica is still pinned in the bend, her leg above her head, blood barely reaching her foot.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 43,
+      "unit": "H",
+      "sub": "22 ft down"
+     }
+    },
+    {
+     "text": "How do you widen a hole in solid rock without hurting the child on the other side?",
+     "spoken": "How do you widen a hole in solid rock without hurting the child on the other side?",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "A water jet cuts the last rock and a paramedic slides her out after 58 hours, live on TV.",
+   "titles": [
+    "Fifty-Eight Hours Later, She Came Up (Part 3)",
+    "Part 3: The Rescue the Whole Country Watched Live",
+    "Part 3: How They Finally Got Baby Jessica Out"
+   ],
+   "description": "A high-pressure water jet and a paramedic in a narrow tunnel brought Jessica McClure back to the surface after fifty-eight hours. She remembers none of it, but the world never forgot.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "rescue",
+    "history",
+    "babyjessica",
+    "midlandtexas",
+    "1987",
+    "truestories",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Friday morning. About forty-five hours after the fall, the tunnel finally connects to the well.",
+     "spoken": "Friday morning. About forty-five hours after the fall, the tunnel finally connects to the well.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 45,
+      "unit": "H",
+      "sub": "Friday morning"
+     }
+    },
+    {
+     "text": "For the last of the rock, they bring in a high-pressure water jet. New technology in nineteen eighty-seven.",
+     "spoken": "For the last of the rock, they bring in a high-pressure water jet. New technology in nineteen eighty-seven.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 50,
+      "unit": "H",
+      "sub": "cutting with water"
+     },
+     "tag": "WATERJET CUTTING"
+    },
+    {
+     "text": "Hours more of cutting. Then paramedic Robert O'Donnell squeezes into the tunnel.",
+     "spoken": "Hours more of cutting. Then paramedic Robert O-Donnell squeezes into the tunnel.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He coats Jessica in petroleum jelly and eases her free. Slowly.",
+     "spoken": "He coats Jessica in petroleum jelly and eases her free. Slowly.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 57,
+      "unit": "H",
+      "sub": "22 ft / 7 m down"
+     }
+    },
+    {
+     "text": "He hands her to fellow paramedic Steve Forbes, who carries her up the shaft.",
+     "spoken": "He hands her to fellow paramedic Steve Forbes, who carries her up the shaft.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 58,
+      "unit": "H",
+      "sub": "coming up"
+     }
+    },
+    {
+     "text": "Friday night. Jessica comes up into the lights. Bandaged, covered in dirt, and awake.",
+     "spoken": "Friday night. Jessica comes up into the lights. Bandaged, covered in dirt, and awake.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": "Midland, Oct 16 1987"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 58,
+      "unit": "H",
+      "sub": "October 16, 1987"
+     },
+     "tag": "RESCUED"
+    },
+    {
+     "text": "ABC, CBS and NBC all cut into prime time to show it live.",
+     "spoken": "ABC, CBS and NBC all cut into prime time to show it live.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Fifty-eight hours, inside a pipe eight inches wide.",
+     "spoken": "Fifty-eight hours, inside a pipe eight inches wide.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 58,
+      "unit": "H",
+      "sub": "about two and a half days"
+     }
+    },
+    {
+     "text": "Doctors feared she would lose her foot. In the end, she lost one toe.",
+     "spoken": "Doctors feared she would lose her foot. In the end, she lost one toe.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "President Reagan said everybody in America became godmothers and godfathers of Jessica.",
+     "spoken": "President Reagan said... everybody in America became godmothers and godfathers of Jessica.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Today, Jessica has no memory of those fifty-eight hours. The rest of the world never forgot.",
+     "spoken": "Today, Jessica has no memory of those fifty-eight hours... The rest of the world never forgot.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
