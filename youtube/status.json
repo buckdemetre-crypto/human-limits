@@ -9,33 +9,38 @@
   {
    "t": 1796832401789,
    "text": "New batch: Joe Simpson, the rope cut on Siula Grande (1985). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1796889058930,
+   "text": "New batch: Baby Jessica, 58 hours trapped in a Texas well (1987). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-09T16:06:41Z",
+ "updatedAt": "2026-12-10T07:50:58Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 9): Joe Simpson, the rope cut on Siula Grande (1985).",
+  "Latest batch (Dec 10): Baby Jessica, 58 hours trapped in a Texas well (1987).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 9",
-  "desc": "Joe Simpson, the rope cut on Siula Grande (1985), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-09",
+  "status": "Dec 10",
+  "desc": "Baby Jessica, 58 hours trapped in a Texas well (1987), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-10",
   "details": [
-   "Part 1: Joe Simpson breaks his leg high on Siula Grande and Simon Yates lowers him down, until the rope stops moving.",
-   "Part 2: Joe hangs over a cliff for more than an hour and a half until Simon cuts the rope, and Joe falls into a crevasse.",
-   "Part 3: Joe climbs deeper to escape the crevasse, crawls about five miles over three days, and reaches camp hours before his friends leave.",
-   "Check: Crawl length: Wikipedia (book) says three days without food; ExplorersWeb says three to four days; Simon Yates' Wikipedia says he reached camp four days later. Script says three days.",
-   "Check: Fall depth into the crevasse varies by source (about 50 ft to the entrance, 'more than 200 ft', or about 80 ft to the ledge); script gives no number.",
-   "Check: Time hanging: Yates estimated 'more than an hour and a half'; HUD minute values in Part 2 are approximate steps toward 90.",
+   "Part 1: Jessica falls into an 8-inch well, wedges 22 feet down, and rescuers hit solid rock.",
+   "Part 2: Limestone breaks the drills; she sings Winnie-the-Pooh; the breakthrough is only two inches wide.",
+   "Part 3: A water jet cuts the last rock and a paramedic slides her out after 58 hours, live on TV.",
+   "Check: Depth: most sources say 22 ft; a 1987 Deseret News report says she was lodged 19 ft down.",
+   "Check: Rescue time: TIME says nearly 8 p.m. Friday; a Deseret News archive says afternoon. Script says 'Friday night'.",
+   "Check: Rescue completion: Wikipedia says shaft and tunnel finished 45 hours after the fall; TIME says breakthrough (2-inch hole) after more than 40 hours, Friday 4 a.m. Script uses both.",
    "Voice: Chatterbox (voice G)",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.77)): \"It was nineteen eighty-five. Joe Simpson and Simon Yates had\"",
-   "Voice note: Part 1, beat 3 never got a clean take (rushed): \"But on the way down the North Ridge, Joe fell from an ice cl\"",
-   "Voice note: Part 1, beat 9 never got a clean take (words off (0.88)): \"A storm moved in. Darkness fell. They kept going, almost thr\""
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.76)): \"October fourteenth, nineteen eighty-seven. An eighteen-month\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.90)): \"It's an old, abandoned water well. Its opening was covered o\"",
+   "Voice note: Part 2, beat 2 never got a clean take (words off (0.88)): \"So volunteers crawl into a tunnel about twenty inches across\""
   ]
  },
  "story_log": [
+  "Dec 10: Baby Jessica, 58 hours trapped in a Texas well (1987)",
   "Dec 9: Joe Simpson, the rope cut on Siula Grande (1985)",
   "Dec 8: Apollo 13, oxygen tank explosion on the way to the Moon (1970)",
   "Dec 7: Steven Callahan, 76 days adrift on a rubber raft in the Atlantic (1982)",
@@ -47,19 +52,19 @@
  ],
  "next": [
   {
-   "t": 1796869800000,
+   "t": 1796956200000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1796873400000,
+   "t": 1796959800000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1796877000000,
+   "t": 1796963400000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1796883420000,
+   "t": 1796969820000,
    "text": "Next nightly batch"
   }
  ]
