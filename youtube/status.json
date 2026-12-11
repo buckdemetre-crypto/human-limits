@@ -1,6 +1,10 @@
 {
- "alert": null,
- "status": "Batch ready",
+ "alert": {
+  "t": 1796987899509,
+  "text": "Dec 11 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why.",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/actions/runs/48771794525"
+ },
+ "status": "Pipeline failed",
  "events": [
   {
    "t": 1796815654535,
@@ -13,10 +17,14 @@
   {
    "t": 1796889058930,
    "text": "New batch: Baby Jessica, 58 hours trapped in a Texas well (1987). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1796987899509,
+   "text": "⚠ Dec 11 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why. https://github.com/buckdemetre-crypto/human-limits/actions/runs/48771794525"
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-10T07:50:58Z",
+ "updatedAt": "2026-12-11T11:18:19Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
   "Latest batch (Dec 10): Baby Jessica, 58 hours trapped in a Texas well (1987).",
