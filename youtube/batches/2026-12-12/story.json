@@ -1,0 +1,698 @@
+{
+ "story": "Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)",
+ "summary": "The Endurance is crushed in Antarctic ice, and Shackleton sails a 22-foot lifeboat 800 miles and crosses an unmapped island to save all 28 men.",
+ "date": "2026-12-12",
+ "sources": [
+  "https://www.pbs.org/wgbh/nova/shackletonexped/1914/timeline.html",
+  "https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird",
+  "https://www.history.com/news/shackleton-endurance-survival",
+  "https://www.coolantarctica.com/Antarctica%20fact%20file/History/Ernest_Shackleton_map_time_line.php",
+  "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+  "https://www.amnh.org/learn-teach/curriculum-collections/antarctica/exploration/the-voyage-of-the-james-caird"
+ ],
+ "check": [
+  "Elephant Island landing: April 15 (History.com, Cool Antarctica) vs April 16 (PBS NOVA). Script uses April 15.",
+  "James Caird voyage length: 16 days (History.com) vs 17 days (PBS, Wikipedia). Script says seventeen.",
+  "Distance: about 800 miles (PBS, History.com) vs 700 nautical miles / 1,300 km (Wikipedia); same distance in different units. History.com caption also says 750 miles.",
+  "South Georgia crossing start: May 18 (Wikipedia) vs May 19 (PBS, Cool Antarctica); arrival at Stromness May 20.",
+  "'Twenty-eight men survived' refers to the Endurance (Weddell Sea) party only; the expedition's separate Ross Sea party lost three men.",
+  "Hud values 200 and 447 'days in the ice' and 79 'days waiting' are computed from dates, not quoted figures; 840 km is derived from 250 nmi to go on May 4."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "The Endurance is trapped, crushed and sunk, and the ice floe the men live on breaks apart.",
+   "titles": [
+    "28 Men, One Ship, and Ice That Never Let Go (Part 1)",
+    "Part 1: The Ship the Antarctic Swallowed",
+    "497 Days Without Touching Land, Part 1"
+   ],
+   "description": "In 1915, Ernest Shackleton's ship Endurance froze into the Antarctic pack ice and was slowly crushed. Then the ice his 28 men were living on began to break apart.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "antarctica",
+    "shackleton",
+    "endurance",
+    "exploration",
+    "truestories",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Twenty-eight men. One ship. And for four hundred and ninety-seven days, not one of them would stand on land.",
+     "spoken": "Twenty-eight men. One ship. And for four hundred and ninety-seven days, not one of them would stand on land.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "Weddell Sea, 1915"
+     },
+     "tag": "28 MEN · NO LAND"
+    },
+    {
+     "text": "December nineteen fourteen. Ernest Shackleton sails the Endurance out of South Georgia. His plan is to cross the whole of Antarctica on foot.",
+     "spoken": "December nineteen fourteen. Ernest Shackleton sails the Endurance out of South Georgia. His plan is to cross the whole of Antarctica on foot.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "South Georgia, Dec 5 1914"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 0,
+      "unit": "",
+      "sub": "leaving the last port"
+     }
+    },
+    {
+     "text": "Six weeks later, the sea freezes around them.",
+     "spoken": "Six weeks later, the sea freezes around them.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "boat",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "Jan 18 1915"
+     },
+     "tag": "BESET IN PACK ICE"
+    },
+    {
+     "text": "The Endurance is locked in pack ice in the Weddell Sea, just a day's sail from the coast.",
+     "spoken": "The Endurance is locked in pack ice in the Wedd-ul Sea, just a day's sail from the coast.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "Jan 18 1915"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "one day's sail from land"
+     }
+    },
+    {
+     "text": "And the ice never lets go.",
+     "spoken": "And the ice never lets go.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "boat",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "For months, it drifts them north with the floes. Then it starts to squeeze.",
+     "spoken": "For months, it drifts them north with the floes. Then it starts to squeeze.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 200,
+      "unit": "DAYS",
+      "sub": "drifting with the pack"
+     }
+    },
+    {
+     "text": "October twenty-seventh. The hull is breaking apart. Shackleton orders every man off the ship.",
+     "spoken": "October twenty-seventh. The hull is breaking apart. Shackleton orders every man off the ship.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "Oct 27 1915"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 282,
+      "unit": "DAYS",
+      "sub": "abandon ship"
+     },
+     "tag": "ABANDON SHIP"
+    },
+    {
+     "text": "They camp on the ice and watch her die. On November twenty-first, the Endurance sinks.",
+     "spoken": "They camp on the ice and watch her die. On November twenty-first, the Endurance sinks.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "Nov 21 1915"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 307,
+      "unit": "DAYS",
+      "sub": "the ship is gone"
+     }
+    },
+    {
+     "text": "They have three small lifeboats and no way to call for help. Nobody in the world knows where they are.",
+     "spoken": "They have three small lifeboats and no way to call for help. Nobody in the world knows where they are.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "stars",
+      "subject": "radio",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 307,
+      "unit": "DAYS",
+      "sub": "no way to send a message"
+     }
+    },
+    {
+     "text": "All summer they live on a drifting sheet of ice. Then, in April, the floe cracks apart beneath their camp.",
+     "spoken": "All summer they live on a drifting sheet of ice. Then, in April, the floe cracks apart beneath their camp.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": "Apr 9 1916"
+     },
+     "hud": {
+      "label": "DAYS IN THE ICE",
+      "value": 447,
+      "unit": "DAYS",
+      "sub": "the floe splits"
+     }
+    },
+    {
+     "text": "So they push the boats into the freezing sea. Where can twenty-eight men possibly go?",
+     "spoken": "So they push the boats into the freezing sea. Where can twenty-eight men possibly go?",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Stranded on Elephant Island, Shackleton sails a 22-foot boat 800 miles toward South Georgia and into a hurricane.",
+   "titles": [
+    "800 Miles in a 22-Foot Boat (Part 2)",
+    "Part 2: The Only Way Out Was Across the Southern Ocean",
+    "Six Men, One Lifeboat, One Chance, Part 2"
+   ],
+   "description": "With no one coming to look for them, Shackleton took five men and a tiny lifeboat across the Southern Ocean. Within sight of land, a hurricane hit.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "antarctica",
+    "shackleton",
+    "endurance",
+    "exploration",
+    "truestories",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "April fifteenth, nineteen sixteen. After a week in open boats, the men drag themselves onto Elephant Island.",
+     "spoken": "April fifteenth, nineteen sixteen. After a week in open boats, the men drag themselves onto Elephant Island.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "snow",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Elephant Island, Apr 15 1916"
+     },
+     "hud": {
+      "label": "DAYS WITHOUT LAND",
+      "value": 497,
+      "unit": "DAYS",
+      "sub": "since leaving South Georgia"
+     }
+    },
+    {
+     "text": "It is the first solid ground they have touched in four hundred and ninety-seven days.",
+     "spoken": "It is the first solid ground they have touched in four hundred and ninety-seven days.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS WITHOUT LAND",
+      "value": 497,
+      "unit": "DAYS",
+      "sub": "Dec 5 1914 to Apr 15 1916"
+     }
+    },
+    {
+     "text": "But no ship will ever come looking for them here.",
+     "spoken": "But no ship will ever come looking for them here.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "tag": "FAR FROM SHIPPING ROUTES"
+    },
+    {
+     "text": "The nearest help is the whaling stations on South Georgia, about eight hundred miles away, across the Southern Ocean.",
+     "spoken": "The nearest help is the whaling stations on South Georgia, about eight hundred miles away, across the Southern Ocean.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 0,
+      "unit": "KM",
+      "sub": "about 1,300 km to go"
+     }
+    },
+    {
+     "text": "Shackleton picks five men. Their boat, the James Caird, is just twenty-two and a half feet long.",
+     "spoken": "Shackleton picks five men. Their boat, the James Caird, is just twenty-two and a half feet long.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 0,
+      "unit": "KM",
+      "sub": "boat: 6.9 m long"
+     }
+    },
+    {
+     "text": "April twenty-fourth, they push off. Twenty-two men stay behind on the beach, under Frank Wild.",
+     "spoken": "April twenty-fourth, they push off. Twenty-two men stay behind on the beach, under Frank Wild.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "Apr 24 1916"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 83,
+      "unit": "KM",
+      "sub": "45 nautical miles by dawn"
+     },
+     "tag": "22 LEFT BEHIND"
+    },
+    {
+     "text": "Navigator Frank Worsley can only fix their position by catching the sun for a moment, while the boat pitches and rolls.",
+     "spoken": "Navigator Frank Wurz-lee can only fix their position by catching the sun for a moment, while the boat pitches and rolls.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "rain",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 441,
+      "unit": "KM",
+      "sub": "238 nautical miles by Apr 29"
+     }
+    },
+    {
+     "text": "One wrong sighting, and they miss the island entirely.",
+     "spoken": "One wrong sighting, and they miss the island entirely.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "map",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 840,
+      "unit": "KM",
+      "sub": "about 250 nautical miles to go"
+     }
+    },
+    {
+     "text": "On the fourteenth day, they see the cliffs of South Georgia.",
+     "spoken": "On the fourteenth day, they see the cliffs of South Georgia.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "May 8 1916"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 1200,
+      "unit": "KM",
+      "sub": "land in sight"
+     }
+    },
+    {
+     "text": "Then the wind rises into what Shackleton called \"one of the worst hurricanes any of us had ever experienced.\"",
+     "spoken": "Then the wind rises into what Shackleton called \"one of the worst hurricanes any of us had ever experienced.\"",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 1200,
+      "unit": "KM",
+      "sub": "storm for more than 24 hours"
+     },
+     "tag": "HURRICANE"
+    },
+    {
+     "text": "Land is right in front of them. And the storm is driving them toward the rocks.",
+     "spoken": "Land is right in front of them. And the storm is driving them toward the rocks.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Three men cross South Georgia's mountains in 36 hours, and after four rescue tries every man is saved.",
+   "titles": [
+    "36 Hours Across Mountains No One Had Crossed (Part 3)",
+    "Part 3: Did Shackleton Get His Men Home?",
+    "The Fourth Rescue Ship, Part 3"
+   ],
+   "description": "Landing on the wrong side of South Georgia, Shackleton and two men crossed its unmapped mountains on foot. Then they had to go back for the 22 left behind.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "antarctica",
+    "shackleton",
+    "endurance",
+    "exploration",
+    "truestories",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "May tenth, nineteen sixteen. After seventeen days at sea, the James Caird lands in a tiny cove on South Georgia.",
+     "spoken": "May tenth, nineteen sixteen. After seventeen days at sea, the James Caird lands in a tiny cove on South Georgia.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "snow",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "May 10 1916"
+     },
+     "hud": {
+      "label": "DISTANCE SAILED",
+      "value": 1300,
+      "unit": "KM",
+      "sub": "about 800 miles"
+     }
+    },
+    {
+     "text": "But they have landed on the wrong side of the island.",
+     "spoken": "But they have landed on the wrong side of the island.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "map",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The whaling stations are on the far coast, behind mountains and glaciers no one has ever crossed.",
+     "spoken": "The whaling stations are on the far coast, behind mountains and glaciers no one has ever crossed.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "snow",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "King Haakon Bay"
+     },
+     "tag": "UNCROSSED INTERIOR"
+    },
+    {
+     "text": "Three men stay at the cove. Shackleton, Worsley and Tom Crean set off on foot.",
+     "spoken": "Three men stay at the cove. Shackleton, Wurz-lee and Tom Crean set off on foot.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "two_figures",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS ON FOOT",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "May 19 1916"
+     }
+    },
+    {
+     "text": "They carry almost nothing. They walk through the night, up ice and down glaciers.",
+     "spoken": "They carry almost nothing. They walk through the night, up ice and down glaciers.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS ON FOOT",
+      "value": 12,
+      "unit": "HRS",
+      "sub": "climbing the ridges"
+     }
+    },
+    {
+     "text": "They do not stop for thirty-six hours.",
+     "spoken": "They do not stop for thirty-six hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS ON FOOT",
+      "value": 36,
+      "unit": "HRS",
+      "sub": "no rest"
+     }
+    },
+    {
+     "text": "May twentieth. Three filthy, bearded men walk into Stromness whaling station. The manager does not recognize them.",
+     "spoken": "May twentieth. Three filthy, bearded men walk into Strom-ness whaling station. The manager does not recognize them.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "Stromness, May 20 1916"
+     },
+     "hud": {
+      "label": "HOURS ON FOOT",
+      "value": 36,
+      "unit": "HRS",
+      "sub": "they made it"
+     }
+    },
+    {
+     "text": "But twenty-two men are still on Elephant Island.",
+     "spoken": "But twenty-two men are still on Elephant Island.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS WAITING",
+      "value": 26,
+      "unit": "DAYS",
+      "sub": "since the boat left"
+     }
+    },
+    {
+     "text": "Three rescue ships are turned back by ice and storms.",
+     "spoken": "Three rescue ships are turned back by ice and storms.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "snow",
+      "subject": "boat",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS WAITING",
+      "value": 79,
+      "unit": "DAYS",
+      "sub": "attempt three fails"
+     },
+     "tag": "3 ATTEMPTS FAIL"
+    },
+    {
+     "text": "On the fourth try, the Chilean tug Yelcho, under Luis Pardo, reaches the island. August thirtieth, nineteen sixteen.",
+     "spoken": "On the fourth try, the Chilean tug Yel-cho, under Loo-ees Par-doh, reaches the island. August thirtieth, nineteen sixteen.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "Aug 30 1916"
+     },
+     "hud": {
+      "label": "DAYS WAITING",
+      "value": 128,
+      "unit": "DAYS",
+      "sub": "rescue"
+     }
+    },
+    {
+     "text": "One hundred and twenty-eight days after the James Caird left, every man on that beach is alive.",
+     "spoken": "One hundred and twenty-eight days after the James Caird left, every man on that beach is alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "SURVIVORS",
+      "value": 22,
+      "unit": "OF 22",
+      "sub": "Elephant Island party"
+     }
+    },
+    {
+     "text": "The ship was lost. The expedition failed. But not one of his twenty-eight men died.",
+     "spoken": "The ship was lost. The expedition failed. But... not one of his twenty-eight men died.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "SURVIVORS",
+      "value": 28,
+      "unit": "OF 28",
+      "sub": "the whole Endurance crew"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
