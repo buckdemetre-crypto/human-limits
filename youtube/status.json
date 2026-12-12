@@ -1,10 +1,6 @@
 {
- "alert": {
-  "t": 1796987899509,
-  "text": "Dec 11 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why.",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/actions/runs/48771794525"
- },
- "status": "Pipeline failed",
+ "alert": null,
+ "status": "Batch ready",
  "events": [
   {
    "t": 1796815654535,
@@ -21,33 +17,38 @@
   {
    "t": 1796987899509,
    "text": "⚠ Dec 11 batch failed at story (the Claude task didn't deliver it). Both tries failed; open the run to see why. https://github.com/buckdemetre-crypto/human-limits/actions/runs/48771794525"
+  },
+  {
+   "t": 1797064680644,
+   "text": "New batch: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-11T11:18:19Z",
+ "updatedAt": "2026-12-12T08:38:00Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 10): Baby Jessica, 58 hours trapped in a Texas well (1987).",
+  "Latest batch (Dec 12): Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 10",
-  "desc": "Baby Jessica, 58 hours trapped in a Texas well (1987), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-10",
+  "status": "Dec 12",
+  "desc": "Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-12",
   "details": [
-   "Part 1: Jessica falls into an 8-inch well, wedges 22 feet down, and rescuers hit solid rock.",
-   "Part 2: Limestone breaks the drills; she sings Winnie-the-Pooh; the breakthrough is only two inches wide.",
-   "Part 3: A water jet cuts the last rock and a paramedic slides her out after 58 hours, live on TV.",
-   "Check: Depth: most sources say 22 ft; a 1987 Deseret News report says she was lodged 19 ft down.",
-   "Check: Rescue time: TIME says nearly 8 p.m. Friday; a Deseret News archive says afternoon. Script says 'Friday night'.",
-   "Check: Rescue completion: Wikipedia says shaft and tunnel finished 45 hours after the fall; TIME says breakthrough (2-inch hole) after more than 40 hours, Friday 4 a.m. Script uses both.",
+   "Part 1: The Endurance is trapped, crushed and sunk, and the ice floe the men live on breaks apart.",
+   "Part 2: Stranded on Elephant Island, Shackleton sails a 22-foot boat 800 miles toward South Georgia and into a hurricane.",
+   "Part 3: Three men cross South Georgia's mountains in 36 hours, and after four rescue tries every man is saved.",
+   "Check: Elephant Island landing: April 15 (History.com, Cool Antarctica) vs April 16 (PBS NOVA). Script uses April 15.",
+   "Check: James Caird voyage length: 16 days (History.com) vs 17 days (PBS, Wikipedia). Script says seventeen.",
+   "Check: Distance: about 800 miles (PBS, History.com) vs 700 nautical miles / 1,300 km (Wikipedia); same distance in different units. History.com caption also says 750 miles.",
    "Voice: Chatterbox (voice G)",
-   "Voice note: Part 1, beat 1 never got a clean take (words off (0.76)): \"October fourteenth, nineteen eighty-seven. An eighteen-month\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.90)): \"It's an old, abandoned water well. Its opening was covered o\"",
-   "Voice note: Part 2, beat 2 never got a clean take (words off (0.88)): \"So volunteers crawl into a tunnel about twenty inches across\""
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.76)): \"Twenty-eight men. One ship. And for four hundred and ninety-\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.89)): \"The Endurance is locked in pack ice in the Weddell Sea, just\"",
+   "Voice note: Part 1, beat 7 never got a clean take (words off (0.90)): \"October twenty-seventh. The hull is breaking apart. Shacklet\""
   ]
  },
  "story_log": [
+  "Dec 12: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)",
   "Dec 10: Baby Jessica, 58 hours trapped in a Texas well (1987)",
   "Dec 9: Joe Simpson, the rope cut on Siula Grande (1985)",
   "Dec 8: Apollo 13, oxygen tank explosion on the way to the Moon (1970)",
@@ -60,19 +61,19 @@
  ],
  "next": [
   {
-   "t": 1796956200000,
+   "t": 1797129000000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1796959800000,
+   "t": 1797132600000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1796963400000,
+   "t": 1797136200000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1796969820000,
+   "t": 1797142620000,
    "text": "Next nightly batch"
   }
  ]

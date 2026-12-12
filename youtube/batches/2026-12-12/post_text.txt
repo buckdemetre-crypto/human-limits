@@ -1,0 +1,44 @@
+STORY: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)
+
+PART 1
+Titles:
+- 28 Men, One Ship, and Ice That Never Let Go (Part 1)
+- Part 1: The Ship the Antarctic Swallowed
+- 497 Days Without Touching Land, Part 1
+Description:
+In 1915, Ernest Shackleton's ship Endurance froze into the Antarctic pack ice and was slowly crushed. Then the ice his 28 men were living on began to break apart.
+Hashtags: #survival #humanlimits #truestory #history #antarctica #shackleton #endurance #exploration #truestories #shorts
+
+PART 2
+Titles:
+- 800 Miles in a 22-Foot Boat (Part 2)
+- Part 2: The Only Way Out Was Across the Southern Ocean
+- Six Men, One Lifeboat, One Chance, Part 2
+Description:
+With no one coming to look for them, Shackleton took five men and a tiny lifeboat across the Southern Ocean. Within sight of land, a hurricane hit.
+Hashtags: #survival #humanlimits #truestory #history #antarctica #shackleton #endurance #exploration #truestories #shorts
+
+PART 3
+Titles:
+- 36 Hours Across Mountains No One Had Crossed (Part 3)
+- Part 3: Did Shackleton Get His Men Home?
+- The Fourth Rescue Ship, Part 3
+Description:
+Landing on the wrong side of South Georgia, Shackleton and two men crossed its unmapped mountains on foot. Then they had to go back for the 22 left behind.
+Hashtags: #survival #humanlimits #truestory #history #antarctica #shackleton #endurance #exploration #truestories #shorts
+
+CHECK BEFORE POSTING:
+- Elephant Island landing: April 15 (History.com, Cool Antarctica) vs April 16 (PBS NOVA). Script uses April 15.
+- James Caird voyage length: 16 days (History.com) vs 17 days (PBS, Wikipedia). Script says seventeen.
+- Distance: about 800 miles (PBS, History.com) vs 700 nautical miles / 1,300 km (Wikipedia); same distance in different units. History.com caption also says 750 miles.
+- South Georgia crossing start: May 18 (Wikipedia) vs May 19 (PBS, Cool Antarctica); arrival at Stromness May 20.
+- 'Twenty-eight men survived' refers to the Endurance (Weddell Sea) party only; the expedition's separate Ross Sea party lost three men.
+- Hud values 200 and 447 'days in the ice' and 79 'days waiting' are computed from dates, not quoted figures; 840 km is derived from 250 nmi to go on May 4.
+
+SOURCES:
+- https://www.pbs.org/wgbh/nova/shackletonexped/1914/timeline.html
+- https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird
+- https://www.history.com/news/shackleton-endurance-survival
+- https://www.coolantarctica.com/Antarctica%20fact%20file/History/Ernest_Shackleton_map_time_line.php
+- https://en.wikipedia.org/wiki/Endurance_(1912_ship)
+- https://www.amnh.org/learn-teach/curriculum-collections/antarctica/exploration/the-voyage-of-the-james-caird
