@@ -21,33 +21,38 @@
   {
    "t": 1797064680644,
    "text": "New batch: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797147206604,
+   "text": "New batch: Quecreek Mine, nine miners trapped by a flood 240 feet down (2002). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-12T08:38:00Z",
+ "updatedAt": "2026-12-13T07:33:26Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 12): Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915).",
+  "Latest batch (Dec 13): Quecreek Mine, nine miners trapped by a flood 240 feet down (2002).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 12",
-  "desc": "Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-12",
+  "status": "Dec 13",
+  "desc": "Quecreek Mine, nine miners trapped by a flood 240 feet down (2002), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-13",
   "details": [
-   "Part 1: The Endurance is trapped, crushed and sunk, and the ice floe the men live on breaks apart.",
-   "Part 2: Stranded on Elephant Island, Shackleton sails a 22-foot boat 800 miles toward South Georgia and into a hurricane.",
-   "Part 3: Three men cross South Georgia's mountains in 36 hours, and after four rescue tries every man is saved.",
-   "Check: Elephant Island landing: April 15 (History.com, Cool Antarctica) vs April 16 (PBS NOVA). Script uses April 15.",
-   "Check: James Caird voyage length: 16 days (History.com) vs 17 days (PBS, Wikipedia). Script says seventeen.",
-   "Check: Distance: about 800 miles (PBS, History.com) vs 700 nautical miles / 1,300 km (Wikipedia); same distance in different units. History.com caption also says 750 miles.",
+   "Part 1: A bad map sends a wall of water into the Quecreek Mine and nine men are trapped 240 feet down.",
+   "Part 2: An air hole finds them alive, they tie themselves together, and the rescue drill snaps 105 feet down.",
+   "Part 3: The broken bit is fished out, the drill breaks through, and all nine come up alive after 77 hours.",
+   "Check: Water volume varies widely by source (50, 60, 75 or 150 million gallons), so the script says only 'millions of gallons'.",
+   "Check: Timing of the first taps differs: CBS says right after the air hole broke through (about 5 AM), Wikipedia says three bangs at 5:12 AM and nine taps at 11:40 AM.",
+   "Check: Hours shown are counted from the 9 PM breach; Fogle surfaced about 1 AM Sunday and Popernack at 2:45 AM, about 77 to 78 hours.",
    "Voice: Chatterbox (voice G)",
-   "Voice note: Part 1, beat 1 never got a clean take (words off (0.76)): \"Twenty-eight men. One ship. And for four hundred and ninety-\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.89)): \"The Endurance is locked in pack ice in the Weddell Sea, just\"",
-   "Voice note: Part 1, beat 7 never got a clean take (words off (0.90)): \"October twenty-seventh. The hull is breaking apart. Shacklet\""
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.77)): \"It was just before nine at night, July twenty-fourth, two th\"",
+   "Voice note: Part 1, beat 3 never got a clean take (rushed): \"Their map said the old, flooded mine next door was a safe di\"",
+   "Voice note: Part 1, beat 5 never got a clean take (rushed): \"A wall of water about four feet high burst through the coal.\""
   ]
  },
  "story_log": [
+  "Dec 13: Quecreek Mine, nine miners trapped by a flood 240 feet down (2002)",
   "Dec 12: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)",
   "Dec 10: Baby Jessica, 58 hours trapped in a Texas well (1987)",
   "Dec 9: Joe Simpson, the rope cut on Siula Grande (1985)",
@@ -61,19 +66,19 @@
  ],
  "next": [
   {
-   "t": 1797129000000,
+   "t": 1797215400000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797132600000,
+   "t": 1797219000000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797136200000,
+   "t": 1797222600000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797142620000,
+   "t": 1797229020000,
    "text": "Next nightly batch"
   }
  ]
