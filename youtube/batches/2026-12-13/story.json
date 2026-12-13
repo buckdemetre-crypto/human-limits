@@ -1,0 +1,577 @@
+{
+ "story": "Quecreek Mine, nine miners trapped by a flood 240 feet down (2002)",
+ "summary": "Nine Pennsylvania coal miners trapped by floodwater 240 feet underground tie themselves together, and all nine are pulled out alive 77 hours later.",
+ "date": "2026-12-13",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Quecreek_Mine_rescue",
+  "https://www.cbsnews.com/pittsburgh/news/20-years-later-timeline-quecreek-mine-rescue/",
+  "https://content.time.com/time/specials/packages/article/0,28804,1977927_1977934_1977974,00.html",
+  "https://www2.ljworld.com/news/2002/jul/29/rescued_miners_recount/",
+  "https://www.cbsnews.com/news/miners-stuck-together",
+  "https://www.cbsnews.com/pittsburgh/news/quecreek-miner-recounts-story-of-survival/",
+  "https://www.msha.gov/sites/default/files/Data_Reports/QuecreekInvestigationReport.pdf"
+ ],
+ "check": [
+  "Water volume varies widely by source (50, 60, 75 or 150 million gallons), so the script says only 'millions of gallons'.",
+  "Timing of the first taps differs: CBS says right after the air hole broke through (about 5 AM), Wikipedia says three bangs at 5:12 AM and nine taps at 11:40 AM.",
+  "Hours shown are counted from the 9 PM breach; Fogle surfaced about 1 AM Sunday and Popernack at 2:45 AM, about 77 to 78 hours.",
+  "Pronunciation of Quecreek is set as 'Que Creek'; adjust if the voice says it wrong."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A bad map sends a wall of water into the Quecreek Mine and nine men are trapped 240 feet down.",
+   "titles": [
+    "Part 1: Nine Miners, 240 Feet Down, and a Map That Was Wrong",
+    "Part 1: The Night a Coal Mine Filled With Water",
+    "Part 1: Trapped Under a Pennsylvania Farm (Quecreek 2002)"
+   ],
+   "description": "In July 2002, nine coal miners broke into a flooded old mine 240 feet under a Pennsylvania farm. Their crewmates escaped, but they were left in a black tunnel with the water still rising.",
+   "beats": [
+    {
+     "text": "Two hundred forty feet under a Pennsylvania farm, nine coal miners cut into a wall with millions of gallons of water behind it.",
+     "spoken": "Two hundred forty feet under a Pennsylvania farm, nine coal miners cut into a wall with millions of gallons of water behind it.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "73 m below the surface"
+     }
+    },
+    {
+     "text": "It was just before nine at night, July twenty-fourth, two thousand two, at the Quecreek Mine in Somerset County.",
+     "spoken": "It was just before nine at night, July twenty-fourth, two thousand two, at the Que Creek Mine in Somerset County.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "medium",
+      "stamp": "Somerset County, PA"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "73 m below the surface"
+     }
+    },
+    {
+     "text": "Their map said the old, flooded mine next door was a safe distance away.",
+     "spoken": "Their map said the old, flooded mine next door was a safe distance away.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "73 m below the surface"
+     }
+    },
+    {
+     "text": "The map was wrong.",
+     "spoken": "The map... was wrong.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "close"
+     },
+     "tag": "BAD MAP"
+    },
+    {
+     "text": "A wall of water about four feet high burst through the coal.",
+     "spoken": "A wall of water about four feet high burst through the coal.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": "Jul 24 2002"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "water floods the tunnels"
+     },
+     "tag": "MINE BREACH · 9 PM"
+    },
+    {
+     "text": "Miner Dennis Hall kept calling to warn the other crew of nine working nearby. All nine of them escaped.",
+     "spoken": "Miner Dennis Hall kept calling to warn the other crew of nine working nearby. All nine of them escaped.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Crew boss Randy Fogle's men waded and swam through the rising water in heavy gear, looking for a way out.",
+     "spoken": "Crew boss Randy Foe-gull's men waded and swam through the rising water in heavy gear, looking for a way out.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "no exit reachable"
+     }
+    },
+    {
+     "text": "There wasn't one.",
+     "spoken": "There wasn't one.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "tag": "NINE MEN TRAPPED"
+    },
+    {
+     "text": "They climbed to the highest ground they could find, in a dark tunnel, with the water still coming.",
+     "spoken": "They climbed to the highest ground they could find, in a dark tunnel, with the water still coming.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "73 m, no way up"
+     }
+    },
+    {
+     "text": "Up on the surface, nobody knew exactly where they were... or whether they were still breathing.",
+     "spoken": "Up on the surface, nobody knew exactly where they were... or whether they were still breathing.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "group",
+      "shot": "wide"
+     }
+    }
+   ],
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mining",
+    "rescue",
+    "quecreek",
+    "coalminers",
+    "pennsylvania",
+    "history",
+    "shorts"
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "An air hole finds them alive, they tie themselves together, and the rescue drill snaps 105 feet down.",
+   "titles": [
+    "Part 2: Tapping on the Pipe, 240 Feet Below",
+    "Part 2: They Wrote Goodbye Notes and Tied Themselves Together",
+    "Part 2: The Rescue Drill Broke With Nine Men Waiting"
+   ],
+   "description": "Rescuers drilled blind into a farm field and heard tapping from below. Then the men wrote goodbye notes, and the only rescue drill snapped off in the hole.",
+   "beats": [
+    {
+     "text": "Rescuers raced to the Arnold family's farm. Using GPS and mine maps, they picked one spot in a field, and a drill started down.",
+     "spoken": "Rescuers raced to the Arnold family's farm. Using GPS and mine maps, they picked one spot in a field, and a drill started down.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Dormel Farms, Jul 25"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 5,
+      "unit": "H",
+      "sub": "2:05 AM Thursday"
+     }
+    },
+    {
+     "text": "Three hours later, a six and a half inch hole broke into the mine. They shut off the drill and listened.",
+     "spoken": "Three hours later, a six and a half inch hole broke into the mine. They shut off the drill and listened.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 8,
+      "unit": "H",
+      "sub": "5:06 AM, 6.5 in air hole"
+     }
+    },
+    {
+     "text": "Then came the sound. Tapping on the pipe.",
+     "spoken": "Then came the sound... Tapping on the pipe.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "tag": "SIGNS OF LIFE"
+    },
+    {
+     "text": "Someone was alive. Compressors forced heated air down the hole, to keep them breathing and push back the water.",
+     "spoken": "Someone was alive. Compressors forced heated air down the hole, to keep them breathing and push back the water.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 9,
+      "unit": "H",
+      "sub": "air pumped from the surface"
+     }
+    },
+    {
+     "text": "Below, the men sat in three to four feet of water. The air was about fifty degrees.",
+     "spoken": "Below, the men sat in three to four feet of water. The air was about fifty degrees.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 12,
+      "unit": "H",
+      "sub": "air 50°F / 10°C"
+     }
+    },
+    {
+     "text": "Around noon Thursday, Blaine Mayhugh asked his boss for a pen. The men wrote goodbye notes to their families.",
+     "spoken": "Around noon Thursday, Blaine May-hew asked his boss for a pen. The men wrote goodbye notes to their families.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 15,
+      "unit": "H",
+      "sub": "noon Thursday"
+     }
+    },
+    {
+     "text": "Then they tied themselves together, so if they drowned, all nine bodies would be found.",
+     "spoken": "Then they tied themselves together, so if they drowned, all nine bodies would be found.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "tag": "LIVE OR DIE TOGETHER"
+    },
+    {
+     "text": "Up top, a huge drill began cutting a thirty inch rescue hole. Early Friday, one hundred five feet down, the drill bit snapped off.",
+     "spoken": "Up top, a huge drill began cutting a thirty inch rescue hole. Early Friday, one hundred five feet down, the drill bit snapped off.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": "Jul 26 2002"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 28,
+      "unit": "H",
+      "sub": "1:12 AM Friday, bit lost at 105 ft"
+     }
+    },
+    {
+     "text": "The only way to reach nine men was now blocked by a broken piece of steel.",
+     "spoken": "The only way to reach nine men... was now blocked, by a broken piece of steel.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "Jul 26"
+     },
+     "tag": "RESCUE DRILL BROKEN"
+    }
+   ],
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mining",
+    "rescue",
+    "quecreek",
+    "coalminers",
+    "pennsylvania",
+    "history",
+    "shorts"
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "The broken bit is fished out, the drill breaks through, and all nine come up alive after 77 hours.",
+   "titles": [
+    "Part 3: Breakthrough at 239.6 Feet",
+    "Part 3: How All Nine Quecreek Miners Came Home",
+    "Part 3: 77 Hours Later, One Man at a Time"
+   ],
+   "description": "After 77 hours, the drill broke through and a phone went down the hole. One by one, a steel cage brought all nine miners back into the lights.",
+   "beats": [
+    {
+     "text": "A machine shop in Big Run built a tool to fish the broken bit out. It came up Friday afternoon.",
+     "spoken": "A machine shop in Big Run built a tool to fish the broken bit out. It came up Friday afternoon.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "day",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 43,
+      "unit": "H",
+      "sub": "4:09 PM Friday"
+     }
+    },
+    {
+     "text": "Meanwhile, pumps pulled thousands of gallons a minute out of the mine. The water had stopped rising.",
+     "spoken": "Meanwhile, pumps pulled thousands of gallons a minute out of the mine. The water had stopped rising.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 50,
+      "unit": "H",
+      "sub": "up to 27,000 gallons a minute"
+     }
+    },
+    {
+     "text": "Below, the men huddled together and wrapped themselves around whoever was coldest.",
+     "spoken": "Below, the men huddled together and wrapped themselves around whoever was coldest.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Saturday, ten sixteen at night. The drill broke through at two hundred thirty nine point six feet.",
+     "spoken": "Saturday, ten sixteen at night. The drill broke through at two hundred thirty nine point six feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": "Jul 27 2002"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 73,
+      "unit": "H",
+      "sub": "breakthrough at 239.6 ft"
+     },
+     "tag": "BREAKTHROUGH"
+    },
+    {
+     "text": "Rescuers lowered a phone with a glow stick tied to it.",
+     "spoken": "Rescuers lowered a phone with a glow stick tied to it.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 74,
+      "unit": "H",
+      "sub": "10:53 PM Saturday"
+     }
+    },
+    {
+     "text": "All nine were alive.",
+     "spoken": "All nine... were alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "close"
+     },
+     "tag": "9 OF 9 ALIVE"
+    },
+    {
+     "text": "Just before one on Sunday morning, Randy Fogle rode a steel cage to the surface first. About every fifteen minutes, another man followed.",
+     "spoken": "Just before one on Sunday morning, Randy Foe-gull rode a steel cage to the surface first. About every fifteen minutes, another man followed.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": "Jul 28 2002"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 76,
+      "unit": "H",
+      "sub": "1 AM Sunday"
+     }
+    },
+    {
+     "text": "At two forty-five, Mark Popernack, the last of them, came up into the lights and gave a thumbs up.",
+     "spoken": "At two forty-five, Mark Popper-nack, the last of them, came up into the lights and gave a thumbs up.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 78,
+      "unit": "H",
+      "sub": "2:45 AM, all out"
+     }
+    },
+    {
+     "text": "Blaine Mayhugh said, \"I didn't think I was going to see my wife and kids again.\"",
+     "spoken": "Blaine May-hew said, \"I didn't think I was going to see my wife and kids again.\"",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "stars",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Nine men tied themselves together to die as one. Instead, all nine came home.",
+     "spoken": "Nine men tied themselves together to die as one. Instead... all nine came home.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "dusk",
+      "weather": "stars",
+      "subject": "group",
+      "shot": "wide"
+     }
+    }
+   ],
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mining",
+    "rescue",
+    "quecreek",
+    "coalminers",
+    "pennsylvania",
+    "history",
+    "shorts"
+   ]
+  }
+ ]
+}
