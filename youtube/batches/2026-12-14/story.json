@@ -1,0 +1,632 @@
+{
+ "story": "Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007)",
+ "summary": "A German paraglider is pulled into a thunderstorm over Australia, blacks out near 32,600 feet, and wakes up still flying; a second pilot caught in the same storm does not survive.",
+ "date": "2026-12-14",
+ "sources": [
+  "https://www.spokesman.com/stories/2007/feb/17/storm-sends-paraglider-higher-than-everest/",
+  "https://www.cbsnews.com/news/paraglider-cheats-death-in-thunderstorm",
+  "https://cloudappreciationsociety.org/?p=1081",
+  "https://avweb.com/news/paraglider-survives-thunderstorm-encounter/",
+  "https://en.wikipedia.org/wiki/Ewa_Wi%C5%9Bnierska",
+  "https://www.aol.com/survived-getting-sucked-storm-while-193500373.html"
+ ],
+ "check": [
+  "Peak altitude: AP and The Age give 32,612 ft (9,946 m); Wikipedia gives 10,054 m (32,986 ft) by GPS.",
+  "Time unconscious: AP says more than 30 minutes, The Age more than 40, a later interview about 45, AvWeb about an hour. Script says 'around forty minutes'.",
+  "Altitude when she woke: AvWeb says about 20,000 ft, a later interview about 22,966 ft. Script says 'around twenty thousand feet'.",
+  "Radio call altitude: AP says 13,123 ft (4,000 m); a later interview says about 5,000 m. HUD uses 13,123.",
+  "He Zhongpin's cause of death: AP says apparently lack of oxygen and extreme cold; Wikipedia says lightning. Script gives no cause.",
+  "Climb rate: about 20 m/s (Cloud Appreciation Society); Wikipedia says up to 21 m/s. Start of the climb at 2,500 ft is from AP.",
+  "Landing distance from launch varies (60 km per Wikipedia, 54 miles per a later interview); script gives none."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Training near Manilla, Ewa Wisnierska is caught by a thunderstorm updraft and starts shooting upward.",
+   "titles": [
+    "A Storm Carried Her Higher Than Everest (Part 1)",
+    "She Was Paragliding When the Sky Pulled Her Up (Part 1)",
+    "The Updraft That Wouldn't Let Go (Part 1)"
+   ],
+   "description": "In 2007 a German champion paraglider was training in Australia when a storm cloud caught her wing. Within minutes she was climbing faster than an elevator, with no way down.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "paragliding",
+    "thunderstorm",
+    "storm",
+    "extremesports",
+    "australia",
+    "everest",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "A thunderstorm carried her higher than Mount Everest.",
+     "spoken": "A thunderstorm carried her higher than Mount Everest.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "day",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 32612,
+      "unit": "FT",
+      "sub": "9,946 m, her GPS peak"
+     }
+    },
+    {
+     "text": "And when she got there, she was unconscious, and coated in ice.",
+     "spoken": "And when she got there, she was unconscious, and coated in ice.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "February fourteenth, two thousand seven. Near Manilla, Australia.",
+     "spoken": "February fourteenth, two thousand seven. Near Manilla, Australia.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "MANILLA, NSW · FEB 14, 2007"
+     }
+    },
+    {
+     "text": "Ewa Wisnierska is thirty-five, a German paraglider who won the World Cup in two thousand five.",
+     "spoken": "Ava Vish-nyer-ska is thirty-five, a German paraglider who won the World Cup in two thousand five.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "The world championships start next week. Today she's practicing. No engine. Just a fabric wing, a harness, and rising air.",
+     "spoken": "The world championships start next week. Today she's practicing. No engine. Just a fabric wing, a harness, and rising air.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "day",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Behind her, storm clouds merge into one giant cumulonimbus, a thunderhead miles tall.",
+     "spoken": "Behind her, storm clouds merge into one giant cumulonimbus, a thunderhead miles tall.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "wide"
+     },
+     "tag": "STORM CELLS MERGING"
+    },
+    {
+     "text": "She tries to fly around it. A Chinese pilot, He Zhongpin, is out in this weather too.",
+     "spoken": "She tries to fly around it. A Chinese pilot, Huh Jong-pin, is out in this weather too.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Then the air under her wing starts rising. Fast.",
+     "spoken": "Then the air under her wing starts rising. Fast.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "gauge",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "From twenty-five hundred feet, she shoots up at about twenty meters a second. Roughly sixty-five feet, every second.",
+     "spoken": "From twenty-five hundred feet, she shoots up at about twenty meters a second. Roughly sixty-five feet, every second.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 2500,
+      "unit": "FT",
+      "sub": "rising ~65 ft every second"
+     },
+     "tag": "CAUGHT IN THE UPDRAFT"
+    },
+    {
+     "text": "Nothing she does brings her down. The wing keeps going up.",
+     "spoken": "Nothing she does brings her down. The wing keeps going up.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "rain",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "At thirteen thousand feet, she gets on the radio. She tells her team she can't do anything.",
+     "spoken": "At thirteen thousand feet, she gets on the radio. She tells her team she can't do anything.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "rain",
+      "subject": "radio",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 13123,
+      "unit": "FT",
+      "sub": "4,000 m, her radio call"
+     }
+    },
+    {
+     "text": "And she's still climbing.",
+     "spoken": "And she's... still climbing.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 32612,
+      "unit": "FT",
+      "sub": "where this climb ends"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Inside the cloud, hail, lightning and minus fifty degrees; she blacks out and her glider keeps climbing past Everest's height.",
+   "titles": [
+    "She Blacked Out Inside a Thunderstorm (Part 2)",
+    "Unconscious at 32,612 Feet With No Plane (Part 2)",
+    "Her GPS Kept Logging While She Was Out Cold (Part 2)"
+   ],
+   "description": "Hail, lightning and air near minus fifty: Ewa Wisnierska's last radio call said she was still climbing. Then she passed out, and her glider kept flying.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "paragliding",
+    "thunderstorm",
+    "lightning",
+    "hail",
+    "extremesports",
+    "everest",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "A storm is sucking her upward at sixty-five feet a second, and her wing can't fight it.",
+     "spoken": "A storm is sucking her upward at sixty-five feet a second, and her wing can't fight it.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 13123,
+      "unit": "FT",
+      "sub": "4,000 m, her radio call"
+     }
+    },
+    {
+     "text": "Inside the cloud, it goes dark. She can't see anything. Hail hammers her wing.",
+     "spoken": "Inside the cloud, it goes dark. She can't see anything. Hail hammers her wing.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "rain",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Hailstones the size of oranges. Lightning in front of her, and behind her.",
+     "spoken": "Hailstones the size of oranges. Lightning in front of her, and behind her.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "tag": "HAIL THE SIZE OF ORANGES"
+    },
+    {
+     "text": "The temperature falls toward minus fifty degrees Celsius. Ice starts building up on her.",
+     "spoken": "The temperature falls toward minus fifty degrees Celsius. Ice starts building up on her.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "gauge",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "She knows the theory. Up here, her chances are almost zero.",
+     "spoken": "She knows the theory. Up here, her chances are almost zero.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Without oxygen, the air up here is too thin to keep a person awake.",
+     "spoken": "Without oxygen, the air up here is too thin to keep a person awake.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Then Ewa blacks out.",
+     "spoken": "Then... Ava blacks out.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "tag": "PILOT UNCONSCIOUS"
+    },
+    {
+     "text": "Her glider doesn't stop. Slumped in her harness, she flies on, with nobody steering.",
+     "spoken": "Her glider doesn't stop. Slumped in her harness, she flies on, with nobody steering.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Her GPS keeps logging. Twenty-five thousand feet.",
+     "spoken": "Her GPS keeps logging. Twenty-five thousand feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 25000,
+      "unit": "FT",
+      "sub": "GPS still logging"
+     }
+    },
+    {
+     "text": "Thirty thousand.",
+     "spoken": "Thirty thousand.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 30000,
+      "unit": "FT",
+      "sub": "GPS still logging"
+     }
+    },
+    {
+     "text": "It peaks at thirty-two thousand, six hundred and twelve feet. Higher than the summit of Everest. As high as airliners cruise.",
+     "spoken": "It peaks at thirty-two thousand, six hundred and twelve feet. Higher than the summit of Everest. As high as airliners cruise.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 32612,
+      "unit": "FT",
+      "sub": "Everest is 29,032 ft"
+     }
+    },
+    {
+     "text": "Somewhere in the same storm, also lost in the cloud, is He Zhongpin.",
+     "spoken": "Somewhere in the same storm, also lost in the cloud, is Huh Jong-pin.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Only one of them will land alive.",
+     "spoken": "Only one of them will land alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "two_figures",
+      "shot": "wide"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "She wakes coated in ice, escapes the cloud and lands alive; He Zhongpin, caught in the same storm, does not.",
+   "titles": [
+    "She Woke Up Inside the Storm (Part 3)",
+    "Two Pilots Went Into the Cloud. One Came Back (Part 3)",
+    "How She Came Down From 32,612 Feet (Part 3)"
+   ],
+   "description": "Ewa Wisnierska woke up iced over, still inside the thunderstorm, and somehow brought her glider down to farmland. The Chinese pilot caught in the same storm was not so lucky.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "paragliding",
+    "thunderstorm",
+    "miracle",
+    "extremesports",
+    "australia",
+    "storm",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "She passed out higher than Everest. Now, she wakes up.",
+     "spoken": "She passed out higher than Everest. Now, she wakes up.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 32612,
+      "unit": "FT",
+      "sub": "her peak"
+     }
+    },
+    {
+     "text": "She's been unconscious for around forty minutes.",
+     "spoken": "She's been unconscious for around forty minutes.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "calendar",
+      "shot": "close"
+     },
+     "tag": "~40 MINUTES OUT COLD"
+    },
+    {
+     "text": "She's coated in ice. Still inside the storm. Still around twenty thousand feet up.",
+     "spoken": "She's coated in ice. Still inside the storm. Still around twenty thousand feet up.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 20000,
+      "unit": "FT",
+      "sub": "roughly, when she wakes"
+     }
+    },
+    {
+     "text": "Her fingers are numb. She prays for the cloud to let her go.",
+     "spoken": "Her fingers are numb. She prays for the cloud to let her go.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "snow",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then she breaks out of the cloud, and sees the ground.",
+     "spoken": "Then she breaks out of the cloud, and sees the ground.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "“I could see the Earth coming,” she said later.",
+     "spoken": "I could see the Earth coming, she said later.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Down below, her ground team follows her signal by GPS and radio.",
+     "spoken": "Down below, her ground team follows her signal by GPS and radio.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "More than three hours after takeoff, she lands on farmland. Ice inside her flying suit. Frostbite on her face. Her ears nearly freeze off.",
+     "spoken": "More than three hours after takeoff, she lands on farmland. Ice inside her flying suit. Frostbite on her face. Her ears nearly freeze off.",
+     "reveal": false,
+     "scene": {
+      "setting": "desert",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 0,
+      "unit": "FT",
+      "sub": "on the ground, alive"
+     },
+     "tag": "ALIVE"
+    },
+    {
+     "text": "But He Zhongpin never made it out of that storm.",
+     "spoken": "But Huh Jong-pin never made it out of that storm.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "He was forty-two. He was found forty-seven miles from where he launched.",
+     "spoken": "He was forty-two. He was found forty-seven miles from where he launched.",
+     "reveal": false,
+     "scene": {
+      "setting": "desert",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide"
+     },
+     "tag": "HE ZHONGPIN, 42"
+    },
+    {
+     "text": "A rescue doctor called her survival a medical miracle.",
+     "spoken": "A rescue doctor called her survival a medical miracle.",
+     "reveal": false,
+     "scene": {
+      "setting": "desert",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Two pilots flew into that cloud. One came back down, covered in ice, still breathing.",
+     "spoken": "Two pilots flew into that cloud. One came back down... covered in ice, still breathing.",
+     "reveal": true,
+     "scene": {
+      "setting": "sky",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "ALTITUDE",
+      "value": 32612,
+      "unit": "FT",
+      "sub": "how high she went, and lived"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "stars",
+      "subject": "group",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
