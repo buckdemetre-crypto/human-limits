@@ -25,33 +25,38 @@
   {
    "t": 1797147206604,
    "text": "New batch: Quecreek Mine, nine miners trapped by a flood 240 feet down (2002). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797232374067,
+   "text": "New batch: Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-13T07:33:26Z",
+ "updatedAt": "2026-12-14T07:12:54Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 13): Quecreek Mine, nine miners trapped by a flood 240 feet down (2002).",
+  "Latest batch (Dec 14): Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 13",
-  "desc": "Quecreek Mine, nine miners trapped by a flood 240 feet down (2002), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-13",
+  "status": "Dec 14",
+  "desc": "Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-14",
   "details": [
-   "Part 1: A bad map sends a wall of water into the Quecreek Mine and nine men are trapped 240 feet down.",
-   "Part 2: An air hole finds them alive, they tie themselves together, and the rescue drill snaps 105 feet down.",
-   "Part 3: The broken bit is fished out, the drill breaks through, and all nine come up alive after 77 hours.",
-   "Check: Water volume varies widely by source (50, 60, 75 or 150 million gallons), so the script says only 'millions of gallons'.",
-   "Check: Timing of the first taps differs: CBS says right after the air hole broke through (about 5 AM), Wikipedia says three bangs at 5:12 AM and nine taps at 11:40 AM.",
-   "Check: Hours shown are counted from the 9 PM breach; Fogle surfaced about 1 AM Sunday and Popernack at 2:45 AM, about 77 to 78 hours.",
-   "Voice: Chatterbox (voice G)",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.77)): \"It was just before nine at night, July twenty-fourth, two th\"",
-   "Voice note: Part 1, beat 3 never got a clean take (rushed): \"Their map said the old, flooded mine next door was a safe di\"",
-   "Voice note: Part 1, beat 5 never got a clean take (rushed): \"A wall of water about four feet high burst through the coal.\""
+   "Part 1: Training near Manilla, Ewa Wisnierska is caught by a thunderstorm updraft and starts shooting upward.",
+   "Part 2: Inside the cloud, hail, lightning and minus fifty degrees; she blacks out and her glider keeps climbing past Everest's height.",
+   "Part 3: She wakes coated in ice, escapes the cloud and lands alive; He Zhongpin, caught in the same storm, does not.",
+   "Check: Peak altitude: AP and The Age give 32,612 ft (9,946 m); Wikipedia gives 10,054 m (32,986 ft) by GPS.",
+   "Check: Time unconscious: AP says more than 30 minutes, The Age more than 40, a later interview about 45, AvWeb about an hour. Script says 'around forty minutes'.",
+   "Check: Altitude when she woke: AvWeb says about 20,000 ft, a later interview about 22,966 ft. Script says 'around twenty thousand feet'.",
+   "Voice: Kokoro blend (voice C: michael + onyx)",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.43)): \"February fourteenth, two thousand seven. Near Manilla, Austr\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.67)): \"Ewa Wisnierska is thirty-five, a German paraglider who won t\"",
+   "Voice note: Part 1, beat 7 never got a clean take (words off (0.88)): \"She tries to fly around it. A Chinese pilot, He Zhongpin, is\""
   ]
  },
  "story_log": [
+  "Dec 14: Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007)",
   "Dec 13: Quecreek Mine, nine miners trapped by a flood 240 feet down (2002)",
   "Dec 12: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)",
   "Dec 10: Baby Jessica, 58 hours trapped in a Texas well (1987)",
@@ -66,19 +71,19 @@
  ],
  "next": [
   {
-   "t": 1797215400000,
+   "t": 1797301800000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797219000000,
+   "t": 1797305400000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797222600000,
+   "t": 1797309000000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797229020000,
+   "t": 1797315420000,
    "text": "Next nightly batch"
   }
  ]
