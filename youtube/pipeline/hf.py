@@ -29,6 +29,24 @@ def fmt(v):
     return f"{v:,.0f}" if abs(v) >= 10 or float(v).is_integer() else f"{v:.1f}"
 
 
+def custom_art(n, beat, A, sid):
+    """custom art: if WORK/art/P<n>_B<beat>.svg exists and parses, copy it into the project and return its
+    file name; otherwise (missing or broken SVG) return None so the shot falls back to the kit painter."""
+    src = WORK / "art" / f"P{n}_B{beat + 1}.svg"
+    if not src.exists():
+        return None
+    try:
+        import xml.dom.minidom
+        doc = xml.dom.minidom.parse(str(src))
+        if doc.documentElement.tagName.split(":")[-1] != "svg":
+            raise ValueError("root is not <svg>")
+        shutil.copyfile(src, A / f"{sid}.svg")
+        return f"{sid}.svg"
+    except Exception as e:  # noqa: BLE001
+        print(f"custom art {src.name} unusable ({type(e).__name__}: {e}); using kit art")
+        return None
+
+
 def build(n):
     story = json.loads((WORK / "story.json").read_text())
     part = next(p for p in story["parts"] if p["part"] == n)
@@ -42,6 +60,7 @@ def build(n):
 
     # ---------- shots (same cutting as render.py) ----------
     shots, seed, last = [], n * 1000, ""
+    beat_of = []  # custom art: beat index of each shot
     for i, (b, bt) in enumerate(zip(part["beats"], beats)):
         sc = b.setdefault("scene", {})
         if sc.get("stamp"): last = sc["stamp"]
@@ -51,6 +70,7 @@ def build(n):
         for j in range(k):
             seed += 1
             shots.append((R.Shot(sc, t0 + (t1 - t0) * j / k, t0 + (t1 - t0) * (j + 1) / k, seed, j % 2 == 1), seed))
+            beat_of.append(i)
 
     html, js, weather = [], [], []
     LW, LH = int(W * PAD), int(H * PAD)
@@ -61,7 +81,13 @@ def build(n):
         sid = f"s{si}"
         inner = []
         kind = sh.scene.get("subject")
-        if sh.close and kind == "cross_section":
+        art = custom_art(n, beat_of[si], A, sid)  # custom art: story-specific SVG for this beat, if any
+        if art:
+            inner.append(f'<img id="{sid}-bg" class="full art" src="assets/{art}">')
+            z0, z1 = (1.0, 1.12) if si % 2 == 0 else (1.12, 1.0)
+            dx = (-1 if (si // 2) % 2 else 1) * 28
+            js.append(f'tl.fromTo("#{sid}-bg",{{scale:{z0},x:{-dx},y:-10}},{{scale:{z1},x:{dx},y:10,duration:{dur:.3f},ease:"sine.inOut"}},{start:.3f});')
+        elif sh.close and kind == "cross_section":
             info = {}
             R.cross_section(sh.scene, 0, 0, sd, marker=False, info=info).convert("RGB").save(A / f"{sid}.jpg", quality=90)
             inner.append(f'<img id="{sid}-bg" class="full" src="assets/{sid}.jpg">')
@@ -226,6 +252,7 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 .shot { position: absolute; inset: 0; overflow: hidden; }
 .fade { position: absolute; inset: 0; }
 .full { position: absolute; left: 0; top: 0; width: %W%px; height: %H%px; }
+.art { object-fit: cover; transform-origin: 50% 45%; }
 .layer { position: absolute; left: calc((100% - %W%px * 1.22) / 2); top: calc((100% - %H%px * 1.22) / 2); width: calc(%W%px * 1.22); height: calc(%H%px * 1.22); }
 .sprite { position: absolute; }
 .shadow { position: absolute; height: 40px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.55), rgba(0,0,0,0)); }

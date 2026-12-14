@@ -28,6 +28,14 @@ for p in s["parts"]:
             b.pop("hud", None)
         if b.get("tag"): b["tag"] = str(b["tag"])[:30]
 (WORK / "story.json").write_text(json.dumps(s, indent=1, ensure_ascii=False))
+# custom art: copy the story's per-beat SVGs (batches/<date>/art/P<part>_B<beat>.svg) into work/art for hf.py
+import shutil
+art_src = ROOT / "batches" / DATE / "art"
+if art_src.is_dir():
+    (WORK / "art").mkdir(exist_ok=True)
+    for f in sorted(art_src.glob("P*_B*.svg")):
+        shutil.copyfile(f, WORK / "art" / f.name)
+    print("custom art:", len(list((WORK / "art").glob("*.svg"))), "SVGs")
 
 lines = [f"STORY: {s['story']}", ""]
 for p in s["parts"]:
