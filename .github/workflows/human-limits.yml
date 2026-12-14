@@ -68,7 +68,7 @@ jobs:
         with: { node-version: "22" }
       - uses: actions/cache@v4
         if: steps.gate.outputs.go == 'yes'
-        with: { path: ~/.cache/huggingface, key: hf-models-v1 }
+        with: { path: "~/.cache/huggingface\n~/.cache/kokoro", key: hf-models-v2 }
       - name: Install
         if: steps.gate.outputs.go == 'yes'
         run: |

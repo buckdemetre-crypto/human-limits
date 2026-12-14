@@ -1,6 +1,6 @@
-"""Narration for each part: Chatterbox TTS cloning the approved "michael" reference ("voice G").
+"""Narration for each part: Kokoro blend of am_michael + am_onyx ("voice C").
 
-Fallbacks, in order, if Chatterbox can't be installed or loaded: ElevenLabs (if ELEVENLABS_API_KEY and
+Fallbacks, in order, if Kokoro can't be loaded: Chatterbox cloning the "michael" reference ("voice G"), then ElevenLabs (if ELEVENLABS_API_KEY and
 ELEVENLABS_VOICE_ID are set), then Pocket TTS "michael" directly.
 Every take is checked with faster-whisper; bad takes are regenerated with the next seed (up to 5).
 Writes work/PartN_narration.wav (polished) and work/PartN_beats.json (beat start/end in seconds).
@@ -46,41 +46,66 @@ def make_ref():
 
 
 engine, gen = None, None
+# Voice C: Kokoro blend (michael + onyx) is the main narrator; Chatterbox, ElevenLabs and Pocket TTS are fallbacks.
 try:
-    make_ref()
-    import torch
-    from chatterbox.tts import ChatterboxTTS
-    model = ChatterboxTTS.from_pretrained(device="cpu")
+    import urllib.request
+    from kokoro_onnx import Kokoro
+    KOKORO_BLEND = {"am_michael": 0.5, "am_onyx": 0.5}
+    KOKORO_SPEED = 1.05
+    KDIR = pathlib.Path.home() / ".cache" / "kokoro"
+    KDIR.mkdir(parents=True, exist_ok=True)
+    KURL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+    for fn in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        if not (KDIR / fn).exists():
+            urllib.request.urlretrieve(KURL + fn, str(KDIR / (fn + ".part")))
+            (KDIR / (fn + ".part")).rename(KDIR / fn)
+    kok = Kokoro(str(KDIR / "kokoro-v1.0.onnx"), str(KDIR / "voices-v1.0.bin"))
+    style = sum(kok.get_voice_style(v) * w for v, w in KOKORO_BLEND.items())
 
     def gen(text, take):
-        torch.manual_seed(7 + take)
-        w = model.generate(text, audio_prompt_path=str(REF), exaggeration=0.85, cfg_weight=0.3, temperature=1.0)
-        return resample(w.squeeze(0).numpy().astype(np.float32), model.sr, SR)
-    engine = "Chatterbox (voice G)"
+        audio, sample_rate = kok.create(text, voice=style, speed=KOKORO_SPEED - 0.03 * take, lang="en-us")
+        return resample(np.asarray(audio, dtype=np.float32), sample_rate, SR)
+    engine = "Kokoro blend (voice C: michael + onyx)"
 except Exception as e:  # noqa: BLE001
-    problems.append(f"Chatterbox unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
-    if os.environ.get("ELEVENLABS_API_KEY") and os.environ.get("ELEVENLABS_VOICE_ID"):
-        import requests
+    gen = None
+    problems.append(f"Kokoro unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
+
+if gen is None:
+    try:
+        make_ref()
+        import torch
+        from chatterbox.tts import ChatterboxTTS
+        model = ChatterboxTTS.from_pretrained(device="cpu")
 
         def gen(text, take):
-            r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{os.environ['ELEVENLABS_VOICE_ID']}",
-                              params={"output_format": "pcm_24000"},
-                              headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
-                              json={"text": text, "model_id": "eleven_multilingual_v2", "seed": 7 + take,
-                                    "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35}},
-                              timeout=120)
-            r.raise_for_status()
-            return np.frombuffer(r.content, dtype=np.int16).astype(np.float32) / 32768
-        engine = "ElevenLabs"
-    else:
-        from pocket_tts import TTSModel
-        pm = TTSModel.load_model(); pm.temp = 0.51
-        pst = pm.get_state_for_audio_prompt("michael")
+            torch.manual_seed(7 + take)
+            w = model.generate(text, audio_prompt_path=str(REF), exaggeration=0.85, cfg_weight=0.3, temperature=1.0)
+            return resample(w.squeeze(0).numpy().astype(np.float32), model.sr, SR)
+        engine = "Chatterbox (voice G)"
+    except Exception as e:  # noqa: BLE001
+        problems.append(f"Chatterbox unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
+        if os.environ.get("ELEVENLABS_API_KEY") and os.environ.get("ELEVENLABS_VOICE_ID"):
+            import requests
 
-        def gen(text, take):
-            a = np.asarray(pm.generate_audio(pst, text), dtype=np.float32).squeeze()
-            return resample(a, pm.sample_rate, SR)
-        engine = "Pocket TTS michael (fallback)"
+            def gen(text, take):
+                r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{os.environ['ELEVENLABS_VOICE_ID']}",
+                                  params={"output_format": "pcm_24000"},
+                                  headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
+                                  json={"text": text, "model_id": "eleven_multilingual_v2", "seed": 7 + take,
+                                        "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35}},
+                                  timeout=120)
+                r.raise_for_status()
+                return np.frombuffer(r.content, dtype=np.int16).astype(np.float32) / 32768
+            engine = "ElevenLabs"
+        else:
+            from pocket_tts import TTSModel
+            pm = TTSModel.load_model(); pm.temp = 0.51
+            pst = pm.get_state_for_audio_prompt("michael")
+
+            def gen(text, take):
+                a = np.asarray(pm.generate_audio(pst, text), dtype=np.float32).squeeze()
+                return resample(a, pm.sample_rate, SR)
+            engine = "Pocket TTS michael (fallback)"
 print("voice engine:", engine)
 
 from faster_whisper import WhisperModel
