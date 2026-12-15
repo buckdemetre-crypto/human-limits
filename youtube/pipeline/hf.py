@@ -46,7 +46,7 @@ def custom_art(n, beat, A, sid):
             raise ValueError("root is not <svg>")
         shutil.copyfile(src, A / f"{sid}.svg")
         try:
-            layers = M.split_art(src) or {}
+            layers = {} if M.is_marked(src) else (M.split_art(src) or {})
         except Exception as e:  # noqa: BLE001
             print(f"custom art {src.name}: no depth layers ({type(e).__name__}: {e})"); layers = {}
         if not layers:  # can't split: the whole picture is the scene, so its people can still move
@@ -79,6 +79,8 @@ def build(n):
         t0 = 0 if i == 0 else bt["start"] - 0.2
         t1 = beats[i + 1]["start"] - 0.2 if i + 1 < len(beats) else vend
         k = max(1, round((t1 - t0) / SHOT_LEN))
+        if M.is_marked(WORK / "art" / f"P{n}_B{i + 1}.svg"):
+            k = 1  # art with its own animation plays as one continuous shot
         for j in range(k):
             seed += 1
             shots.append((R.Shot(sc, t0 + (t1 - t0) * j / k, t0 + (t1 - t0) * (j + 1) / k, seed, j % 2 == 1), seed))
@@ -98,7 +100,8 @@ def build(n):
         if art:
             art, layers = art
             # camera wrapper (one move per shot) around depth layers that drift against each other
-            cam, prev_move = M.camera(f"#{sid}-cam", start, dur, sd, punch=nth[si] > 0, prev=prev_move)
+            marked = M.is_marked(WORK / "art" / f"P{n}_B{beat_of[si] + 1}.svg")
+            cam, prev_move = M.camera(f"#{sid}-cam", start, dur, sd, punch=nth[si] > 0, prev=prev_move, still=marked)
             try:  # the scene is inlined so the people in it can move; ids are prefixed per shot
                 scene, found = M.inline_scene(layers["scene"], sid)
             except Exception as e:  # noqa: BLE001
@@ -110,8 +113,10 @@ def build(n):
                 inner.append(f'<img id="{sid}-front" class="full" src="assets/{sid}-front.svg">')
             if "back" in layers:
                 js.extend(M.parallax(sid, start, dur, sd, "dots" in layers, sh.scene.get("setting")))
-            js.extend(M.figure_motion(found["fig"], start, dur, sd))
-            if "subj" in found:  # the picture acts out the line being spoken
+            js.extend(M.figure_motion(found.get("fig", []), start, dur, sd))
+            if found.get("marks"):  # the artist animated this picture: play its marks from when the line starts
+                js.extend(M.marks(found["marks"], beats[beat_of[si]]["start"]))
+            elif "subj" in found:  # the picture acts out the line being spoken
                 js.extend(M.act(found, part["beats"][beat_of[si]].get("text", ""), start + (XF if si else 0), dur, sd, nth[si] == 0))
             js.append(cam)
         elif sh.close and kind == "cross_section":
@@ -359,8 +364,8 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-function drawOn(sel, at, d) {  // a drawn line traces itself on
-  const g = document.querySelector(sel); if (!g) return; const el = g.firstElementChild; if (!el || !el.getTotalLength) return;
+function drawOn(sel, at, d, self) {  // a drawn line traces itself on
+  const g = document.querySelector(sel); if (!g) return; const el = self ? g : g.firstElementChild; if (!el || !el.getTotalLength) return;
   const L = Math.ceil(el.getTotalLength()) + 2; el.style.strokeDasharray = L;
   tl.fromTo(el, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease: "power1.inOut" }, at);
 }

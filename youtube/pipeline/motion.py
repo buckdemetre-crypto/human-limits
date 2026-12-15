@@ -137,6 +137,21 @@ def inline_scene(svg_text, sid):
     if subj is not None and not (.04 < len(ET.tostring(subj)) / total < .6):
         subj = None
     found = {"fig": [], "subj": [], "glow": [], "beam": [], "draw": [], "label": []}
+    if any(k in t for k in ("data-from=", "data-to=", "data-move=")):  # marked art: the drawing says what moves and when
+        marks = []; parent = {c: p for p in root.iter() for c in p}
+        for e in list(root.iter()):
+            if e.get("data-from") or e.get("data-to") or e.get("data-move"):
+                mid = f"{sid}-m{len(marks)}"; attrs = dict(e.attrib)
+                if e.get("data-move") == "draw":
+                    e.set("id", mid)
+                else:  # two wrappers: the outer slides (x, y, opacity), the inner turns and scales around its point.
+                    # GSAP mixes up svgOrigin when one element both slides and turns; its own transform stays put.
+                    p = parent[e]; i = list(p).index(e)
+                    w = ET.Element(f"{{{SVG_NS}}}g", {"id": mid}); r = ET.SubElement(w, f"{{{SVG_NS}}}g", {"id": mid + "r"})
+                    p.remove(e); r.append(e); p.insert(i, w)
+                marks.append((mid, attrs))
+        root.set("class", "full art"); root.set("id", f"{sid}-scene")
+        return ET.tostring(root, encoding="unicode"), {"marks": marks}
     for e in list(root):
         if _tag(e) in NONDRAW:
             continue
@@ -222,6 +237,67 @@ def figure_motion(figs, start, dur, seed):
     return js
 
 
+def is_marked(path):
+    try:
+        t = path.read_text()
+    except OSError:
+        return False
+    return any(k in t for k in ("data-from=", "data-to=", "data-move="))
+
+
+TWEEN_KEYS = re.compile(r"^(x|y|rotation|scale|scaleX|scaleY|opacity|skewX)$")
+
+
+def _props(spec, keys=None):
+    """'y:-300, rotation:-20' -> GSAP object text (numbers only, known keys only, optionally only `keys`)"""
+    out = []
+    for part in (spec or "").split(","):
+        if ":" not in part: continue
+        k, v = (x.strip() for x in part.split(":", 1))
+        if TWEEN_KEYS.match(k) and (keys is None or k in keys):
+            out.append(f"{k}:{float(v):g}")
+    return "{" + ",".join(out) + "}"
+
+
+def marks(items, t_line):
+    """Play animation marks written into the art (times are seconds after the narration line starts):
+      data-from="y:-400,rotation:-30"  start like this, end where it is drawn
+      data-to="y:10"                   end like this instead (with data-from, or alone from where it is drawn)
+      data-at="1.2" data-dur="0.8"     when it starts and how long it takes
+      data-ease="bounce.out"           any GSAP ease
+      data-loop="yoyo" | "repeat"      keep going back and forth, or start over, until the shot ends
+      data-origin="540 900"            point it turns or scales around, in picture coordinates
+      data-move="draw"                 a stroke traces itself on
+      data-move="pop"                  appears at data-at
+      data-move="shake"                shakes for data-dur from data-at
+    """
+    js = []
+    for mid, a in items:
+        at = t_line + float(a.get("data-at", 0) or 0); d = float(a.get("data-dur", 1.2) or 1.2)
+        ease = re.sub(r"[^a-zA-Z0-9.()]", "", a.get("data-ease", "power2.out")) or "power2.out"
+        org = a.get("data-origin"); og = f',svgOrigin:"{" ".join(str(float(x)) for x in org.split()[:2])}"' if org else ""
+        loop = a.get("data-loop"); rep = f",repeat:60{',yoyo:true' if loop == 'yoyo' else ''}" if loop else ""
+        mv = a.get("data-move")
+        if mv == "draw":
+            js.append(f'drawOn("#{mid}",{at:.3f},{d:.2f},true);'); continue
+        if mv == "pop":
+            js.append(f'tl.fromTo("#{mid}",{{opacity:0,scale:.6}},{{opacity:1,scale:1,duration:.3,ease:"back.out(2.5)",transformOrigin:"50% 50%"}},{at:.3f});'); continue
+        if mv == "shake":
+            js.append(f'tl.fromTo("#{mid}",{{x:-9,y:4}},{{x:9,y:-4,duration:.05,ease:"none",yoyo:true,repeat:{max(1, int(d / .05))},immediateRender:false}},{at:.3f});')
+            js.append(f'tl.to("#{mid}",{{x:0,y:0,duration:.05}},{at + d:.3f});'); continue
+        for sel, keys, o in ((f"#{mid}", ("x", "y", "opacity"), ""), (f"#{mid}r", ("rotation", "scale", "scaleX", "scaleY", "skewX"), og)):
+            fr, to = _props(a.get("data-from"), keys), _props(a.get("data-to"), keys)
+            if fr == "{}" and to == "{}":
+                continue
+            if fr != "{}" and to != "{}":
+                js.append(f'tl.fromTo("{sel}",{{...{fr}{o}}},{{...{to},duration:{d:.2f},ease:"{ease}"{o}{rep}}},{at:.3f});')
+            elif fr != "{}":
+                js.append(f'tl.from("{sel}",{{...{fr},duration:{d:.2f},ease:"{ease}"{o}{rep},immediateRender:true}},{at:.3f});')
+            else:
+                js.append(f'tl.to("{sel}",{{...{to},duration:{d:.2f},ease:"{ease}"{o}{rep}}},{at:.3f});')
+    return js
+
+
 def pick(seed, options):
     h = int(hashlib.md5(str(seed).encode()).hexdigest()[:8], 16)
     return options[h % len(options)]
@@ -244,8 +320,10 @@ PUNCH = [
 ]
 
 
-def camera(sel, start, dur, seed, punch=False, prev=None):
+def camera(sel, start, dur, seed, punch=False, prev=None, still=False):
     """GSAP line for the shot's camera wrapper. Avoids repeating the previous move."""
+    if still:  # the picture carries the action: barely-there push so it never feels frozen
+        return f'tl.fromTo("{sel}",{{scale:1.02}},{{scale:1.06,duration:{dur:.3f},ease:"none"}},{start:.3f});', None
     if punch:
         a, b, ease = pick(seed, PUNCH); name = "punch"
     else:
