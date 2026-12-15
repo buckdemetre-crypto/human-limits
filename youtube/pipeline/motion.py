@@ -119,23 +119,93 @@ def _is_figure(e):
 
 
 def inline_scene(svg_text, sid):
-    """Make one SVG safe to inline in the page (ids prefixed per shot) and tag the people in it so they can
-    move on their own (breathing, swaying, shifting), like the cut-out people in the original videos.
-    Returns (svg markup, [figure element ids])."""
+    """Make one SVG safe to inline in the page (ids prefixed per shot) and tag what in it can act out the
+    line, like the first Human Limits videos (the diver sinks, the climber climbs, the beam sweeps):
+    people, the main subject, glows, light beams, drawn routes and labels. Each is wrapped in a new <g>
+    so its own transform (its place in the picture) stays and only the wrapper moves.
+    Returns (svg markup, {kind: [element ids]})."""
     pre = f"{sid}-"
     t = re.sub(r'\bid="([^"]+)"', lambda m: f'id="{pre}{m.group(1)}"', svg_text)
     t = re.sub(r"url\(#([^)]+)\)", lambda m: f"url(#{pre}{m.group(1)})", t)
     t = re.sub(r'((?:xlink:)?href)="#([^"]+)"', lambda m: f'{m.group(1)}="#{pre}{m.group(2)}"', t)
     root = ET.fromstring(t)
-    figs = []
-    for i, e in enumerate(list(root)):
-        if _tag(e) not in NONDRAW and _is_figure(e):
-            # wrap it: the group's own transform (its position) stays, the wrapper does the moving
-            fid = f"{sid}-fig{len(figs)}"; w = ET.Element(f"{{{SVG_NS}}}g", {"id": fid})
-            root.remove(e); w.append(e); root.insert(i, w); figs.append(fid)
+    drawn = [e for e in root if _tag(e) not in NONDRAW]
+    total = sum(len(ET.tostring(e)) for e in drawn) or 1
+    # main subject: the biggest group that is not a person and not the whole picture
+    groups = [e for e in drawn if _tag(e) == "g" and not _is_figure(e) and not _has_full_rect(e)]
+    subj = max(groups, key=lambda e: len(ET.tostring(e)), default=None)
+    if subj is not None and not (.04 < len(ET.tostring(subj)) / total < .6):
+        subj = None
+    found = {"fig": [], "subj": [], "glow": [], "beam": [], "draw": [], "label": []}
+    for e in list(root):
+        if _tag(e) in NONDRAW:
+            continue
+        kind = None
+        if _is_figure(e): kind = "fig"
+        elif e is subj: kind = "subj"
+        elif _tag(e) == "text": kind = "label"
+        elif BEAM.search(str(e.get("fill", ""))): kind = "beam"
+        elif _tag(e) in ("ellipse", "circle") and GLOW.search(str(e.get("fill", ""))) and _opacity(e) > .2: kind = "glow"
+        elif _is_route(e): kind = "draw"
+        if not kind or len(found[kind]) >= 8:
+            continue
+        i = list(root).index(e)
+        fid = f"{sid}-{kind}{len(found[kind])}"; w = ET.Element(f"{{{SVG_NS}}}g", {"id": fid})
+        root.remove(e); w.append(e); root.insert(i, w); found[kind].append(fid)
     root.set("class", "full art"); root.set("id", f"{sid}-scene")
     root.set("preserveAspectRatio", "xMidYMid slice")
-    return ET.tostring(root, encoding="unicode"), figs
+    return ET.tostring(root, encoding="unicode"), found
+
+
+GLOW = re.compile(r"glow|port|lamp|light|pulse|flare", re.I)
+BEAM = re.compile(r"cone|beam|ray|torch|spot", re.I)
+DOWN = re.compile(r"\b(sank|sink|sinks|sinking|fell|fall|falls|falling|drop|drops|dropped|dropping|descend\w*|dive[sd]?|diving|dove|plung\w*|"
+                  r"crash\w*|hit the|slid|slide|down|lowered|lowering|deeper|plummet\w*)\b", re.I)
+UP = re.compile(r"\b(ros[e]|rise[sn]?|rising|lift\w*|pull\w*|haul\w*|surface[sd]?|surfacing|climb\w*|up|ascen\w*|sucked|raised?|hoist\w*)\b", re.I)
+
+
+def _has_full_rect(e):
+    return any(_tag(k) == "rect" and _num(k, "width") >= VW * .9 and _num(k, "height") >= VH * .3 for k in e.iter())
+
+
+def _is_route(e):
+    """a drawn line worth animating on: a clear stroke, no fill, long enough (routes, ropes, depth lines)"""
+    if _tag(e) not in ("path", "polyline", "line") or e.get("fill", "none") != "none" or not e.get("stroke"):
+        return False
+    if _opacity(e) < .6 or _num(e, "stroke-width", 1) < 2.5 or e.get("stroke-dasharray"):
+        return False
+    return len(e.get("d", e.get("points", ""))) > 25 or _tag(e) == "line"
+
+
+def act(found, text, start, dur, seed, entering):
+    """GSAP lines that make the scene act out the narration line `text`."""
+    js = []; ir = "immediateRender:false"
+    way = "down" if DOWN.search(text or "") else ("up" if UP.search(text or "") else "drift")
+    movers = found["subj"] or found["fig"][:1]
+    for k, mid in enumerate(movers):
+        if entering and way != "drift":  # travel into its drawn place while the line is spoken
+            dy = -280 if way == "down" else 260
+            js.append(f'tl.fromTo("#{mid}",{{y:{dy},rotation:{-3 if way == "down" else 3}}},'
+                      f'{{y:0,rotation:0,duration:{min(dur * .85, 3.0):.2f},ease:"power2.out"}},{start:.3f});')
+        else:  # drifts and rocks in place, like it's in water or wind
+            d = pick(seed + k, [1, -1])
+            js.append(f'tl.fromTo("#{mid}",{{x:{-55 * d}}},{{x:{55 * d},duration:{dur:.2f},ease:"sine.inOut"}},{start:.3f});')
+        js.append(f'tl.fromTo("#{mid}",{{rotation:-1.8}},{{rotation:1.8,duration:1.6,ease:"sine.inOut",yoyo:true,'
+                  f'repeat:{max(1, int(dur / 1.6))},transformOrigin:"50% 50%",{ir}}},{start + (min(dur * .85, 3.0) if entering and way != "drift" else 0):.3f});')
+    for k, gid in enumerate(found["glow"]):
+        js.append(f'tl.fromTo("#{gid}",{{opacity:.45,scale:.94}},{{opacity:1,scale:1.06,duration:{.7 + .2 * k:.2f},ease:"sine.inOut",yoyo:true,'
+                  f'repeat:{max(1, int(dur / .7))},transformOrigin:"50% 50%"}},{start:.3f});')
+    for k, bid in enumerate(found["beam"]):
+        js.append(f'tl.fromTo("#{bid}",{{rotation:-7,opacity:.65}},{{rotation:7,opacity:1,duration:1.8,ease:"sine.inOut",yoyo:true,'
+                  f'repeat:{max(1, int(dur / 1.8))},transformOrigin:"50% 0%"}},{start:.3f});')
+    if entering:
+        for k, rid in enumerate(found["draw"]):  # the line draws itself on
+            js.append(f'drawOn("#{rid}",{start + .2 + .25 * k:.3f},{min(1.6, dur * .6):.2f});')
+        for k, lid in enumerate(found["label"]):  # labels pop in one after another
+            t = start + .5 + .45 * k
+            if t > start + dur - .4: t = start + dur - .4
+            js.append(f'tl.fromTo("#{lid}",{{opacity:0,y:16}},{{opacity:1,y:0,duration:.35,ease:"back.out(2)"}},{t:.3f});')
+    return js
 
 
 def figure_motion(figs, start, dur, seed):
@@ -158,20 +228,19 @@ def pick(seed, options):
 
 
 # camera moves for a whole shot: (from, to) on the camera wrapper. Scale always covers the frame edges.
-MOVES = {
-    "push":   ({"scale": 1.03, "x": 0, "y": 10, "rotation": 0}, {"scale": 1.17, "x": 0, "y": -25, "rotation": 0}, "power1.inOut"),
-    "pull":   ({"scale": 1.24, "x": 0, "y": -30, "rotation": 0}, {"scale": 1.05, "x": 0, "y": 0, "rotation": 0}, "power2.out"),
-    "panL":   ({"scale": 1.15, "x": 60, "y": 0, "rotation": 0}, {"scale": 1.17, "x": -60, "y": -10, "rotation": 0}, "sine.inOut"),
-    "panR":   ({"scale": 1.15, "x": -60, "y": -10, "rotation": 0}, {"scale": 1.17, "x": 60, "y": 0, "rotation": 0}, "sine.inOut"),
-    "tiltUp": ({"scale": 1.16, "x": 0, "y": 95, "rotation": 0}, {"scale": 1.18, "x": 0, "y": -85, "rotation": 0}, "power1.inOut"),
-    "tiltDn": ({"scale": 1.16, "x": 0, "y": -85, "rotation": 0}, {"scale": 1.18, "x": 0, "y": 95, "rotation": 0}, "power1.inOut"),
-    "dutch":  ({"scale": 1.08, "x": -20, "y": 0, "rotation": -1.6}, {"scale": 1.22, "x": 20, "y": -20, "rotation": 1.2}, "sine.inOut"),
+MOVES = {  # kept gentle: the action is in the picture now, the camera just follows it
+    "push":   ({"scale": 1.04, "x": 0, "y": 0, "rotation": 0}, {"scale": 1.11, "x": 0, "y": -12, "rotation": 0}, "sine.inOut"),
+    "pull":   ({"scale": 1.12, "x": 0, "y": -12, "rotation": 0}, {"scale": 1.05, "x": 0, "y": 0, "rotation": 0}, "sine.out"),
+    "panL":   ({"scale": 1.08, "x": 25, "y": 0, "rotation": 0}, {"scale": 1.09, "x": -25, "y": -6, "rotation": 0}, "sine.inOut"),
+    "panR":   ({"scale": 1.08, "x": -25, "y": -6, "rotation": 0}, {"scale": 1.09, "x": 25, "y": 0, "rotation": 0}, "sine.inOut"),
+    "tiltUp": ({"scale": 1.08, "x": 0, "y": 40, "rotation": 0}, {"scale": 1.09, "x": 0, "y": -35, "rotation": 0}, "sine.inOut"),
+    "tiltDn": ({"scale": 1.08, "x": 0, "y": -35, "rotation": 0}, {"scale": 1.09, "x": 0, "y": 40, "rotation": 0}, "sine.inOut"),
 }
 # punch-ins: hard cut to a tighter framing inside the same beat, slow drift so it still breathes
 PUNCH = [
-    ({"scale": 1.34, "x": 50, "y": 30, "rotation": 0}, {"scale": 1.28, "x": 30, "y": 10, "rotation": 0}, "sine.out"),
-    ({"scale": 1.34, "x": -50, "y": 30, "rotation": 0}, {"scale": 1.28, "x": -30, "y": 10, "rotation": 0}, "sine.out"),
-    ({"scale": 1.3, "x": 0, "y": -50, "rotation": .8}, {"scale": 1.37, "x": 0, "y": -30, "rotation": -.4}, "sine.inOut"),
+    ({"scale": 1.26, "x": 40, "y": 25, "rotation": 0}, {"scale": 1.22, "x": 25, "y": 10, "rotation": 0}, "sine.out"),
+    ({"scale": 1.26, "x": -40, "y": 25, "rotation": 0}, {"scale": 1.22, "x": -25, "y": 10, "rotation": 0}, "sine.out"),
+    ({"scale": 1.22, "x": 0, "y": -40, "rotation": 0}, {"scale": 1.27, "x": 0, "y": -25, "rotation": 0}, "sine.inOut"),
 ]
 
 

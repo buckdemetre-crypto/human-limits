@@ -100,17 +100,19 @@ def build(n):
             # camera wrapper (one move per shot) around depth layers that drift against each other
             cam, prev_move = M.camera(f"#{sid}-cam", start, dur, sd, punch=nth[si] > 0, prev=prev_move)
             try:  # the scene is inlined so the people in it can move; ids are prefixed per shot
-                scene, figs = M.inline_scene(layers["scene"], sid)
+                scene, found = M.inline_scene(layers["scene"], sid)
             except Exception as e:  # noqa: BLE001
-                print(f"{sid}: people stay still ({type(e).__name__}: {e})")
-                scene, figs = f'<img id="{sid}-scene" class="full art" src="assets/{sid}-scene.svg">', []
+                print(f"{sid}: scene stays still ({type(e).__name__}: {e})")
+                scene, found = f'<img id="{sid}-scene" class="full art" src="assets/{sid}-scene.svg">', {"fig": []}
             imgs = "".join(f'<img id="{sid}-{k}" class="full art" src="assets/{sid}-{k}.svg">' for k in ("back", "dots") if k in layers)
             inner.append(f'<div id="{sid}-cam" class="cam">{imgs}{scene}</div>')
             if "front" in layers:
                 inner.append(f'<img id="{sid}-front" class="full" src="assets/{sid}-front.svg">')
             if "back" in layers:
                 js.extend(M.parallax(sid, start, dur, sd, "dots" in layers, sh.scene.get("setting")))
-            js.extend(M.figure_motion(figs, start, dur, sd))
+            js.extend(M.figure_motion(found["fig"], start, dur, sd))
+            if "subj" in found:  # the picture acts out the line being spoken
+                js.extend(M.act(found, part["beats"][beat_of[si]].get("text", ""), start + (XF if si else 0), dur, sd, nth[si] == 0))
             js.append(cam)
         elif sh.close and kind == "cross_section":
             info = {}
@@ -357,6 +359,11 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
+function drawOn(sel, at, d) {  // a drawn line traces itself on
+  const g = document.querySelector(sel); if (!g) return; const el = g.firstElementChild; if (!el || !el.getTotalLength) return;
+  const L = Math.ceil(el.getTotalLength()) + 2; el.style.strokeDasharray = L;
+  tl.fromTo(el, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease: "power1.inOut" }, at);
+}
 function count(sel, a, b, at, d) {
   const o = { v: a }, el = document.querySelector(sel);
   const f = v => (Math.abs(b) >= 10 || Number.isInteger(b)) ? Math.round(v).toLocaleString("en-US") : v.toFixed(1);
