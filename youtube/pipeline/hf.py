@@ -49,9 +49,11 @@ def custom_art(n, beat, A, sid):
             layers = M.split_art(src) or {}
         except Exception as e:  # noqa: BLE001
             print(f"custom art {src.name}: no depth layers ({type(e).__name__}: {e})"); layers = {}
+        if not layers:  # can't split: the whole picture is the scene, so its people can still move
+            layers = {"scene": src.read_text()}
         for k, txt in layers.items():
             (A / f"{sid}-{k}.svg").write_text(txt)
-        return f"{sid}.svg", sorted(layers)
+        return f"{sid}.svg", layers
     except Exception as e:  # noqa: BLE001
         print(f"custom art {src.name} unusable ({type(e).__name__}: {e}); using kit art")
         return None
@@ -97,14 +99,18 @@ def build(n):
             art, layers = art
             # camera wrapper (one move per shot) around depth layers that drift against each other
             cam, prev_move = M.camera(f"#{sid}-cam", start, dur, sd, punch=nth[si] > 0, prev=prev_move)
-            if "scene" in layers:
-                imgs = "".join(f'<img id="{sid}-{k}" class="full art" src="assets/{sid}-{k}.svg">' for k in ("back", "dots", "scene") if k in layers)
-                inner.append(f'<div id="{sid}-cam" class="cam">{imgs}</div>')
-                if "front" in layers:
-                    inner.append(f'<img id="{sid}-front" class="full" src="assets/{sid}-front.svg">')
+            try:  # the scene is inlined so the people in it can move; ids are prefixed per shot
+                scene, figs = M.inline_scene(layers["scene"], sid)
+            except Exception as e:  # noqa: BLE001
+                print(f"{sid}: people stay still ({type(e).__name__}: {e})")
+                scene, figs = f'<img id="{sid}-scene" class="full art" src="assets/{sid}-scene.svg">', []
+            imgs = "".join(f'<img id="{sid}-{k}" class="full art" src="assets/{sid}-{k}.svg">' for k in ("back", "dots") if k in layers)
+            inner.append(f'<div id="{sid}-cam" class="cam">{imgs}{scene}</div>')
+            if "front" in layers:
+                inner.append(f'<img id="{sid}-front" class="full" src="assets/{sid}-front.svg">')
+            if "back" in layers:
                 js.extend(M.parallax(sid, start, dur, sd, "dots" in layers, sh.scene.get("setting")))
-            else:
-                inner.append(f'<div id="{sid}-cam" class="cam"><img id="{sid}-bg" class="full art" src="assets/{art}"></div>')
+            js.extend(M.figure_motion(figs, start, dur, sd))
             js.append(cam)
         elif sh.close and kind == "cross_section":
             info = {}

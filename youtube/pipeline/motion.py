@@ -105,6 +105,53 @@ def split_art(src):
     return out
 
 
+FIG_REF = re.compile(r"url\(#[^)]*(skin|face|flesh)", re.I)
+FIG_NAME = re.compile(r"person|figure|people|man\b|men\b|woman|diver|pilot|climber|miner|crew|sailor|hand", re.I)
+
+
+def _is_figure(e):
+    """a person drawn as one group: it uses a skin gradient, or is tagged data-move="person" / an id like "diver"."""
+    if _tag(e) != "g":
+        return False
+    if e.get("data-move") or FIG_NAME.search(e.get("id", "")):
+        return True
+    return bool(FIG_REF.search(ET.tostring(e, encoding="unicode")))
+
+
+def inline_scene(svg_text, sid):
+    """Make one SVG safe to inline in the page (ids prefixed per shot) and tag the people in it so they can
+    move on their own (breathing, swaying, shifting), like the cut-out people in the original videos.
+    Returns (svg markup, [figure element ids])."""
+    pre = f"{sid}-"
+    t = re.sub(r'\bid="([^"]+)"', lambda m: f'id="{pre}{m.group(1)}"', svg_text)
+    t = re.sub(r"url\(#([^)]+)\)", lambda m: f"url(#{pre}{m.group(1)})", t)
+    t = re.sub(r'((?:xlink:)?href)="#([^"]+)"', lambda m: f'{m.group(1)}="#{pre}{m.group(2)}"', t)
+    root = ET.fromstring(t)
+    figs = []
+    for i, e in enumerate(list(root)):
+        if _tag(e) not in NONDRAW and _is_figure(e):
+            # wrap it: the group's own transform (its position) stays, the wrapper does the moving
+            fid = f"{sid}-fig{len(figs)}"; w = ET.Element(f"{{{SVG_NS}}}g", {"id": fid})
+            root.remove(e); w.append(e); root.insert(i, w); figs.append(fid)
+    root.set("class", "full art"); root.set("id", f"{sid}-scene")
+    root.set("preserveAspectRatio", "xMidYMid slice")
+    return ET.tostring(root, encoding="unicode"), figs
+
+
+def figure_motion(figs, start, dur, seed):
+    """each person breathes, sways and shifts a little, out of step with the others"""
+    js = []
+    for k, fid in enumerate(figs):
+        ph = (seed * 7 + k * 13) % 10 / 10
+        br = 1.7 + ph * .8; sw = 2.6 + ph * 1.4
+        rot = 1.6 + ph; dx = 6 + 6 * ph
+        js.append(f'tl.fromTo("#{fid}",{{scaleY:1,y:0}},{{scaleY:1.022,y:-5,duration:{br / 2:.2f},ease:"sine.inOut",yoyo:true,'
+                  f'repeat:{max(1, int(dur / (br / 2)))},transformOrigin:"50% 100%"}},{start + ph * .5:.3f});')
+        js.append(f'tl.fromTo("#{fid}",{{rotation:{-rot:.2f},x:{-dx:.1f}}},{{rotation:{rot:.2f},x:{dx:.1f},duration:{sw / 2:.2f},ease:"sine.inOut",yoyo:true,'
+                  f'repeat:{max(1, int(dur / (sw / 2)))},transformOrigin:"50% 100%"}},{start:.3f});')
+    return js
+
+
 def pick(seed, options):
     h = int(hashlib.md5(str(seed).encode()).hexdigest()[:8], 16)
     return options[h % len(options)]
