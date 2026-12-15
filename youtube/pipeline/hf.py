@@ -4,7 +4,8 @@ HyperFrames CLI (github.com/heygen-com/hyperframes, Apache 2.0; no HeyGen accoun
 The scene art (parallax layers, people, boats, close-ups) still comes from render.py's painter, saved as
 images; everything that moves is done in HTML: camera moves, crossfades, weather, word-by-word captions,
 the live data panel, part badge, labels, place stamps, cross-section depth marker, reveal punches, grain
-and the end card. Audio uses render.py's approved mix. Outputs work/PartN.mp4 and PartN.srt.
+and the end card. Motion (depth layers, camera moves, punch-ins, transitions, handheld, haze) is in motion.py.
+Audio uses render.py's approved mix. Outputs work/PartN.mp4 and PartN.srt.
 Usage: WORK=work python3 hf.py [1 2 3]
 """
 import json, math, os, pathlib, re, shutil, subprocess, sys
@@ -13,12 +14,14 @@ from PIL import Image
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import render as R  # noqa: E402
+import motion as M  # noqa: E402
 
 W, H, FPS, PAD, XF, END = R.W, R.H, R.FPS, R.PAD, R.XF, R.END
 WORK = R.WORK
 HF_VERSION = os.environ.get("HYPERFRAMES_VERSION", "0.10.25")
 CLOSE = ("lamp_face", "gauge", "calendar", "map", "rope_hands", "radio", "cross_section")
 KEY = re.compile(r"\d|^[A-Z][a-z]+$")
+SHOT_LEN = 3.0  # seconds per shot; a longer beat is cut into a wide shot then punch-ins
 
 
 def esc(s):
@@ -31,7 +34,8 @@ def fmt(v):
 
 def custom_art(n, beat, A, sid):
     """custom art: if WORK/art/P<n>_B<beat>.svg exists and parses, copy it into the project and return its
-    file name; otherwise (missing or broken SVG) return None so the shot falls back to the kit painter."""
+    file name; otherwise (missing or broken SVG) return None so the shot falls back to the kit painter.
+    Also writes depth layers <sid>-back/-dots/-scene/-front.svg when the art can be split (see motion.py)."""
     src = WORK / "art" / f"P{n}_B{beat + 1}.svg"
     if not src.exists():
         return None
@@ -41,7 +45,15 @@ def custom_art(n, beat, A, sid):
         if doc.documentElement.tagName.split(":")[-1] != "svg":
             raise ValueError("root is not <svg>")
         shutil.copyfile(src, A / f"{sid}.svg")
-        return f"{sid}.svg"
+        try:
+            layers = {} if M.is_marked(src) else (M.split_art(src) or {})
+        except Exception as e:  # noqa: BLE001
+            print(f"custom art {src.name}: no depth layers ({type(e).__name__}: {e})"); layers = {}
+        if not layers:  # can't split: the whole picture is the scene, so its people can still move
+            layers = {"scene": src.read_text()}
+        for k, txt in layers.items():
+            (A / f"{sid}-{k}.svg").write_text(txt)
+        return f"{sid}.svg", layers
     except Exception as e:  # noqa: BLE001
         print(f"custom art {src.name} unusable ({type(e).__name__}: {e}); using kit art")
         return None
@@ -60,19 +72,22 @@ def build(n):
 
     # ---------- shots (same cutting as render.py) ----------
     shots, seed, last = [], n * 1000, ""
-    beat_of = []  # custom art: beat index of each shot
+    beat_of, nth = [], []  # custom art: beat index of each shot, and which shot of its beat it is
     for i, (b, bt) in enumerate(zip(part["beats"], beats)):
         sc = b.setdefault("scene", {})
         if sc.get("stamp"): last = sc["stamp"]
         t0 = 0 if i == 0 else bt["start"] - 0.2
         t1 = beats[i + 1]["start"] - 0.2 if i + 1 < len(beats) else vend
-        k = max(1, round((t1 - t0) / 4.2))
+        k = max(1, round((t1 - t0) / SHOT_LEN))
+        if M.is_marked(WORK / "art" / f"P{n}_B{i + 1}.svg"):
+            k = 1  # art with its own animation plays as one continuous shot
         for j in range(k):
             seed += 1
             shots.append((R.Shot(sc, t0 + (t1 - t0) * j / k, t0 + (t1 - t0) * (j + 1) / k, seed, j % 2 == 1), seed))
-            beat_of.append(i)
+            beat_of.append(i); nth.append(j)
 
     html, js, weather = [], [], []
+    prev_move = None
     LW, LH = int(W * PAD), int(H * PAD)
     for si, (sh, sd) in enumerate(shots):
         start = 0 if si == 0 else sh.t0 - XF
@@ -83,10 +98,27 @@ def build(n):
         kind = sh.scene.get("subject")
         art = custom_art(n, beat_of[si], A, sid)  # custom art: story-specific SVG for this beat, if any
         if art:
-            inner.append(f'<img id="{sid}-bg" class="full art" src="assets/{art}">')
-            z0, z1 = (1.0, 1.12) if si % 2 == 0 else (1.12, 1.0)
-            dx = (-1 if (si // 2) % 2 else 1) * 28
-            js.append(f'tl.fromTo("#{sid}-bg",{{scale:{z0},x:{-dx},y:-10}},{{scale:{z1},x:{dx},y:10,duration:{dur:.3f},ease:"sine.inOut"}},{start:.3f});')
+            art, layers = art
+            # camera wrapper (one move per shot) around depth layers that drift against each other
+            marked = M.is_marked(WORK / "art" / f"P{n}_B{beat_of[si] + 1}.svg")
+            cam, prev_move = M.camera(f"#{sid}-cam", start, dur, sd, punch=nth[si] > 0, prev=prev_move, still=marked)
+            try:  # the scene is inlined so the people in it can move; ids are prefixed per shot
+                scene, found = M.inline_scene(layers["scene"], sid)
+            except Exception as e:  # noqa: BLE001
+                print(f"{sid}: scene stays still ({type(e).__name__}: {e})")
+                scene, found = f'<img id="{sid}-scene" class="full art" src="assets/{sid}-scene.svg">', {"fig": []}
+            imgs = "".join(f'<img id="{sid}-{k}" class="full art" src="assets/{sid}-{k}.svg">' for k in ("back", "dots") if k in layers)
+            inner.append(f'<div id="{sid}-cam" class="cam">{imgs}{scene}</div>')
+            if "front" in layers:
+                inner.append(f'<img id="{sid}-front" class="full" src="assets/{sid}-front.svg">')
+            if "back" in layers:
+                js.extend(M.parallax(sid, start, dur, sd, "dots" in layers, sh.scene.get("setting")))
+            js.extend(M.figure_motion(found.get("fig", []), start, dur, sd))
+            if found.get("marks"):  # the artist animated this picture: play its marks from when the line starts
+                js.extend(M.marks(found["marks"], beats[beat_of[si]]["start"]))
+            elif "subj" in found:  # the picture acts out the line being spoken
+                js.extend(M.act(found, part["beats"][beat_of[si]].get("text", ""), start + (XF if si else 0), dur, sd, nth[si] == 0))
+            js.append(cam)
         elif sh.close and kind == "cross_section":
             info = {}
             R.cross_section(sh.scene, 0, 0, sd, marker=False, info=info).convert("RGB").save(A / f"{sid}.jpg", quality=90)
@@ -126,8 +158,8 @@ def build(n):
                 for el in ([f"#{sid}-p{k}", f"#{sid}-sh{k}"] + ([f"#{sid}-g{k}"] if lamp else [])):
                     js.append(f'tl.fromTo("{el}",{{x:{dx0:.1f}}},{{x:{dx1:.1f},duration:{sh.t1 - start:.3f},ease:"sine.inOut"}},{start:.3f});')
                 js.append(f'tl.fromTo("#{sid}-p{k}",{{y:-4}},{{y:4,duration:2,ease:"sine.inOut",yoyo:true,repeat:{max(1, int(dur / 2))}}},{start + ph % 1:.3f});')
-        if si > 0:
-            js.append(f'tl.fromTo("#{sid} .fade",{{opacity:0}},{{opacity:1,duration:{XF},ease:"power1.inOut"}},{start:.3f});')
+        if si > 0 and nth[si] == 0:  # new beat: varied join; inside a beat it is a hard cut
+            js.extend(M.transition(sid, f"s{si - 1}", start, XF, sd, bool(part["beats"][beat_of[si]].get("reveal"))))
         html.append(f'<div id="{sid}" class="clip shot" data-start="{start:.3f}" data-duration="{dur:.3f}" data-track-index="0" style="z-index:{10 + si}">'
                     f'<div class="fade">{"".join(inner)}</div></div>')
         wt = sh.weather if not (sh.close and kind == "cross_section") else ("bubbles" if sh.scene.get("setting") in ("ocean", "cave") else "clear")
@@ -180,9 +212,10 @@ def build(n):
             js.append(f'tl.to("#tag{i}",{{opacity:0,duration:.3}},{t + 3.15:.3f});')
 
     # ---------- reveal punches ----------
+    reveals = []  # handheld camera shakes harder right after these times
     for i, (b, bt) in enumerate(zip(part["beats"], beats)):
         if b.get("reveal") and i > 0:
-            t = bt["start"]
+            t = bt["start"]; reveals.append(round(t, 3))
             js.append(f'tl.fromTo("#flash",{{opacity:.28}},{{opacity:0,duration:.35,ease:"power2.out",immediateRender:false}},{t:.3f});')
             js.append(f'tl.fromTo("#stage",{{scale:1.045}},{{scale:1,duration:.6,ease:"power3.out",immediateRender:false}},{t:.3f});')
 
@@ -215,16 +248,31 @@ def build(n):
     js.append(f'tl.fromTo("#grain",{{x:0,y:0}},{{x:-271,y:-487,duration:{total},ease:"steps({steps})"}},0);')
 
     R.vignette().save(A / "vignette.png")
+    haze().save(A / "haze.png")
     g = np.random.default_rng(3).normal(0, 1, (H // 2 + 300, W // 2 + 200))
     a = np.zeros(g.shape + (4,), np.uint8); a[..., :3] = np.where(g[..., None] > 0, 255, 0); a[..., 3] = np.clip(np.abs(g) * 9, 0, 22).astype(np.uint8)
     Image.fromarray(a).save(A / "grain.png")
 
     page = TEMPLATE.replace("%TOTAL%", f"{total}").replace("%W%", str(W)).replace("%H%", str(H)) \
-        .replace("%PART%", str(n)).replace("%BODY%", "\n".join(html)).replace("%JS%", "\n".join(js)) \
-        .replace("%WEATHER%", json.dumps(weather)).replace("%ENDCARD%", endc)
+        .replace("%PART%", str(n)).replace("%SHOTS%", "\n".join(h for h in html if 'class="clip shot"' in h)) \
+        .replace("%BODY%", "\n".join(h for h in html if 'class="clip shot"' not in h)).replace("%JS%", "\n".join(js)) \
+        .replace("%WEATHER%", json.dumps(weather)).replace("%ENDCARD%", endc) \
+        .replace("%REVEALS%", json.dumps(reveals))
     (proj / "index.html").write_text(page)
     (proj / "hyperframes.json").write_text(json.dumps({"paths": {"assets": "assets"}}))
     return proj, total
+
+
+def haze():
+    """soft drifting murk: smooth noise made at quarter size, 1.6 frames wide so it can slide across"""
+    rng = np.random.default_rng(11); h, w = H // 8, int(W * 1.6) // 8
+    a = np.zeros((h, w), np.float32)
+    for s, amp in ((16, 1.0), (34, .5), (70, .3)):
+        g = rng.random((h // s + 2, w // s + 2)).astype(np.float32)
+        a += amp * np.asarray(Image.fromarray((g * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC), np.float32) / 255
+    a = np.clip((a / 1.75 - .35) * 1.9, 0, 1) ** 1.6
+    rgba = np.zeros((h, w, 4), np.uint8); rgba[..., :3] = (205, 215, 228); rgba[..., 3] = (a * 120).astype(np.uint8)
+    return Image.fromarray(rgba).resize((int(W * 1.6), H), Image.BICUBIC)
 
 
 def render_part(n):
@@ -249,6 +297,11 @@ TEMPLATE = r"""<!doctype html>
 html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c; }
 #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: Montserrat, sans-serif; }
 #stage { position: absolute; inset: 0; }
+#hand { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.cam { position: absolute; inset: 0; transform-origin: 50% 48%; }
+#haze { position: absolute; left: 0; top: 0; width: calc(%W%px * 1.6); height: %H%px; z-index: 190; opacity: .3; mix-blend-mode: screen; pointer-events: none; }
+#sweep { position: absolute; left: 0; top: 0; width: 1500px; height: 1500px; z-index: 195; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(255,244,222,.16), rgba(255,244,222,.06) 45%, rgba(255,244,222,0)); mix-blend-mode: screen; }
 .shot { position: absolute; inset: 0; overflow: hidden; }
 .fade { position: absolute; inset: 0; }
 .full { position: absolute; left: 0; top: 0; width: %W%px; height: %H%px; }
@@ -295,7 +348,11 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 </head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="%TOTAL%" data-width="%W%" data-height="%H%">
-<div id="stage">
+<div id="stage"><div id="hand">
+%SHOTS%
+<img id="haze" src="assets/haze.png">
+<div id="sweep"></div>
+</div>
 %BODY%
 </div>
 <canvas id="wx" width="%W%" height="%H%"></canvas>
@@ -307,6 +364,11 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
+function drawOn(sel, at, d, self) {  // a drawn line traces itself on
+  const g = document.querySelector(sel); if (!g) return; const el = self ? g : g.firstElementChild; if (!el || !el.getTotalLength) return;
+  const L = Math.ceil(el.getTotalLength()) + 2; el.style.strokeDasharray = L;
+  tl.fromTo(el, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d, ease: "power1.inOut" }, at);
+}
 function count(sel, a, b, at, d) {
   const o = { v: a }, el = document.querySelector(sel);
   const f = v => (Math.abs(b) >= 10 || Number.isInteger(b)) ? Math.round(v).toLocaleString("en-US") : v.toFixed(1);
@@ -332,8 +394,19 @@ function drawWx(t) {
       cx.fillStyle = `rgba(230,230,240,${(30 + 50 * v) / 255})`; cx.beginPath(); cx.arc(xx * Wd, yy * Hd, r, 0, 7); cx.fill(); }
   }
 }
+// handheld camera, drifting haze and a slow light sweep: pure functions of time
+const REV = %REVEALS%, hand = document.getElementById("hand"), hz = document.getElementById("haze"), sw = document.getElementById("sweep");
+function drawCam(t) {
+  let k = 1; for (const r of REV) if (t >= r && t < r + 1) k += 7 * Math.exp(-(t - r) * 5);
+  const x = 3.2 * Math.sin(.83 * t) + 1.8 * Math.sin(2.1 * t + 1.3) + (k - 1) * 1.6 * Math.sin(41 * t);
+  const y = 2.6 * Math.sin(.61 * t + 2) + 1.4 * Math.sin(1.7 * t + .4) + (k - 1) * 1.6 * Math.sin(37 * t + 1);
+  const r = .14 * Math.sin(.47 * t + .5) + (k - 1) * .05 * Math.sin(29 * t);
+  hand.style.transform = `translate(${x.toFixed(2)}px,${y.toFixed(2)}px) rotate(${r.toFixed(3)}deg) scale(1.018)`;
+  hz.style.transform = `translate(${(-(t * 9) % (Wd * .6)).toFixed(1)}px,${(6 * Math.sin(t * .3)).toFixed(1)}px)`;
+  sw.style.transform = `translate(${(Wd / 2 - 750 + 420 * Math.sin(t * .21)).toFixed(1)}px,${(Hd * .38 - 750 + 380 * Math.sin(t * .13 + 1)).toFixed(1)}px)`;
+}
 const wxo = { t: 0 };
-tl.fromTo(wxo, { t: 0 }, { t: %TOTAL%, duration: %TOTAL%, ease: "none", onUpdate: () => drawWx(wxo.t) }, 0);
+tl.fromTo(wxo, { t: 0 }, { t: %TOTAL%, duration: %TOTAL%, ease: "none", onUpdate: () => { drawWx(wxo.t); drawCam(wxo.t); } }, 0);
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>
