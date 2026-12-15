@@ -1,0 +1,788 @@
+{
+ "story": "Pisces III, two men trapped 1,575 feet down in a tiny sub (1973)",
+ "summary": "A two-man submersible sinks to the Atlantic seabed off Ireland; after 76 hours and several failed rescues, Roger Mallinson and Roger Chapman are raised with 12 minutes of oxygen left.",
+ "date": "2026-12-15",
+ "sources": [
+  "https://www.npr.org/2023/06/20/1183249112/missing-titanic-submarine-rescue-pisces-iii",
+  "https://www.twz.com/recalling-the-deepest-ever-submarine-rescue-after-after-the-loss-of-the-titan",
+  "https://www.pressreader.com/uk/scottish-daily-mail/20210529/282845078931263",
+  "https://www.rte.ie/news/2023/0621/1390458-man-saved-off-cork-coast-frightened-for-titan-crew",
+  "https://sonistics.com/2013/08/pisces-iii-dramatic-underwater-rescue/",
+  "https://globalnews.ca/news/9784477/sub-rescue-mission-survivor-titanicsearch",
+  "https://www.amusingplanet.com/2023/06/the-worlds-deepest-submarine-rescue.html",
+  "https://en.wikipedia.org/wiki/Rescue_of_Roger_Mallinson_and_Roger_Chapman"
+ ],
+ "check": [
+  "Air left after the sinking: NPR, TWZ and Sonistics say 66 hours; Wikipedia and Amusing Planet say about 64. Script says 'about sixty-six', and 'about three hours' at midnight is that figure minus 63 hours.",
+  "Food: most sources give one sandwich and one can of lemonade; an extract from Stephen McGinty's book also lists two apples, three biscuits, half a flask of coffee and glucose tablets.",
+  "When they opened the lemonade: NPR and Amusing Planet say after the lines were attached; the McGinty extract says when they were first found. Script follows NPR.",
+  "How Chapman's singing fits in: NPR says rescuers found the sub on sonar after he sang; TWZ and Sonistics give the time (about 1 p.m. Friday) without the singing.",
+  "Dolphins: this is Mallinson's own account (RTE/AFP and Global News).",
+  "Oxygen bottle: TWZ, NPR and the McGinty extract say Mallinson swapped it; Amusing Planet credits 'an engineer' (Mallinson was the engineer).",
+  "The last line is an inference: a half-full 72-hour bottle is about 36 hours of oxygen, and the first rescue line went on about 68 hours after the sinking."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A towline rips open a hatch and Pisces III plunges to the Atlantic seabed with two men inside.",
+   "titles": [
+    "They Fell 1,575 Feet to the Ocean Floor (Part 1)",
+    "The Rope Snapped and Their Sub Kept Falling (Part 1)",
+    "Trapped Deeper Than Anyone Had Ever Been Rescued (Part 1)"
+   ],
+   "description": "In 1973, two men were waiting on the surface for a tow when their tiny submarine flooded and dropped to the bottom of the Atlantic. They survived the crash, but the air inside was running out.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "deepsea",
+    "ocean",
+    "history",
+    "rescue",
+    "piscesiii",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Their submarine hit the ocean floor at forty miles an hour.",
+     "spoken": "Their submarine hit the ocean floor at forty miles an hour.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "480 m down"
+     }
+    },
+    {
+     "text": "They survived. But nobody had ever been rescued from that deep.",
+     "spoken": "They survived. But nobody had ever been rescued from that deep.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "deeper than any sub rescue"
+     }
+    },
+    {
+     "text": "August, nineteen seventy-three. A hundred and fifty miles off Ireland.",
+     "spoken": "August, nineteen seventy-three. A hundred and fifty miles off Ireland.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "close",
+      "stamp": "Atlantic Ocean 1973"
+     }
+    },
+    {
+     "text": "Roger Mallinson and Roger Chapman are in Pisces Three, a two-man sub laying telephone cable. Their cabin is six feet across.",
+     "spoken": "Roger Mallinson and Roger Chapman are in Pie-seez Three, a two-man sub laying telephone cable. Their cabin is six feet across.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "working on the seabed"
+     }
+    },
+    {
+     "text": "Shift over, they're on the surface, waiting for a tow.",
+     "spoken": "Shift over, they're on the surface, waiting for a tow.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "9:18 in the morning"
+     }
+    },
+    {
+     "text": "Then the towline snags a hatch at the back... and rips it open.",
+     "spoken": "Then the towline snags a hatch at the back... and rips it open.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "HATCH TORN OFF"
+    },
+    {
+     "text": "A ton of seawater floods in. Pisces Three drops, tail first.",
+     "spoken": "A ton of seawater floods in. Pie-seez Three drops, tail first.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "At a hundred and seventy-five feet, the towline jerks it to a stop.",
+     "spoken": "At a hundred and seventy-five feet, the towline jerks it to a stop.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 175,
+      "unit": "FT",
+      "sub": "hanging on one rope"
+     }
+    },
+    {
+     "text": "Then the rope snaps.",
+     "spoken": "Then... the rope snaps.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They dump four hundred pounds of lead, and shut off the depth gauge before the pressure bursts it.",
+     "spoken": "They dump four hundred pounds of lead, and shut off the depth gauge before the pressure bursts it.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 500,
+      "unit": "FT",
+      "sub": "gauge shut off here"
+     },
+     "tag": "NO POWER"
+    },
+    {
+     "text": "Now they're falling blind.",
+     "spoken": "Now they're falling blind.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They curl up behind cushions and bite down on cloth, to protect their tongues.",
+     "spoken": "They curl up behind cushions and bite down on cloth, to protect their tongues.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Impact. Fifteen hundred and seventy-five feet.",
+     "spoken": "Impact... Fifteen hundred and seventy-five feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "on the bottom, 9:30 a.m."
+     }
+    },
+    {
+     "text": "The cabin holds. They have about sixty-six hours of air. And their ship is about to sail away.",
+     "spoken": "The cabin holds. They have about sixty-six hours of air... And their ship is about to sail away.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "about 66 hours of air"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "The two men ration air in the dark as one rescue sub after another fails.",
+   "titles": [
+    "One Sandwich, 66 Hours of Air, and Their Ship Left (Part 2)",
+    "He Sang So the Rescuers Could Find Them (Part 2)",
+    "Every Rescue Sub Failed (Part 2)"
+   ],
+   "description": "Roger Mallinson and Roger Chapman lie still in the dark, 1,575 feet down, saving every breath. Above them, one rescue attempt after another goes wrong.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "deepsea",
+    "dolphins",
+    "ocean",
+    "rescue",
+    "piscesiii",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Two men are trapped on the seabed, and their ship just left.",
+     "spoken": "Two men are trapped on the seabed, and their ship just left.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "The Voyager has to fetch rescue subs from Ireland. That takes more than a day.",
+     "spoken": "The Voyager has to fetch rescue subs from Ireland. That takes more than a day.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "NEAREST HELP: IRELAND"
+    },
+    {
+     "text": "So the two Rogers lie still in the dark. To check on each other, they squeeze hands.",
+     "spoken": "So the two Rogers lie still in the dark. To check on each other, they squeeze hands.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They save their one sandwich and one can of lemonade, and lick condensation off the walls.",
+     "spoken": "They save their one sandwich and one can of lemonade, and lick condensation off the walls.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "50°F INSIDE"
+    },
+    {
+     "text": "To stretch the oxygen, they let carbon dioxide build up. It makes them drowsy.",
+     "spoken": "To stretch the oxygen, they let carbon dioxide build up. It makes them drowsy.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then a message arrives, wishing them well. They think it's from the Queen.",
+     "spoken": "Then a message arrives, wishing them well. They think it's from the Queen.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 16,
+      "unit": "HRS",
+      "sub": "Thursday, 1:30 a.m."
+     }
+    },
+    {
+     "text": "It's from an ocean liner. The Queen Elizabeth Two.",
+     "spoken": "It's from an ocean liner. The Queen Elizabeth Two.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 16,
+      "unit": "HRS",
+      "sub": "Thursday, 1:30 a.m."
+     }
+    },
+    {
+     "text": "Mallinson said dolphins gathered, so loud they drowned out the phone.",
+     "spoken": "Mallinson said dolphins gathered, so loud they drowned out the phone.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Hour forty-one. A rescue sub dives. Its lifting rope tears loose.",
+     "spoken": "Hour forty-one. A rescue sub dives. Its lifting rope tears loose.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 41,
+      "unit": "HRS",
+      "sub": "Friday, 2:00 a.m."
+     },
+     "tag": "RESCUE 1: FAILED"
+    },
+    {
+     "text": "Another searches the seabed until its power runs out.",
+     "spoken": "Another searches the seabed until its power runs out.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "RESCUE 2: FAILED"
+    },
+    {
+     "text": "So Chapman sings, hoping sonar will catch the high notes.",
+     "spoken": "So Chapman sings, hoping sonar will catch the high notes.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Hour fifty-two. They're found.",
+     "spoken": "Hour fifty-two. They're found.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 52,
+      "unit": "HRS",
+      "sub": "Friday, 1:00 p.m."
+     }
+    },
+    {
+     "text": "But the hook won't hold. Another sub leaks. An American robot shorts out before launch.",
+     "spoken": "But the hook won't hold. Another sub leaks. An American robot shorts out before launch.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "RESCUE 3: FAILED"
+    },
+    {
+     "text": "Around midnight, the last sub is ordered up. On paper, they have three hours of air.",
+     "spoken": "Around midnight, the last sub is ordered up. On paper... they have three hours of air.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 63,
+      "unit": "HRS",
+      "sub": "Saturday, after midnight"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "A toggle locks into the hatch that sank them, and they surface with twelve minutes of oxygen left.",
+   "titles": [
+    "12 Minutes of Oxygen Left (Part 3)",
+    "The Tiny Decision That Saved Two Men (Part 3)",
+    "Pulled From the Deepest Sub Rescue in History (Part 3)"
+   ],
+   "description": "With their air supply already past its limit, one last rescue sub goes back down for the two Rogers. What saved them had happened before the dive even started.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "deepsea",
+    "rescue",
+    "ocean",
+    "history",
+    "piscesiii",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "On paper, these two men are already out of air.",
+     "spoken": "On paper, these two men are already out of air.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "Saturday, 5:00 a.m."
+     }
+    },
+    {
+     "text": "But they've barely moved in almost three days. Every slow breath bought time.",
+     "spoken": "But they've barely moved in almost three days. Every slow breath bought time.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Just after five a.m., a rescue sub returns with a toggle, built to lock inside an open hatch.",
+     "spoken": "Just after five A M, a rescue sub returns with a toggle, built to lock inside an open hatch.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "68 hours trapped"
+     }
+    },
+    {
+     "text": "It goes into the same hole that sank them. And it holds.",
+     "spoken": "It goes into the same hole that sank them... And it holds.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "LINE ATTACHED"
+    },
+    {
+     "text": "The American robot adds a second line. Finally, they open the lemonade. Mallinson said it tasted like champagne.",
+     "spoken": "The American robot adds a second line. Finally, they open the lemonade. Mallinson said it tasted like champagne.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "9:40 a.m., two lines on"
+     }
+    },
+    {
+     "text": "The lift begins. The sub swings so hard, they're thrown around inside.",
+     "spoken": "The lift begins. The sub swings so hard, they're thrown around inside.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1575,
+      "unit": "FT",
+      "sub": "10:50 a.m., going up"
+     }
+    },
+    {
+     "text": "At three hundred and fifty feet, it stops. The robot is tangled.",
+     "spoken": "At three hundred and fifty feet, it stops. The robot is tangled.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 350,
+      "unit": "FT",
+      "sub": "lift stopped"
+     },
+     "tag": "LIFT STOPPED"
+    },
+    {
+     "text": "At a hundred feet, it stops again, for heavier ropes.",
+     "spoken": "At a hundred feet, it stops again, for heavier ropes.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 100,
+      "unit": "FT",
+      "sub": "lift stopped again"
+     }
+    },
+    {
+     "text": "Then, at one seventeen p.m., they break the surface.",
+     "spoken": "Then, at one seventeen P M, they break the surface.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "76 hours after it sank"
+     }
+    },
+    {
+     "text": "But the hatch is jammed. For almost thirty minutes, nobody can open it.",
+     "spoken": "But the hatch is jammed. For almost thirty minutes, nobody can open it.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "HATCH JAMMED"
+    },
+    {
+     "text": "When it finally gives, they have twelve minutes of oxygen left.",
+     "spoken": "When it finally gives... they have twelve minutes of oxygen left.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "12 MINUTES OF OXYGEN LEFT"
+    },
+    {
+     "text": "Here's why they had any. Before the dive, Mallinson swapped the oxygen bottle. The old one was half full, plenty for one shift.",
+     "spoken": "Here's why they had any. Before the dive, Mallinson swapped the oxygen bottle. The old one was half full, plenty for one shift.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He put in a full one anyway.",
+     "spoken": "He put in a full one anyway.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "On half a bottle, there'd have been nobody left to rescue.",
+     "spoken": "On half a bottle... there'd have been nobody left to rescue.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
