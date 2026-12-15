@@ -29,33 +29,38 @@
   {
    "t": 1797232374067,
    "text": "New batch: Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797317593374,
+   "text": "New batch: Pisces III, two men trapped 1,575 feet down in a tiny sub (1973). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-14T07:12:54Z",
+ "updatedAt": "2026-12-15T06:53:13Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 14): Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007).",
+  "Latest batch (Dec 15): Pisces III, two men trapped 1,575 feet down in a tiny sub (1973).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 14",
-  "desc": "Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-14",
+  "status": "Dec 15",
+  "desc": "Pisces III, two men trapped 1,575 feet down in a tiny sub (1973), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-15",
   "details": [
-   "Part 1: Training near Manilla, Ewa Wisnierska is caught by a thunderstorm updraft and starts shooting upward.",
-   "Part 2: Inside the cloud, hail, lightning and minus fifty degrees; she blacks out and her glider keeps climbing past Everest's height.",
-   "Part 3: She wakes coated in ice, escapes the cloud and lands alive; He Zhongpin, caught in the same storm, does not.",
-   "Check: Peak altitude: AP and The Age give 32,612 ft (9,946 m); Wikipedia gives 10,054 m (32,986 ft) by GPS.",
-   "Check: Time unconscious: AP says more than 30 minutes, The Age more than 40, a later interview about 45, AvWeb about an hour. Script says 'around forty minutes'.",
-   "Check: Altitude when she woke: AvWeb says about 20,000 ft, a later interview about 22,966 ft. Script says 'around twenty thousand feet'.",
+   "Part 1: A towline rips open a hatch and Pisces III plunges to the Atlantic seabed with two men inside.",
+   "Part 2: The two men ration air in the dark as one rescue sub after another fails.",
+   "Part 3: A toggle locks into the hatch that sank them, and they surface with twelve minutes of oxygen left.",
+   "Check: Air left after the sinking: NPR, TWZ and Sonistics say 66 hours; Wikipedia and Amusing Planet say about 64. Script says 'about sixty-six', and 'about three hours' at midnight is that figure minus 63 hours.",
+   "Check: Food: most sources give one sandwich and one can of lemonade; an extract from Stephen McGinty's book also lists two apples, three biscuits, half a flask of coffee and glucose tablets.",
+   "Check: When they opened the lemonade: NPR and Amusing Planet say after the lines were attached; the McGinty extract says when they were first found. Script follows NPR.",
    "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.43)): \"February fourteenth, two thousand seven. Near Manilla, Austr\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.67)): \"Ewa Wisnierska is thirty-five, a German paraglider who won t\"",
-   "Voice note: Part 1, beat 7 never got a clean take (words off (0.88)): \"She tries to fly around it. A Chinese pilot, He Zhongpin, is\""
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.47)): \"August, nineteen seventy-three. A hundred and fifty miles of\"",
+   "Voice note: Part 1, beat 6 never got a clean take (words off (0.89)): \"Then the towline snags a hatch at the back... and rips it op\"",
+   "Voice note: Part 1, beat 7 never got a clean take (words off (0.87)): \"A ton of seawater floods in. Pisces Three drops, tail first.\""
   ]
  },
  "story_log": [
+  "Dec 15: Pisces III, two men trapped 1,575 feet down in a tiny sub (1973)",
   "Dec 14: Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007)",
   "Dec 13: Quecreek Mine, nine miners trapped by a flood 240 feet down (2002)",
   "Dec 12: Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)",
@@ -71,19 +76,19 @@
  ],
  "next": [
   {
-   "t": 1797301800000,
+   "t": 1797388200000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797305400000,
+   "t": 1797391800000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797309000000,
+   "t": 1797395400000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797315420000,
+   "t": 1797401820000,
    "text": "Next nightly batch"
   }
  ]
