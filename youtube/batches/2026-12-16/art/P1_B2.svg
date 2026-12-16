@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920"><defs><linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a18"/><stop offset="1" stop-color="#1d3452"/></linearGradient>
+<linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14203c"/><stop offset=".7" stop-color="#4a5478"/><stop offset="1" stop-color="#d98f6a"/></linearGradient>
+<linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d4560"/><stop offset=".5" stop-color="#062335"/><stop offset="1" stop-color="#01070c"/></linearGradient>
+<linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16323a"/><stop offset="1" stop-color="#0a161b"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="cool"><stop offset="0" stop-color="#8fd0ff" stop-opacity=".5"/><stop offset="1" stop-color="#8fd0ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff3c4" stop-opacity=".75"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></linearGradient>
+<linearGradient id="hullg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8452f"/><stop offset="1" stop-color="#6e2116"/></linearGradient>
+<linearGradient id="fadeb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#01050a" stop-opacity="0"/><stop offset=".45" stop-color="#01050a" stop-opacity=".72"/><stop offset="1" stop-color="#01050a" stop-opacity=".95"/></linearGradient></defs><rect x="0" y="0" width="1080" height="1920" rx="0" fill="url(#room)"/>
+<g data-from="opacity:.6" data-to="opacity:1" data-dur="1.1" data-loop="yoyo" data-ease="sine.inOut"><circle cx="560" cy="700" r="420" fill="url(#glow)" opacity="0.35"/></g>
+<rect x="0" y="850" width="1080" height="400" rx="0" fill="#d7dfe2"/>
+<rect x="0" y="850" width="1080" height="26" rx="0" fill="#eef3f5"/>
+<path d="M1080 720 L640 735 C560 740 520 760 470 775 L380 790 L1080 900Z" fill="#e8b693" stroke="#c98f6c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1080 690 L800 700 L810 905 L1080 925Z" fill="#6f8fae" stroke="#4f6c88" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480 770 C420 745 360 745 310 770 M480 785 C400 775 340 790 290 812 M480 800 C420 805 360 825 325 850" fill="none" stroke="#e8b693" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M500 772 C470 730 440 715 405 712" fill="none" stroke="#e8b693" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+<g data-from="y:-230,opacity:0" data-to="y:0,opacity:1" data-at="0.2" data-dur="0.8" data-ease="power2.out"><path d="M470 330 L560 560" fill="none" stroke="#f2f5f7" stroke-width="150" stroke-linecap="round" stroke-linejoin="round" /><path d="M560 560 L600 620" fill="none" stroke="#f0c4a2" stroke-width="110" stroke-linecap="round" stroke-linejoin="round" /><path d="M575 610 L640 745 M620 600 L700 738" fill="none" stroke="#f0c4a2" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="90" y="960" width="900" height="150" rx="16" fill="#07110f" stroke="#3f5a55" stroke-width="5"/>
+<path d="M120 1035 H960" fill="none" stroke="#58f0a0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-move="draw" data-at="1.0" data-dur="1.6"/>
+<g data-from="x:0" data-to="x:840" data-at="1.0" data-dur="1.6" data-ease="none"><circle cx="120" cy="1035" r="13" fill="#c8ffe0"/></g>
+<g data-from="scale:0.5,opacity:0" data-to="scale:1,opacity:1" data-at="1.5" data-dur="0.3" data-ease="back.out(2)" data-origin="820 517"><text x="820" y="530" font-family="Montserrat, Arial, sans-serif" font-weight="800" letter-spacing="1.5" stroke="#04080e" stroke-width="8" paint-order="stroke" stroke-linejoin="round" font-size="36" fill="#ff6b5b" text-anchor="middle">NO PULSE FOUND</text></g><rect y="1180" width="1080" height="740" fill="url(#fadeb)"/></svg>

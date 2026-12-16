@@ -1,0 +1,731 @@
+{
+ "story": "Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
+ "summary": "When the trawler Hellisey capsized at night, one fisherman swam about six hours through 41 degree water, then crossed a lava field barefoot, and science had to explain why he was alive.",
+ "date": "2026-12-16",
+ "sources": [
+  "https://heimaslod.is/index.php/Kraftaverki%C3%B0_Gu%C3%B0laugur_Fri%C3%B0%C3%BE%C3%B3rsson",
+  "https://www.bbc.com/future/article/20200226-how-to-survive-in-the-extreme-cold",
+  "https://www.heimaslod.is/index.php/Sj%C3%B3mannadagsbla%C3%B0_Vestmannaeyja_2009/Einst%C3%A6tt_sundafrek_Lauga_Fri%C3%B0%C3%BE%C3%B3rssonar",
+  "https://eyjafrettir.is/28_ar_fra_helliseyjarslysinu/",
+  "https://www.wvtf.org/2020-04-25/why-we-swim-looks-for-answers-in-people-and-places-across-the-globe",
+  "https://static.fnac-static.com/multimedia/PT/pdf/9781846046605.pdf",
+  "https://guidetoiceland.is/connect-with-locals/regina/a-modern-day-viking-the-heroic-deed-of-the-fisherman-gudlaugur-fridthorsson-in-the-westman-islands",
+  "https://icelandmonitor.mbl.is/news/news/2024/03/12/the_president_swam_to_honor_the_achievement_of_gudl",
+  "https://www.vikingrune.com/2009/03/true-viking-grit/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1339041"
+ ],
+ "check": [
+  "Tub test: that British commandos lasted 15 to 20 minutes in the same tub, and that he sat there 3 hours with a newspaper, comes from one source (Seamen's Day magazine of the Westman Islands, 2009). The script says 'the story goes' for the commandos only.",
+  "His age: 22 in Icelandic sources (born 24 September 1961); BBC and Wikipedia say 23.",
+  "Time of capsize: about 10 p.m. (BBC, Wikipedia) or about 11 p.m. (Eyjafréttir, Viking Rune). The script gives no time.",
+  "Time in the sea: about 5 hours by his own 1984 estimate, about 6 hours in most other accounts. The script uses 5 hours to the first landing and 6 in all.",
+  "Men on the hull: three in his 1984 interview, the BBC and others; the 2009 magazine says all five reached it first.",
+  "Walk: from 2 km to more than 3 km depending on the source. The script says more than a mile.",
+  "Temperature: sources say too low for the thermometer, or below 34 C (93 F), yet no real signs of hypothermia.",
+  "Passing boat: about 100 metres in his interview, 300 to 350 feet elsewhere. The script says about a hundred yards.",
+  "Fat 'two to three times thicker than normal' and 'like a seal's' is from Bonnie Tsui and Viking Rune. BBC gives about 2.5 cm on the abdomen."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A trawler capsizes off Iceland, the captain gets Laugi's boots, and within minutes of swimming only Laugi is left.",
+   "titles": [
+    "He Swam 6 Hours in Water That Kills in 1 (Part 1)",
+    "5 Men Went Into the Icy Sea. 10 Minutes Later, Only One Answered (Part 1)",
+    "He Gave Away His Boots on a Sinking Boat (Part 1)"
+   ],
+   "description": "In March 1984, an Icelandic trawler rolled over at night, three miles from shore, with no distress call and no life raft. Three men climbed onto the upturned hull, and then it sank under them.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "iceland",
+    "ocean",
+    "coldwater",
+    "swimming",
+    "history",
+    "thedeep",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He swam six hours in water that usually kills in one.",
+     "spoken": "He swam six hours in water that usually kills in one.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "At the hospital, doctors couldn't find his pulse.",
+     "spoken": "At the hospital, doctors couldn't find his pulse.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "It's March, nineteen eighty-four. A small trawler is fishing three miles off Iceland's Heimaey island.",
+     "spoken": "It's March, nineteen eighty-four. A small trawler is fishing three miles off Iceland's Hay-ma-ay island.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "MARCH 11, 1984"
+     },
+     "hud": {
+      "label": "CREW ALIVE",
+      "value": 5,
+      "unit": "OF 5",
+      "sub": "aboard the Hellisey"
+     }
+    },
+    {
+     "text": "Guðlaugur Friðþórsson is twenty-two. Friends call him Laugi. Five young men are on board.",
+     "spoken": "Gooth-loy-gur Frith-thorson is twenty-two. Friends call him Loy-ee. Five young men are on board.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CREW ALIVE",
+      "value": 5,
+      "unit": "OF 5",
+      "sub": "aboard the Hellisey"
+     }
+    },
+    {
+     "text": "Then the net snags on the seabed, and the winch jams.",
+     "spoken": "Then the net snags on the seabed, and the winch jams.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "NET SNAGGED"
+    },
+    {
+     "text": "One swell, and the boat rolls over. Two of the men never come up.",
+     "spoken": "One swell, and the boat rolls over. Two of the men never come up.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CREW ALIVE",
+      "value": 3,
+      "unit": "OF 5",
+      "sub": "two never came up"
+     }
+    },
+    {
+     "text": "There's no time for a distress call. And they can't free the life raft.",
+     "spoken": "There's no time for a distress call. And they can't free the life raft.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "raft",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "NO DISTRESS CALL"
+    },
+    {
+     "text": "Three men cling to the upturned hull. The captain, Hjörtur Jónsson, has lost his shoes and socks.",
+     "spoken": "Three men cling to the upturned hull. The captain, Hyur-tur Yohn-son, has lost his shoes and socks.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CREW ALIVE",
+      "value": 3,
+      "unit": "OF 5",
+      "sub": "on the upturned hull"
+     }
+    },
+    {
+     "text": "So Laugi gives him his own boots.",
+     "spoken": "So Loy-ee gives him his own boots.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They say the Lord's Prayer together. And they make a deal. Everyone swims alone. Nobody stops to help.",
+     "spoken": "They say the Lord's Prayer together. And they make a deal. Everyone swims alone. Nobody stops to help.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then the hull slides out from under them.",
+     "spoken": "Then the hull slides out from under them.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "THE BOAT IS GONE"
+    },
+    {
+     "text": "They aim for a lighthouse, three miles away, calling to each other in the dark.",
+     "spoken": "They aim for a lighthouse, three miles away, calling to each other in the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CREW ALIVE",
+      "value": 3,
+      "unit": "OF 5",
+      "sub": "swimming for the light"
+     }
+    },
+    {
+     "text": "Within ten minutes, Laugi calls out... and nobody answers.",
+     "spoken": "Within ten minutes, Loy-ee calls out... and nobody answers.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CREW ALIVE",
+      "value": 1,
+      "unit": "OF 5",
+      "sub": "four men are gone"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Alone for hours in 41 degree water, Laugi talks to a gull, watches a boat pass him by, and reaches a cliff he can't climb.",
+   "titles": [
+    "A Boat Passed 100 Yards Away and Nobody Saw Him (Part 2)",
+    "He Asked a Seagull to Go Get Help (Part 2)",
+    "He Reached Land, Then Had to Swim Back Out (Part 2)"
+   ],
+   "description": "Laugi Friðþórsson is alone in the North Atlantic at night, in water that should kill him in little more than an hour. He swims by one star, talks to a gull, and finally reaches land at the worst possible spot.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "iceland",
+    "ocean",
+    "coldwater",
+    "swimming",
+    "history",
+    "seagull",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Laugi is alone in the dark, three miles from land.",
+     "spoken": "Loy-ee is alone in the dark, three miles from land.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "IN THE SEA",
+      "value": 10,
+      "unit": "MIN",
+      "sub": "his crewmates are silent"
+     }
+    },
+    {
+     "text": "The sea is forty-one degrees. The average person lasts about seventy-five minutes.",
+     "spoken": "The sea is forty-one degrees. The average person lasts about seventy-five minutes.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "IN THE SEA",
+      "value": 75,
+      "unit": "MIN",
+      "sub": "average survival time"
+     }
+    },
+    {
+     "text": "He swims until his neck aches. Then he rolls onto his back, and follows one bright star.",
+     "spoken": "He swims until his neck aches. Then he rolls onto his back, and follows one bright star.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "After the first mile, he strips off his heavy oilskins. Now it's just jeans, a shirt and a sweater.",
+     "spoken": "After the first mile, he strips off his heavy oilskins. Now it's just jeans, a shirt and a sweater.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "1 MILE SWUM"
+    },
+    {
+     "text": "A gull keeps following him. So he talks to it. He asks it to fly ashore, and tell people he's alive.",
+     "spoken": "A gull keeps following him. So he talks to it. He asks it to fly ashore, and tell people he's alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He tells himself jokes. He whistles. He thinks about the motorcycle he's just ordered.",
+     "spoken": "He tells himself jokes. He whistles. He thinks about the motorcycle he's just ordered.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Cramps set in. He swallows seawater, and makes himself throw it up.",
+     "spoken": "Cramps set in. He swallows seawater, and makes himself throw it up.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then he sees a boat. It's about a hundred yards away.",
+     "spoken": "Then he sees a boat. It's about a hundred yards away.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "BOAT: 100 YARDS"
+    },
+    {
+     "text": "He screams. He waves.",
+     "spoken": "He screams. He waves.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "It sails right past him. Nobody on board saw a thing.",
+     "spoken": "It sails right past him. Nobody on board saw a thing.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "So he'll have to save himself. After about five hours, he reaches land.",
+     "spoken": "So he'll have to save himself. After about five hours, he reaches land.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "IN THE SEA",
+      "value": 300,
+      "unit": "MIN",
+      "sub": "about 5 hours"
+     }
+    },
+    {
+     "text": "But it's a cliff. And there's no way up.",
+     "spoken": "But it's a cliff. And there's no way up.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "NO WAY UP"
+    },
+    {
+     "text": "So he turns around, and swims back out to sea.",
+     "spoken": "So he turns around, and swims back out to sea.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "IN THE SEA",
+      "value": 300,
+      "unit": "MIN",
+      "sub": "and back in again"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "He gets ashore, crosses lava barefoot, and scientists discover why the cold didn't kill him.",
+   "titles": [
+    "Doctors Couldn't Find His Pulse. He'd Just Walked Into Town (Part 3)",
+    "Why the Freezing Sea Couldn't Kill This Man (Part 3)",
+    "The Human Seal: 3 Hours in a Cold Tub With a Newspaper (Part 3)"
+   ],
+   "description": "After about six hours in the sea, Laugi still had to cross a field of lava in bare feet. What researchers found when they studied him explained how he was alive at all.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "iceland",
+    "ocean",
+    "coldwater",
+    "swimming",
+    "history",
+    "science",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He finally reached land. Then he had to swim away from it.",
+     "spoken": "He finally reached land. Then he had to swim away from it.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TEMPERATURE",
+      "value": 41,
+      "unit": "°F",
+      "sub": "the sea"
+     }
+    },
+    {
+     "text": "He finds a lower spot. A wave throws him over a rock, onto the stones.",
+     "spoken": "He finds a lower spot. A wave throws him over a rock, onto the stones.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He can't stand. So he crawls.",
+     "spoken": "He can't stand. So he crawls.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TEMPERATURE",
+      "value": 28,
+      "unit": "°F",
+      "sub": "the air, in soaked clothes"
+     }
+    },
+    {
+     "text": "Ahead is a field of lava, sharp as glass under the snow. And he's barefoot.",
+     "spoken": "Ahead is a field of lava, sharp as glass under the snow. And he's barefoot.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Those boots? He gave them to the captain.",
+     "spoken": "Those boots? He gave them to the captain.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He walks more than a mile. He pinches himself, and feels nothing.",
+     "spoken": "He walks more than a mile. He pinches himself, and feels nothing.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "MORE THAN A MILE, BAREFOOT"
+    },
+    {
+     "text": "He finds a water tub left out for sheep, punches through the ice, and drinks.",
+     "spoken": "He finds a water tub left out for sheep, punches through the ice, and drinks.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TEMPERATURE",
+      "value": 28,
+      "unit": "°F",
+      "sub": "ice on the water tub"
+     }
+    },
+    {
+     "text": "Around seven, he knocks on the first house with a light on.",
+     "spoken": "Around seven, he knocks on the first house with a light on.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Doctors can't find his pulse. Their thermometer can't read him. Yet they mostly treat cut feet and thirst.",
+     "spoken": "Doctors can't find his pulse. Their thermometer can't read him. Yet they mostly treat cut feet and thirst.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TEMPERATURE",
+      "value": 93,
+      "unit": "°F",
+      "sub": "his body: below this"
+     }
+    },
+    {
+     "text": "Why? Researchers found his fat was two to three times thicker than normal, almost like a seal's.",
+     "spoken": "Why? Researchers found his fat was two to three times thicker than normal, almost like a seal's.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "In London, they sat him in a cold tub. The story goes, British commandos lasted twenty minutes.",
+     "spoken": "In London, they sat him in a cold tub. The story goes, British commandos lasted twenty minutes.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "IN THE TUB",
+      "value": 20,
+      "unit": "MIN",
+      "sub": "British commandos"
+     }
+    },
+    {
+     "text": "Laugi stayed three hours, reading his newspaper.",
+     "spoken": "Loy-ee stayed three hours, reading his newspaper.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "IN THE TUB",
+      "value": 180,
+      "unit": "MIN",
+      "sub": "Laugi"
+     }
+    },
+    {
+     "text": "Every March, Icelanders swim his six kilometers in a pool. He'd rather they remember the other four.",
+     "spoken": "Every March, Icelanders swim his six kilometers in a pool. He'd rather they remember the other four.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "REMEMBERED",
+      "value": 4,
+      "unit": "MEN",
+      "sub": "the crew of the Hellisey"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
