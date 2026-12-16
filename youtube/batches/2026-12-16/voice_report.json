@@ -1,0 +1,19 @@
+{
+ "engine": "Kokoro blend (voice C: michael + onyx)",
+ "problems": [
+  "Part 1, beat 3 never got a clean take (words off (0.75)): \"It's March, nineteen eighty-four. A small trawler is fishing\"",
+  "Part 1, beat 4 never got a clean take (words off (0.71)): \"Gu\u00f0laugur Fri\u00f0\u00fe\u00f3rsson is twenty-two. Friends call him Laugi.\"",
+  "Part 1, beat 6 never got a clean take (rushed): \"One swell, and the boat rolls over. Two of the men never com\"",
+  "Part 1, beat 8 never got a clean take (words off (0.82)): \"Three men cling to the upturned hull. The captain, Hj\u00f6rtur J\"",
+  "Part 1, beat 9 never got a clean take (words off (0.75)): \"So Laugi gives him his own boots.\"",
+  "Part 1, beat 11 never got a clean take (words off (0.88)): \"Then the hull slides out from under them.\"",
+  "Part 1, beat 13 never got a clean take (words off (0.84)): \"Within ten minutes, Laugi calls out... and nobody answers.\"",
+  "Part 2, beat 1 never got a clean take (words off (0.86)): \"Laugi is alone in the dark, three miles from land.\"",
+  "Part 2, beat 2 never got a clean take (words off (0.77)): \"The sea is forty-one degrees. The average person lasts about\"",
+  "Part 2, beat 8 never got a clean take (words off (0.86)): \"Then he sees a boat. It's about a hundred yards away.\"",
+  "Part 2, beat 12 never got a clean take (rushed): \"But it's a cliff. And there's no way up.\"",
+  "Part 2, beat 13 never got a clean take (rushed): \"So he turns around, and swims back out to sea.\"",
+  "Part 3, beat 1 never got a clean take (rushed): \"He finally reached land. Then he had to swim away from it.\"",
+  "Part 3, beat 12 never got a clean take (words off (0.80)): \"Laugi stayed three hours, reading his newspaper.\""
+ ]
+}

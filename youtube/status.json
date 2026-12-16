@@ -33,33 +33,38 @@
   {
    "t": 1797317593374,
    "text": "New batch: Pisces III, two men trapped 1,575 feet down in a tiny sub (1973). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797404890031,
+   "text": "New batch: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-15T06:53:13Z",
+ "updatedAt": "2026-12-16T07:08:10Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 15): Pisces III, two men trapped 1,575 feet down in a tiny sub (1973).",
+  "Latest batch (Dec 16): Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 15",
-  "desc": "Pisces III, two men trapped 1,575 feet down in a tiny sub (1973), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-15",
+  "status": "Dec 16",
+  "desc": "Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-16",
   "details": [
-   "Part 1: A towline rips open a hatch and Pisces III plunges to the Atlantic seabed with two men inside.",
-   "Part 2: The two men ration air in the dark as one rescue sub after another fails.",
-   "Part 3: A toggle locks into the hatch that sank them, and they surface with twelve minutes of oxygen left.",
-   "Check: Air left after the sinking: NPR, TWZ and Sonistics say 66 hours; Wikipedia and Amusing Planet say about 64. Script says 'about sixty-six', and 'about three hours' at midnight is that figure minus 63 hours.",
-   "Check: Food: most sources give one sandwich and one can of lemonade; an extract from Stephen McGinty's book also lists two apples, three biscuits, half a flask of coffee and glucose tablets.",
-   "Check: When they opened the lemonade: NPR and Amusing Planet say after the lines were attached; the McGinty extract says when they were first found. Script follows NPR.",
+   "Part 1: A trawler capsizes off Iceland, the captain gets Laugi's boots, and within minutes of swimming only Laugi is left.",
+   "Part 2: Alone for hours in 41 degree water, Laugi talks to a gull, watches a boat pass him by, and reaches a cliff he can't climb.",
+   "Part 3: He gets ashore, crosses lava barefoot, and scientists discover why the cold didn't kill him.",
+   "Check: Tub test: that British commandos lasted 15 to 20 minutes in the same tub, and that he sat there 3 hours with a newspaper, comes from one source (Seamen's Day magazine of the Westman Islands, 2009). The script says 'the story goes' for the commandos only.",
+   "Check: His age: 22 in Icelandic sources (born 24 September 1961); BBC and Wikipedia say 23.",
+   "Check: Time of capsize: about 10 p.m. (BBC, Wikipedia) or about 11 p.m. (Eyjafréttir, Viking Rune). The script gives no time.",
    "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.47)): \"August, nineteen seventy-three. A hundred and fifty miles of\"",
-   "Voice note: Part 1, beat 6 never got a clean take (words off (0.89)): \"Then the towline snags a hatch at the back... and rips it op\"",
-   "Voice note: Part 1, beat 7 never got a clean take (words off (0.87)): \"A ton of seawater floods in. Pisces Three drops, tail first.\""
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.75)): \"It's March, nineteen eighty-four. A small trawler is fishing\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.71)): \"Guðlaugur Friðþórsson is twenty-two. Friends call him Laugi.\"",
+   "Voice note: Part 1, beat 6 never got a clean take (rushed): \"One swell, and the boat rolls over. Two of the men never com\""
   ]
  },
  "story_log": [
+  "Dec 16: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
   "Dec 15: Pisces III, two men trapped 1,575 feet down in a tiny sub (1973)",
   "Dec 14: Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007)",
   "Dec 13: Quecreek Mine, nine miners trapped by a flood 240 feet down (2002)",
@@ -76,19 +81,19 @@
  ],
  "next": [
   {
-   "t": 1797388200000,
+   "t": 1797474600000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797391800000,
+   "t": 1797478200000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797395400000,
+   "t": 1797481800000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797401820000,
+   "t": 1797488220000,
    "text": "Next nightly batch"
   }
  ]
