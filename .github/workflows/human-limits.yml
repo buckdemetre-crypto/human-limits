@@ -96,7 +96,12 @@ jobs:
           echo "STEP=render" >> $GITHUB_ENV
           # HyperFrames renderer (free local CLI); falls back to the old PIL renderer if it fails
           export HYPERFRAMES_NO_TELEMETRY=1
-          python youtube/pipeline/hf.py || { echo "HyperFrames render failed, using the old renderer"; python youtube/pipeline/render.py; }
+          # the log is kept for review.py, which tells the next night what went wrong
+          set -o pipefail
+          { python youtube/pipeline/hf.py || { echo "HyperFrames render failed, using the old renderer"; python youtube/pipeline/render.py; }; } 2>&1 | tee "$WORK/render.log"
+      - name: Review tonight's batch (lessons for the next night)
+        if: steps.gate.outputs.go == 'yes' && always()
+        run: python youtube/pipeline/review.py || true
       - name: Keep the files for 7 days (download from this run)
         if: steps.gate.outputs.go == 'yes' && always()
         uses: actions/upload-artifact@v4

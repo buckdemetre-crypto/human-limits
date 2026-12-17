@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-09",
+ "story": "Joe Simpson, the rope cut on Siula Grande (1985)",
+ "made": "2026-12-17T15:44:26+00:00",
+ "voice_engine": "Chatterbox (voice G)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "He Broke His Leg at 20,000 Feet. Part 1",
+   "words": 160,
+   "beats": 11,
+   "hook": "At twenty thousand feet in the Peruvian Andes, a climber shattered his leg, and the nearest help was days away.",
+   "last_line": "Joe had gone over an edge Simon could not see. And he was hanging in empty air.",
+   "hook_words": 20,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "voice": {
+    "problems": 4,
+    "rushed": 2,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 2,
+   "title": "The Night He Had to Cut the Rope. Part 2",
+   "words": 167,
+   "beats": 13,
+   "hook": "Joe Simpson was hanging free off an ice cliff in the dark, with a broken leg.",
+   "last_line": "So who was going to save Joe now?",
+   "hook_words": 16,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "voice": {
+    "problems": 7,
+    "rushed": 6,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 3,
+   "title": "He Crawled Five Miles on a Broken Leg. Part 3",
+   "words": 168,
+   "beats": 14,
+   "hook": "Joe Simpson woke on an ice ledge deep inside a crevasse, and nobody was coming for him.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 17,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "voice": {
+    "problems": 2,
+    "rushed": 1,
+    "words_off": 1,
+    "words_off_with_numbers": 0
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1 opens with a 20-word sentence (aim for under 12): \"At twenty thousand feet in the Peruvian Andes, a climber shattered his leg, and the nearest help was days away.\"",
+  "Part 1 repeats the same fallback subject in a row 1 time(s).",
+  "Part 1 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 has no custom art (kit art was used).",
+  "Part 1: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2 repeats the same fallback subject in a row 1 time(s).",
+  "Part 2 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 has no custom art (kit art was used).",
+  "Part 2: 6 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3 repeats the same fallback subject in a row 1 time(s).",
+  "Part 3 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 has no custom art (kit art was used).",
+  "Part 3: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}

@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-12",
+ "story": "Shackleton's Endurance, 28 men stranded in the Antarctic ice (1915)",
+ "made": "2026-12-17T15:44:26+00:00",
+ "voice_engine": "Chatterbox (voice G)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "28 Men, One Ship, and Ice That Never Let Go (Part 1)",
+   "words": 172,
+   "beats": 11,
+   "hook": "Twenty-eight men.",
+   "last_line": "So they push the boats into the freezing sea. Where can twenty-eight men possibly go?",
+   "hook_words": 2,
+   "hud_beats": 8,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "voice": {
+    "problems": 3,
+    "rushed": 0,
+    "words_off": 3,
+    "words_off_with_numbers": 2
+   }
+  },
+  {
+   "part": 2,
+   "title": "800 Miles in a 22-Foot Boat (Part 2)",
+   "words": 169,
+   "beats": 11,
+   "hook": "April fifteenth, nineteen sixteen.",
+   "last_line": "Land is right in front of them. And the storm is driving them toward the rocks.",
+   "hook_words": 4,
+   "hud_beats": 9,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "voice": {
+    "problems": 5,
+    "rushed": 2,
+    "words_off": 3,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 3,
+   "title": "36 Hours Across Mountains No One Had Crossed (Part 3)",
+   "words": 172,
+   "beats": 13,
+   "hook": "May tenth, nineteen sixteen.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 4,
+   "hud_beats": 10,
+   "tags": 2,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "voice": {
+    "problems": 7,
+    "rushed": 0,
+    "words_off": 7,
+    "words_off_with_numbers": 4
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 has no custom art (kit art was used).",
+  "Part 2 repeats the same fallback subject in a row 1 time(s).",
+  "Part 2 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 has no custom art (kit art was used).",
+  "Part 2: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\".",
+  "Part 3 repeats the same fallback subject in a row 2 time(s).",
+  "Part 3 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 has no custom art (kit art was used).",
+  "Part 3: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\"."
+ ],
+ "good": []
+}

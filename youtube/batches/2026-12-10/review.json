@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-10",
+ "story": "Baby Jessica, 58 hours trapped in a Texas well (1987)",
+ "made": "2026-12-17T15:44:26+00:00",
+ "voice_engine": "Chatterbox (voice G)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "She Fell Into a Hole Eight Inches Wide (Part 1)",
+   "words": 152,
+   "beats": 11,
+   "hook": "October fourteenth, nineteen eighty-seven.",
+   "last_line": "They're wrong. Under that backyard sits solid rock.",
+   "hook_words": 4,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "voice": {
+    "problems": 2,
+    "rushed": 0,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 2,
+   "title": "The Song From the Bottom of the Well (Part 2)",
+   "words": 152,
+   "beats": 11,
+   "hook": "The rock under Midland is tough limestone.",
+   "last_line": "How do you widen a hole in solid rock without hurting the child on the other side?",
+   "hook_words": 7,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "voice": {
+    "problems": 3,
+    "rushed": 2,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 3,
+   "title": "Fifty-Eight Hours Later, She Came Up (Part 3)",
+   "words": 150,
+   "beats": 12,
+   "hook": "Friday morning.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 2,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "voice": {
+    "problems": 2,
+    "rushed": 0,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1 repeats the same fallback subject in a row 2 time(s).",
+  "Part 1 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 has no custom art (kit art was used).",
+  "Part 2 repeats the same fallback subject in a row 2 time(s).",
+  "Part 2 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 has no custom art (kit art was used).",
+  "Part 2: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3 repeats the same fallback subject in a row 1 time(s).",
+  "Part 3 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 has no custom art (kit art was used)."
+ ],
+ "good": []
+}

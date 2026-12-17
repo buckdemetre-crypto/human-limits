@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-16",
+ "story": "Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
+ "made": "2026-12-17T15:44:27+00:00",
+ "voice_engine": "Kokoro blend (voice C: michael + onyx)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "He Swam 6 Hours in Water That Kills in 1 (Part 1)",
+   "words": 165,
+   "beats": 13,
+   "hook": "He swam six hours in water that usually kills in one.",
+   "last_line": "Within ten minutes, Laugi calls out... and nobody answers.",
+   "hook_words": 11,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 7,
+    "rushed": 1,
+    "words_off": 6,
+    "words_off_with_numbers": 2
+   }
+  },
+  {
+   "part": 2,
+   "title": "A Boat Passed 100 Yards Away and Nobody Saw Him (Part 2)",
+   "words": 163,
+   "beats": 13,
+   "hook": "Laugi is alone in the dark, three miles from land.",
+   "last_line": "So he turns around, and swims back out to sea.",
+   "hook_words": 10,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 2,
+    "words_off": 3,
+    "words_off_with_numbers": 2
+   }
+  },
+  {
+   "part": 3,
+   "title": "Doctors Couldn't Find His Pulse. He'd Just Walked Into Town (Part 3)",
+   "words": 174,
+   "beats": 14,
+   "hook": "He finally reached land.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 4,
+   "hud_beats": 7,
+   "tags": 1,
+   "art": {},
+   "voice": {
+    "problems": 2,
+    "rushed": 1,
+    "words_off": 1,
+    "words_off_with_numbers": 0
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 1: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\".",
+  "Part 2: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}

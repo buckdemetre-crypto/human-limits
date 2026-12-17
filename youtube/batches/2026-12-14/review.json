@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-14",
+ "story": "Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007)",
+ "made": "2026-12-17T15:44:27+00:00",
+ "voice_engine": "Kokoro blend (voice C: michael + onyx)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "A Storm Carried Her Higher Than Everest (Part 1)",
+   "words": 153,
+   "beats": 12,
+   "hook": "A thunderstorm carried her higher than Mount Everest.",
+   "last_line": "And she's still climbing.",
+   "hook_words": 8,
+   "hud_beats": 4,
+   "tags": 2,
+   "art": {
+    "unmarked": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 4
+   }
+  },
+  {
+   "part": 2,
+   "title": "She Blacked Out Inside a Thunderstorm (Part 2)",
+   "words": 151,
+   "beats": 13,
+   "hook": "A storm is sucking her upward at sixty-five feet a second, and her wing can't fight it.",
+   "last_line": "Only one of them will land alive.",
+   "hook_words": 17,
+   "hud_beats": 4,
+   "tags": 2,
+   "art": {
+    "unmarked": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "voice": {
+    "problems": 7,
+    "rushed": 1,
+    "words_off": 6,
+    "words_off_with_numbers": 3
+   }
+  },
+  {
+   "part": 3,
+   "title": "She Woke Up Inside the Storm (Part 3)",
+   "words": 149,
+   "beats": 13,
+   "hook": "She passed out higher than Everest.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 6,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {
+    "unmarked": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "voice": {
+    "problems": 7,
+    "rushed": 4,
+    "words_off": 3,
+    "words_off_with_numbers": 2
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 has art with no animation marks (motion was guessed).",
+  "Part 2 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 has art with no animation marks (motion was guessed).",
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\".",
+  "Part 3 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 has art with no animation marks (motion was guessed).",
+  "Part 3: 4 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}
