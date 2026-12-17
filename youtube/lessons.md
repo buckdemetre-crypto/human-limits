@@ -1,7 +1,7 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-17 15:45 UTC. Views last fetched: never.
+Updated 2026-12-17 18:33 UTC. Views last fetched: 2026-12-17T18:33+00:00.
 
 ## Last night's production check
 
@@ -18,17 +18,29 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | – | – | – | – |
-| 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | – | – | – | – |
-| 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | – | – | – | – |
-| 2026-12-14 | Ewa Wisnierska, sucked into a thunderstorm higher than Evere | – | – | – | – |
+| 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 321 (16h) | 174 (15h) | 56 (14h) | – |
+| 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,034 (40h) | 258 (39h) | 720 (38h) | – |
+| 2026-12-14 | Ewa Wisnierska, sucked into a thunderstorm higher than Evere | 39 (3d) | 41 (3d) | 57 (3d) | – |
 | 2026-12-13 | Quecreek Mine, nine miners trapped by a flood 240 feet down  | – | – | – | – |
-| 2026-12-12 | Shackleton's Endurance, 28 men stranded in the Antarctic ice | – | – | – | – |
+| 2026-12-12 | Shackleton's Endurance, 28 men stranded in the Antarctic ice | 144 (5d) | 49 (5d) | 127 (5d) | – |
 | 2026-12-10 | Baby Jessica, 58 hours trapped in a Texas well (1987) | – | – | – | – |
-| 2026-12-09 | Joe Simpson, the rope cut on Siula Grande (1985) | – | – | – | – |
+| 2026-12-09 | Joe Simpson, the rope cut on Siula Grande (1985) | 98 (7d) | 53 (7d) | 129 (7d) | – |
 
 ## What worked and what didn't
 
-Not enough videos with views yet (need at least 4 that are 1.5 days old). Until then, use the production checks above and the channel's best stories so far: Bushman's Hole and Lincoln Hall.
+Most watched (at least 1.5 days old):
+- 1,034 views, 2026-12-15 part 1: title "They Fell 1,575 Feet to the Ocean Floor (Part 1)". Opens: "Their submarine hit the ocean floor at forty miles an hour."
+- 720 views, 2026-12-15 part 3: title "12 Minutes of Oxygen Left (Part 3)". Opens: "On paper, these two men are already out of air."
+- 258 views, 2026-12-15 part 2: title "One Sandwich, 66 Hours of Air, and Their Ship Left (Part 2)". Opens: "Two men are trapped on the seabed, and their ship just left."
+
+Least watched:
+- 49 views, 2026-12-12 part 2: title "800 Miles in a 22-Foot Boat (Part 2)". Opens: "April fifteenth, nineteen sixteen. After a week in open boats, the men drag themselves onto Elephant Island."
+- 41 views, 2026-12-14 part 2: title "She Blacked Out Inside a Thunderstorm (Part 2)". Opens: "A storm is sucking her upward at sixty-five feet a second, and her wing can't fight it."
+- 39 views, 2026-12-14 part 1: title "A Storm Carried Her Higher Than Everest (Part 1)". Opens: "A thunderstorm carried her higher than Mount Everest."
+
+Part 3 gets on average 109% of part 1's views (4 nights). Higher means the cliffhangers keep people coming back.
+
+Under about 200 views the differences are mostly noise. Trust patterns that hold over 3 or more nights.
 
 ## Problems that keep coming back
 
