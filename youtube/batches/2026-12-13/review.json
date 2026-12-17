@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-13",
+ "story": "Quecreek Mine, nine miners trapped by a flood 240 feet down (2002)",
+ "made": "2026-12-17T15:44:26+00:00",
+ "voice_engine": "Chatterbox (voice G)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "Part 1: Nine Miners, 240 Feet Down, and a Map That Was Wrong",
+   "words": 148,
+   "beats": 10,
+   "hook": "Two hundred forty feet under a Pennsylvania farm, nine coal miners cut into a wall with millions of gallons of water behind it.",
+   "last_line": "Up on the surface, nobody knew exactly where they were... or whether they were still breathing.",
+   "hook_words": 23,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "voice": {
+    "problems": 3,
+    "rushed": 2,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 2,
+   "title": "Part 2: Tapping on the Pipe, 240 Feet Below",
+   "words": 163,
+   "beats": 9,
+   "hook": "Rescuers raced to the Arnold family's farm.",
+   "last_line": "The only way to reach nine men was now blocked by a broken piece of steel.",
+   "hook_words": 7,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "voice": {
+    "problems": 3,
+    "rushed": 2,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   }
+  },
+  {
+   "part": 3,
+   "title": "Part 3: Breakthrough at 239.6 Feet",
+   "words": 156,
+   "beats": 11,
+   "hook": "A machine shop in Big Run built a tool to fish the broken bit out.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 15,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {
+    "missing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "voice": {
+    "problems": 6,
+    "rushed": 4,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1 opens with a 23-word sentence (aim for under 12): \"Two hundred forty feet under a Pennsylvania farm, nine coal miners cut into a wall with millions of gallons of water behind it.\"",
+  "Part 1 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 has no custom art (kit art was used).",
+  "Part 1: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2 beats 1, 2, 3, 4, 5, 6, 7, 8, 9 has no custom art (kit art was used).",
+  "Part 2: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3 repeats the same fallback subject in a row 1 time(s).",
+  "Part 3 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 has no custom art (kit art was used).",
+  "Part 3: 4 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}

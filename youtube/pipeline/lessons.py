@@ -1,0 +1,221 @@
+"""Build youtube/lessons.md: what past nights made, how their videos did, and what to change tonight.
+
+The nightly Claude story task reads lessons.md before it picks and writes the next story.
+Inputs, all free:
+  - youtube/batches/*/review.json   (written by review.py after each render)
+  - youtube/batches/*/story.json    (titles, hooks, and the "lessons_applied" each night tried)
+  - the channel's public YouTube RSS feed (views and likes of the latest 15 videos, no key needed),
+    saved over time in youtube/lessons/views.json so older videos keep their last count.
+Retention and watch time need the YouTube Analytics API with the channel's sign-in, which lives in the
+private uploader repo, so they are not here.
+
+  python lessons.py            # fetch views (skipped quietly if YouTube can't be reached) and rewrite lessons.md
+  python lessons.py --offline  # don't fetch
+"""
+import datetime as dt, difflib, json, os, pathlib, re, sys, urllib.request
+import xml.etree.ElementTree as ET
+
+YT = pathlib.Path(__file__).resolve().parents[1]
+HANDLE = os.environ.get("YT_HANDLE", "@HumanLimits-h4s")
+VIEWS = YT / "lessons" / "views.json"
+OUT = YT / "lessons.md"
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
+NOW = dt.datetime.now(dt.timezone.utc)
+UA = {"User-Agent": "Mozilla/5.0 (compatible; human-limits-lessons)", "Accept-Language": "en-US,en"}
+
+
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def load(p, default):
+    try:
+        return json.loads(p.read_text())
+    except Exception:  # noqa: BLE001
+        return default
+
+
+def norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+
+
+def batches():
+    out = []
+    for d in sorted((YT / "batches").glob("*/story.json")):
+        s = load(d, None)
+        if s:
+            out.append((d.parent.name, s, load(d.parent / "review.json", None)))
+    return out
+
+
+def fetch_views(db, stories):
+    cid = os.environ.get("YT_CHANNEL_ID") or db.get("channel_id")
+    if not cid:
+        page = get(f"https://www.youtube.com/{HANDLE}")
+        m = (re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', page)
+             or re.search(r'"externalId":"(UC[\w-]{22})"', page) or re.search(r'"channelId":"(UC[\w-]{22})"', page))
+        if not m:
+            raise RuntimeError("could not find the channel id on the channel page")
+        cid = db["channel_id"] = m.group(1)
+    root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
+    titles = {}  # uploaded title -> (date, part)
+    for date, s, _ in stories:
+        for p in s.get("parts", []):
+            if p.get("titles"):
+                titles[norm(p["titles"][0][:100])] = (date, p.get("part"))
+    vids = db.setdefault("videos", {})
+    n = 0
+    for e in root.findall("a:entry", NS):
+        vid = e.findtext("yt:videoId", "", NS)
+        title = e.findtext("a:title", "", NS)
+        st = e.find("m:group/m:community/m:statistics", NS)
+        star = e.find("m:group/m:community/m:starRating", NS)
+        v = vids.setdefault(vid, {})
+        v.update(title=title, published=e.findtext("a:published", "", NS))
+        if st is not None:
+            v["views"] = int(st.get("views", 0))
+            v.setdefault("history", []).append([NOW.isoformat(timespec="minutes"), v["views"]])
+            v["history"] = v["history"][-60:]
+        if star is not None:
+            v["likes"] = int(star.get("count", 0))
+        key = norm(title)
+        hit = titles.get(key)
+        if not hit:  # the title was edited by hand: take the closest one, if it's close
+            best = difflib.get_close_matches(key, list(titles), n=1, cutoff=0.75)
+            hit = titles.get(best[0]) if best else None
+        if hit:
+            v["date"], v["part"] = hit
+        n += 1
+    db["fetched"] = NOW.isoformat(timespec="minutes")
+    return n
+
+
+def age_days(v):
+    try:
+        return (NOW - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 86400
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def views_by_part(db):
+    out = {}
+    for vid, v in db.get("videos", {}).items():
+        if v.get("date") and "views" in v:
+            out[(v["date"], v["part"])] = dict(v, id=vid, age=age_days(v))
+    return out
+
+
+def fmt_age(a):
+    if a is None: return "?"
+    return f"{a * 24:.0f}h" if a < 2 else f"{a:.0f}d"
+
+
+def build(db, stories):
+    vp = views_by_part(db)
+    L = ["# Lessons from past nights",
+         "",
+         "Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. "
+         "The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.",
+         f"Updated {NOW:%Y-%m-%d %H:%M} UTC. Views last fetched: {db.get('fetched', 'never')}.",
+         ""]
+
+    # 1. last night's production review
+    last = next(((d, s, r) for d, s, r in reversed(stories) if r), None)
+    L += ["## Last night's production check", ""]
+    if last:
+        d, s, r = last
+        L.append(f"{d}: {s.get('story', '')}")
+        L += [f"- {x}" for x in (r.get("issues") or r.get("good") or ["No notes."])]
+        if r.get("lessons_applied"):
+            L.append("- That night tried: " + "; ".join(r["lessons_applied"]))
+    else:
+        L.append("No review yet. The first one is written after the next render.")
+    L.append("")
+
+    # 2. scoreboard
+    L += ["## How each night did on YouTube", "",
+          "Views are public counts from the channel feed. Young videos have had less time, so compare videos of a similar age.", "",
+          "| Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |", "|---|---|---|---|---|---|"]
+    for d, s, r in reversed(stories[-10:]):
+        cells = []
+        for n in (1, 2, 3):
+            v = vp.get((d, n))
+            cells.append(f"{v['views']:,} ({fmt_age(v['age'])})" if v else "–")
+        tried = "; ".join(s.get("lessons_applied", []))[:140] or "–"
+        L.append(f"| {d} | {s.get('story', '')[:60]} | " + " | ".join(cells) + f" | {tried} |")
+    L.append("")
+
+    # 3. what worked: compare mature videos only
+    mature = [v for v in vp.values() if v["age"] is not None and v["age"] >= 1.5]
+    info = {(d, p.get("part")): (p, s) for d, s, _ in stories for p in s.get("parts", [])}
+    L += ["## What worked and what didn't", ""]
+    if len(mature) >= 4:
+        mature.sort(key=lambda v: v["views"], reverse=True)
+        def line(v):
+            p, s = info.get((v["date"], v["part"]), ({}, {}))
+            hook = (p.get("beats") or [{}])[0].get("text", "")
+            return f"- {v['views']:,} views, {v['date']} part {v['part']}: title \"{v['title']}\". Opens: \"{hook}\""
+        k = min(3, len(mature) // 2)
+        L += ["Most watched (at least 1.5 days old):"] + [line(v) for v in mature[:k]]
+        L += ["", "Least watched:"] + [line(v) for v in mature[-k:]]
+        drops = []
+        for d, s, _ in stories:
+            a, c = vp.get((d, 1)), vp.get((d, 3))
+            if a and c and a["views"] > 0 and a["age"] and a["age"] >= 1.5:
+                drops.append(c["views"] / a["views"])
+        if drops:
+            L += ["", f"Part 3 gets on average {100 * sum(drops) / len(drops):.0f}% of part 1's views "
+                  f"({len(drops)} nights). Higher means the cliffhangers keep people coming back."]
+        L += ["", "Under about 200 views the differences are mostly noise. Trust patterns that hold over 3 or more nights."]
+    else:
+        L.append("Not enough videos with views yet (need at least 4 that are 1.5 days old). "
+                 "Until then, use the production checks above and the channel's best stories so far: "
+                 "Bushman's Hole and Lincoln Hall.")
+    L.append("")
+
+    # 4. recurring production problems in the last 5 reviews
+    recent = [r for _, _, r in stories[-5:] if r]
+    if recent:
+        kinds = {
+            "Part 1 hook too long": lambda x: "opens with a" in x,
+            "Words outside 120 to 190": lambda x: "words (aim" in x,
+            "Cliffhanger not its own reveal beat": lambda x: "reveal beat" in x,
+            "Too few data panel beats": lambda x: "data panel" in x,
+            "Art missing or broken": lambda x: "no custom art" in x or "does not parse" in x or "could not use" in x,
+            "Art without animation marks": lambda x: "no animation marks" in x,
+            "Art with no gentle loop": lambda x: "no gentle loop" in x,
+            "Rushed voice": lambda x: "rushed" in x,
+            "Voice words off on lines without numbers": lambda x: "without numbers came out" in x,
+            "Old slideshow renderer used": lambda x: "old slideshow" in x,
+        }
+        counts = {k: sum(any(f(x) for x in r.get("issues", [])) for r in recent) for k, f in kinds.items()}
+        hits = [f"- {k}: {c} of the last {len(recent)} nights" for k, c in counts.items() if c]
+        L += ["## Problems that keep coming back", ""] + (hits or ["- None in the last nights."]) + [""]
+        L += ["Note: the voice checker often marks lines with spelled-out numbers as \"words off\" when they sound fine. "
+              "Those are left out of the counts above.", ""]
+
+    L += ["## How to use this tonight", "",
+          "1. Pick 1 to 3 concrete changes based on the sections above (for example a hook style that did well, "
+          "or a production problem to avoid). Never break the standing rules in the task.",
+          "2. Put them in story.json as \"lessons_applied\": [\"...\"] so the next nights can see if they helped.",
+          "3. Add a short dated entry to youtube/lessons_notes.md: what you changed and what to watch for.", ""]
+    return "\n".join(L)
+
+
+def main():
+    db = load(VIEWS, {})
+    stories = batches()
+    if "--offline" not in sys.argv:
+        try:
+            print("youtube feed:", fetch_views(db, stories), "videos")
+        except Exception as e:  # noqa: BLE001
+            print(f"views not fetched ({type(e).__name__}: {e}); keeping the last counts")
+    VIEWS.parent.mkdir(exist_ok=True)
+    VIEWS.write_text(json.dumps(db, indent=1, ensure_ascii=False))
+    OUT.write_text(build(db, stories))
+    print("wrote", OUT)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-15",
+ "story": "Pisces III, two men trapped 1,575 feet down in a tiny sub (1973)",
+ "made": "2026-12-17T15:44:27+00:00",
+ "voice_engine": "Kokoro blend (voice C: michael + onyx)",
+ "lessons_applied": [],
+ "parts": [
+  {
+   "part": 1,
+   "title": "They Fell 1,575 Feet to the Ocean Floor (Part 1)",
+   "words": 164,
+   "beats": 14,
+   "hook": "Their submarine hit the ocean floor at forty miles an hour.",
+   "last_line": "The cabin holds. They have about sixty-six hours of air. And their ship is about to sail away.",
+   "hook_words": 11,
+   "hud_beats": 8,
+   "tags": 2,
+   "art": {
+    "unmarked": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "voice": {
+    "problems": 6,
+    "rushed": 0,
+    "words_off": 6,
+    "words_off_with_numbers": 4
+   }
+  },
+  {
+   "part": 2,
+   "title": "One Sandwich, 66 Hours of Air, and Their Ship Left (Part 2)",
+   "words": 172,
+   "beats": 14,
+   "hook": "Two men are trapped on the seabed, and their ship just left.",
+   "last_line": "Around midnight, the last sub is ordered up. On paper, they have three hours of air.",
+   "hook_words": 12,
+   "hud_beats": 5,
+   "tags": 5,
+   "art": {
+    "unmarked": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "voice": {
+    "problems": 5,
+    "rushed": 1,
+    "words_off": 4,
+    "words_off_with_numbers": 2
+   }
+  },
+  {
+   "part": 3,
+   "title": "12 Minutes of Oxygen Left (Part 3)",
+   "words": 184,
+   "beats": 15,
+   "hook": "On paper, these two men are already out of air.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 10,
+   "hud_beats": 7,
+   "tags": 4,
+   "art": {
+    "unmarked": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "voice": {
+    "problems": 4,
+    "rushed": 1,
+    "words_off": 3,
+    "words_off_with_numbers": 3
+   }
+  }
+ ],
+ "render": {
+  "log_found": false
+ },
+ "issues": [
+  "Part 1 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 has art with no animation marks (motion was guessed).",
+  "Part 1: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\".",
+  "Part 2 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 has art with no animation marks (motion was guessed).",
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\".",
+  "Part 3 beats 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 has art with no animation marks (motion was guessed).",
+  "Part 3: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}
