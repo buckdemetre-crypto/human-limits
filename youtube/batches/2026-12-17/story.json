@@ -1,0 +1,824 @@
+{
+ "story": "John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941)",
+ "summary": "A passenger on a mined British submarine gets out through a flooded compartment, hides on an enemy-held Greek island for 18 months, and is doubted for life until divers find the open hatch.",
+ "date": "2026-12-17",
+ "sources": [
+  "https://www.bbc.com/news/magazine-15959067",
+  "https://kefalonia247.wordpress.com/2012/01/02/submarine-escape-a-wwii-survival-tale-from-kefalonia/",
+  "https://en.wikipedia.org/wiki/HMS_Perseus_(N36)",
+  "https://divernet.com/scuba-diving/general-wrecks/hms-perseus-wreck/",
+  "https://www.scubadiving.com/only-one-man-survived-this-wwii-wreck-and-you-can-dive-it",
+  "https://oceanographicmagazine.com/features/freediving-hms-perseus/",
+  "https://www.russellrjames.com/bonus-material-3-for-demigod-of-the-deep/",
+  "https://www.historicmysteries.com/john-capes-hms-perseus/"
+ ],
+ "check": [
+  "Distance to shore: the BBC account puts the submarine about 2 miles (3 km) off Kefalonia, other sources say Capes swam about 5 miles. The script gives no distance.",
+  "The 8-hour swim is in Scuba Diving, Oceanographic and Divernet, not in the BBC article.",
+  "Wreck depth is given as 52 m / 171 ft (Wikipedia, BBC 'about 170 ft'), or 46 to 47 m in two dive reports. The gauge is said to have over-read by about 100 ft.",
+  "The mine he passed on the way up comes only from Capes's own account; the script says 'by his account'.",
+  "The number of injured men (three) and the rum bottle found on the wreck are from the sources above; some accounts say he shared the rum with the others.",
+  "The last line, 'The gauge was', refers to the broken depth gauge."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "John Capes, a passenger, is aboard HMS Perseus when a mine sinks her; four men are alive in the stern with a gauge reading 270 feet.",
+   "titles": [
+    "61 Men Sank in This Submarine. Only One Came Up (Part 1)",
+    "He Was Just Hitching a Ride. Then the Submarine Hit a Mine (Part 1)",
+    "4 Men Alive, 270 Feet Down, One Hatch (Part 1)"
+   ],
+   "description": "In December 1941, the British submarine HMS Perseus hit a mine off Greece and went straight to the bottom. A passenger named John Capes found three men still alive, and one way out.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "ww2",
+    "submarine",
+    "ocean",
+    "navy",
+    "escape",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Sixty-one men sank in this submarine. Only one came up.",
+     "spoken": "Sixty-one men sank in this submarine... Only one came up.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 61,
+      "unit": "ABOARD",
+      "sub": "59 crew, 2 passengers"
+     }
+    },
+    {
+     "text": "And for decades, people called him a liar.",
+     "spoken": "And for decades, people called him a liar.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "December sixth, nineteen forty-one. HMS Perseus is on the surface off Kefalonia, Greece, charging her batteries.",
+     "spoken": "December sixth, nineteen forty-one. H-M-S Purr-see-us is on the surface off Keffa-loh-nee-uh, Greece, charging her batteries.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "Off Kefalonia, Greece, 1941"
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 61,
+      "unit": "ABOARD",
+      "sub": "59 crew, 2 passengers"
+     }
+    },
+    {
+     "text": "John Capes isn't even crew. He's a stoker hitching a ride, resting in a bunk made from a spare torpedo tube.",
+     "spoken": "John Capes isn't even crew. He's a stoker hitching a ride, resting in a bunk made from a spare torpedo tube.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 61,
+      "unit": "ABOARD",
+      "sub": "59 crew, 2 passengers"
+     },
+     "tag": "PASSENGER, NOT CREW"
+    },
+    {
+     "text": "Then... a mine explodes.",
+     "spoken": "Then... a mine explodes.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 61,
+      "unit": "ABOARD",
+      "sub": "59 crew, 2 passengers"
+     }
+    },
+    {
+     "text": "The boat twists, plunges, and slams into the seabed. Capes is thrown across the compartment. The lights die.",
+     "spoken": "The boat twists, plunges, and slams into the seabed. Capes is thrown across the compartment. The lights die.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He feels around in the dark, and finds a flashlight. Water is already rising.",
+     "spoken": "He feels around in the dark, and finds a flashlight. Water is already rising.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "The engine room door won't move. The sea is holding it shut, and spraying through the seal.",
+     "spoken": "The engine room door won't move. The sea is holding it shut, and spraying through the seal.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Everything past that door is flooded.",
+     "spoken": "Everything past that door is flooded.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "But on his side, three men are still alive. All of them are hurt.",
+     "spoken": "But on his side, three men are still alive. All of them are hurt.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 4,
+      "unit": "ALIVE",
+      "sub": "found in the stern"
+     }
+    },
+    {
+     "text": "He drags them to the escape hatch. Then he points his light at the depth gauge.",
+     "spoken": "He drags them to the escape hatch. Then he points his light at the depth gauge.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 4,
+      "unit": "ALIVE",
+      "sub": "found in the stern"
+     }
+    },
+    {
+     "text": "Two hundred and seventy feet.",
+     "spoken": "Two hundred... and seventy feet.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 4,
+      "unit": "ALIVE",
+      "sub": "found in the stern"
+     }
+    },
+    {
+     "text": "Their escape gear has only been tested to one hundred.",
+     "spoken": "Their escape gear has only been tested to one hundred.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN",
+      "value": 4,
+      "unit": "ALIVE",
+      "sub": "found in the stern"
+     },
+     "tag": "TESTED TO 100 FT"
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Capes floods the compartment, sends three injured men out of the hatch, drinks his rum and follows; he surfaces alone.",
+   "titles": [
+    "He Had to Flood the Room to Get Out (Part 2)",
+    "One Last Swig of Rum, Then He Left the Submarine (Part 2)",
+    "The Escape Nobody Thought Was Possible (Part 2)"
+   ],
+   "description": "To open the escape hatch, John Capes had to let the sea in on himself and three injured men. He was the last one out of HMS Perseus, and the only one who reached the surface.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "ww2",
+    "submarine",
+    "ocean",
+    "navy",
+    "escape",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Four men. One hatch. And a gauge that says two hundred and seventy feet.",
+     "spoken": "Four men. One hatch. And a gauge that says two hundred and seventy feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "HMS Perseus, on the seabed"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "Stay, and the air runs out. Go, and they're deeper than anyone has ever escaped from.",
+     "spoken": "Stay, and the air runs out. Go, and they're deeper than anyone has ever escaped from.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "The way out is a canvas tube under the hatch. But first, Capes has to flood the room they're standing in.",
+     "spoken": "The way out is a canvas tube under the hatch. But first, Capes has to flood the room they're standing in.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "He straps rubber lungs and oxygen bottles onto the three injured men, then himself.",
+     "spoken": "He straps rubber lungs and oxygen bottles onto the three injured men, then himself.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "Then he lets in the sea.",
+     "spoken": "Then... he lets in the sea.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "The water climbs past their chests. The air squeezes tighter.",
+     "spoken": "The water climbs past their chests. The air squeezes tighter.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "The hatch bolts are damaged. He fights them, until they finally give.",
+     "spoken": "The hatch bolts are damaged. He fights them, until they finally give.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "One by one, he pushes the three men up, and out into the black sea.",
+     "spoken": "One by one, he pushes the three men up, and out into the black sea.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     }
+    },
+    {
+     "text": "Now it's his turn. One last swig of rum. He ducks under... and goes.",
+     "spoken": "Now it's his turn. One last swig of rum. He ducks under... and goes.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 270,
+      "unit": "FT",
+      "sub": "what the gauge says"
+     },
+     "tag": "LAST MAN OUT"
+    },
+    {
+     "text": "The oxygen rips him upward. His lungs feel ready to burst.",
+     "spoken": "The oxygen rips him upward. His lungs feel ready to burst.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "And by his account, he floats right past another mine.",
+     "spoken": "And by his account, he floats right past another mine.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "ANOTHER MINE"
+    },
+    {
+     "text": "He breaks the surface, into the dark and the whitecaps.",
+     "spoken": "He breaks the surface, into the dark and the whitecaps.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "the surface"
+     }
+    },
+    {
+     "text": "The other three never come up. And the nearest land belongs to the enemy.",
+     "spoken": "The other three... never come up. And the nearest land belongs to the enemy.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "the surface"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Islanders hide him for 18 months, the world doubts him, and in 1997 divers find the open hatch, the bunk, the bottle and the broken gauge.",
+   "titles": [
+    "He Died Branded a Liar. Then Divers Found the Submarine (Part 3)",
+    "What Divers Found Inside the Wreck Proved Him Right (Part 3)",
+    "The Open Hatch That Changed Everything (Part 3)"
+   ],
+   "description": "Greek villagers hid John Capes from Italian troops for 18 months, but back home many people never believed his story. In 1997, twelve years after his death, divers reached the wreck of HMS Perseus.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "ww2",
+    "submarine",
+    "ocean",
+    "navy",
+    "escape",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He beat the sea floor. Now he has to beat the sea, and the enemy.",
+     "spoken": "He beat the sea floor. Now he has to beat the sea, and the enemy.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He can just make out white cliffs. So he swims. For about eight hours.",
+     "spoken": "He can just make out white cliffs. So he swims. For about eight hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 8,
+      "unit": "HOURS",
+      "sub": "swimming in December"
+     }
+    },
+    {
+     "text": "In the morning, two fishermen find him on the shore, unconscious.",
+     "spoken": "In the morning, two fishermen find him on the shore, unconscious.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": "Kefalonia, Greece"
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 8,
+      "unit": "HOURS",
+      "sub": "swimming in December"
+     }
+    },
+    {
+     "text": "Italian troops hold the island. Villagers hide him anyway.",
+     "spoken": "Italian troops hold the island. Villagers hide him anyway.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "ENEMY-HELD ISLAND"
+    },
+    {
+     "text": "Eighteen months, house to house. He dyes his hair black. He loses seventy pounds.",
+     "spoken": "Eighteen months, house to house. He dyes his hair black. He loses seventy pounds.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 18,
+      "unit": "MONTHS",
+      "sub": "hidden by villagers"
+     }
+    },
+    {
+     "text": "They even give him a donkey, Mareeka, if he promises never to eat her.",
+     "spoken": "They even give him a donkey, Muh-ree-kuh, if he promises never to eat her.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 18,
+      "unit": "MONTHS",
+      "sub": "hidden by villagers"
+     }
+    },
+    {
+     "text": "In nineteen forty-three, a fishing boat smuggles him out. He gets a medal.",
+     "spoken": "In nineteen forty-three, a fishing boat smuggles him out. He gets a medal.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 18,
+      "unit": "MONTHS",
+      "sub": "smuggled to Turkey"
+     }
+    },
+    {
+     "text": "But many don't believe him.",
+     "spoken": "But many don't believe him.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He's not on the crew list. There are no witnesses. And two hundred and seventy feet sounds impossible.",
+     "spoken": "He's not on the crew list. There are no witnesses. And two hundred and seventy feet sounds impossible.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "NO WITNESSES"
+    },
+    {
+     "text": "He dies in nineteen eighty-five, still doubted.",
+     "spoken": "He dies in nineteen eighty-five, still doubted.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 44,
+      "unit": "YEARS",
+      "sub": "1941 to 1985"
+     }
+    },
+    {
+     "text": "Twelve years later, Greek diver Kostas Thoctarides reaches the wreck.",
+     "spoken": "Twelve years later, Greek diver Koss-tuss Thock-tah-ree-dees reaches the wreck.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 56,
+      "unit": "YEARS",
+      "sub": "1941 to 1997"
+     },
+     "tag": "WRECK FOUND, 1997"
+    },
+    {
+     "text": "The hatch is open.",
+     "spoken": "The hatch is open.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 56,
+      "unit": "YEARS",
+      "sub": "1941 to 1997"
+     }
+    },
+    {
+     "text": "Inside is the torpedo tube bunk. And his rum bottle.",
+     "spoken": "Inside is the torpedo tube bunk. And his rum bottle.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 56,
+      "unit": "YEARS",
+      "sub": "1941 to 1997"
+     }
+    },
+    {
+     "text": "And the gauge? It was broken. It read a hundred feet too deep.",
+     "spoken": "And the gauge? It was broken. It read a hundred feet too deep.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TIME SINCE",
+      "value": 56,
+      "unit": "YEARS",
+      "sub": "1941 to 1997"
+     }
+    },
+    {
+     "text": "John Capes wasn't lying. The gauge was.",
+     "spoken": "John Capes wasn't lying... The gauge was.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
