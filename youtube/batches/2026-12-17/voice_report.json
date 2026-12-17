@@ -1,0 +1,22 @@
+{
+ "engine": "Kokoro blend (voice C: michael + onyx)",
+ "problems": [
+  "Part 1, beat 1 never got a clean take (words off (0.76)): \"Sixty-one men sank in this submarine. Only one came up.\"",
+  "Part 1, beat 3 never got a clean take (words off (0.46)): \"December sixth, nineteen forty-one. HMS Perseus is on the su\"",
+  "Part 1, beat 10 never got a clean take (rushed): \"But on his side, three men are still alive. All of them are \"",
+  "Part 1, beat 12 never got a clean take (words off (0.29)): \"Two hundred and seventy feet.\"",
+  "Part 1, beat 13 never got a clean take (words off (0.84)): \"Their escape gear has only been tested to one hundred.\"",
+  "Part 2, beat 1 never got a clean take (words off (0.80)): \"Four men. One hatch. And a gauge that says two hundred and s\"",
+  "Part 2, beat 5 never got a clean take (rushed): \"Then he lets in the sea.\"",
+  "Part 2, beat 8 never got a clean take (rushed): \"One by one, he pushes the three men up, and out into the bla\"",
+  "Part 2, beat 12 never got a clean take (words off (0.86)): \"He breaks the surface, into the dark and the whitecaps.\"",
+  "Part 3, beat 1 never got a clean take (rushed): \"He beat the sea floor. Now he has to beat the sea, and the e\"",
+  "Part 3, beat 5 never got a clean take (words off (0.79)): \"Eighteen months, house to house. He dyes his hair black. He \"",
+  "Part 3, beat 6 never got a clean take (words off (0.87)): \"They even give him a donkey, Mareeka, if he promises never t\"",
+  "Part 3, beat 7 never got a clean take (words off (0.85)): \"In nineteen forty-three, a fishing boat smuggles him out. He\"",
+  "Part 3, beat 9 never got a clean take (words off (0.85)): \"He's not on the crew list. There are no witnesses. And two h\"",
+  "Part 3, beat 10 never got a clean take (words off (0.71)): \"He dies in nineteen eighty-five, still doubted.\"",
+  "Part 3, beat 11 never got a clean take (words off (0.67)): \"Twelve years later, Greek diver Kostas Thoctarides reaches t\"",
+  "Part 3, beat 14 never got a clean take (words off (0.88)): \"And the gauge? It was broken. It read a hundred feet too dee\""
+ ]
+}

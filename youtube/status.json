@@ -37,33 +37,38 @@
   {
    "t": 1797404890031,
    "text": "New batch: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797491591901,
+   "text": "New batch: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-16T07:08:10Z",
+ "updatedAt": "2026-12-17T07:13:11Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 16): Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984).",
+  "Latest batch (Dec 17): John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 16",
-  "desc": "Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-16",
+  "status": "Dec 17",
+  "desc": "John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-17",
   "details": [
-   "Part 1: A trawler capsizes off Iceland, the captain gets Laugi's boots, and within minutes of swimming only Laugi is left.",
-   "Part 2: Alone for hours in 41 degree water, Laugi talks to a gull, watches a boat pass him by, and reaches a cliff he can't climb.",
-   "Part 3: He gets ashore, crosses lava barefoot, and scientists discover why the cold didn't kill him.",
-   "Check: Tub test: that British commandos lasted 15 to 20 minutes in the same tub, and that he sat there 3 hours with a newspaper, comes from one source (Seamen's Day magazine of the Westman Islands, 2009). The script says 'the story goes' for the commandos only.",
-   "Check: His age: 22 in Icelandic sources (born 24 September 1961); BBC and Wikipedia say 23.",
-   "Check: Time of capsize: about 10 p.m. (BBC, Wikipedia) or about 11 p.m. (Eyjafréttir, Viking Rune). The script gives no time.",
+   "Part 1: John Capes, a passenger, is aboard HMS Perseus when a mine sinks her; four men are alive in the stern with a gauge reading 270 feet.",
+   "Part 2: Capes floods the compartment, sends three injured men out of the hatch, drinks his rum and follows; he surfaces alone.",
+   "Part 3: Islanders hide him for 18 months, the world doubts him, and in 1997 divers find the open hatch, the bunk, the bottle and the broken gauge.",
+   "Check: Distance to shore: the BBC account puts the submarine about 2 miles (3 km) off Kefalonia, other sources say Capes swam about 5 miles. The script gives no distance.",
+   "Check: The 8-hour swim is in Scuba Diving, Oceanographic and Divernet, not in the BBC article.",
+   "Check: Wreck depth is given as 52 m / 171 ft (Wikipedia, BBC 'about 170 ft'), or 46 to 47 m in two dive reports. The gauge is said to have over-read by about 100 ft.",
    "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.75)): \"It's March, nineteen eighty-four. A small trawler is fishing\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.71)): \"Guðlaugur Friðþórsson is twenty-two. Friends call him Laugi.\"",
-   "Voice note: Part 1, beat 6 never got a clean take (rushed): \"One swell, and the boat rolls over. Two of the men never com\""
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.76)): \"Sixty-one men sank in this submarine. Only one came up.\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.46)): \"December sixth, nineteen forty-one. HMS Perseus is on the su\"",
+   "Voice note: Part 1, beat 10 never got a clean take (rushed): \"But on his side, three men are still alive. All of them are \""
   ]
  },
  "story_log": [
+  "Dec 17: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941)",
   "Dec 16: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
   "Dec 15: Pisces III, two men trapped 1,575 feet down in a tiny sub (1973)",
   "Dec 14: Ewa Wisnierska, sucked into a thunderstorm higher than Everest (2007)",
@@ -81,19 +86,19 @@
  ],
  "next": [
   {
-   "t": 1797474600000,
+   "t": 1797561000000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797478200000,
+   "t": 1797564600000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797481800000,
+   "t": 1797568200000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797488220000,
+   "t": 1797574620000,
    "text": "Next nightly batch"
   }
  ]
