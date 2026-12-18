@@ -41,33 +41,38 @@
   {
    "t": 1797491591901,
    "text": "New batch: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797576376762,
+   "text": "New batch: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-17T07:13:11Z",
+ "updatedAt": "2026-12-18T06:46:16Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 17): John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941).",
+  "Latest batch (Dec 18): Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 17",
-  "desc": "John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-17",
+  "status": "Dec 18",
+  "desc": "Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-18",
   "details": [
-   "Part 1: John Capes, a passenger, is aboard HMS Perseus when a mine sinks her; four men are alive in the stern with a gauge reading 270 feet.",
-   "Part 2: Capes floods the compartment, sends three injured men out of the hatch, drinks his rum and follows; he surfaces alone.",
-   "Part 3: Islanders hide him for 18 months, the world doubts him, and in 1997 divers find the open hatch, the bunk, the bottle and the broken gauge.",
-   "Check: Distance to shore: the BBC account puts the submarine about 2 miles (3 km) off Kefalonia, other sources say Capes swam about 5 miles. The script gives no distance.",
-   "Check: The 8-hour swim is in Scuba Diving, Oceanographic and Divernet, not in the BBC article.",
-   "Check: Wreck depth is given as 52 m / 171 ft (Wikipedia, BBC 'about 170 ft'), or 46 to 47 m in two dive reports. The gauge is said to have over-read by about 100 ft.",
+   "Part 1: Ada Blackjack, hired to sew, is left on Wrangel Island; the relief ship fails and three men walk off across the sea ice.",
+   "Part 2: Alone with the dying Lorne Knight, Ada teaches herself to hunt; he dies on June 23, 1923.",
+   "Part 3: Ada survives alone for two months with Vic the cat until the Donaldson finds her on August 20, 1923.",
+   "Check: Landing date: Wikipedia says September 15, 1921; NPS and History say they sailed September 9 and arrived about a week later (16th). Script uses the 15th.",
+   "Check: Rescue: the Donaldson reached Wrangel on August 19 and Ada was found on August 20 (Al Jazeera); Wikipedia says August 19. Script uses August 20.",
+   "Check: Her age: born 1898 or 1899, so 22 or 23 in 1921. Script says twenty-three (NPS).",
    "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 1 never got a clean take (words off (0.76)): \"Sixty-one men sank in this submarine. Only one came up.\"",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.46)): \"December sixth, nineteen forty-one. HMS Perseus is on the su\"",
-   "Voice note: Part 1, beat 10 never got a clean take (rushed): \"But on his side, three men are still alive. All of them are \""
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.88)): \"Her name was Ada Blackjack. She was twenty-three, and she ne\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.89)): \"So she took a job. Fifty dollars a month, sewing for four yo\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.80)): \"Their plan: claim Wrangel Island, north of Siberia, for the \""
   ]
  },
  "story_log": [
+  "Dec 18: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
   "Dec 17: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941)",
   "Dec 16: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
   "Dec 15: Pisces III, two men trapped 1,575 feet down in a tiny sub (1973)",
@@ -86,19 +91,19 @@
  ],
  "next": [
   {
-   "t": 1797561000000,
+   "t": 1797647400000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797564600000,
+   "t": 1797651000000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797568200000,
+   "t": 1797654600000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797574620000,
+   "t": 1797661020000,
    "text": "Next nightly batch"
   }
  ]

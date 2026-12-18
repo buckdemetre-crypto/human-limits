@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-18",
+ "story": "Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
+ "made": "2026-12-18T06:46:06+00:00",
+ "voice_engine": "Kokoro blend (voice C: michael + onyx)",
+ "lessons_applied": [
+  "Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it down.",
+  "Hard names spelled phonetically in spoken (Wrangel as Rang-gul) because words came out off on 4 of 5 nights.",
+  "Every SVG has at least one data-loop so no beat freezes, and titles follow the best night (Pisces III): a hard number plus the stakes."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "She Was Hired to Sew. She Became the Last One Alive (Part 1)",
+   "words": 159,
+   "beats": 14,
+   "hook": "The only survivors: a woman who couldn't shoot, and a cat.",
+   "last_line": "None of them is ever seen again.",
+   "hook_words": 11,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 9,
+    "rushed": 0,
+    "words_off": 9,
+    "words_off_with_numbers": 5
+   },
+   "seconds": 66.3
+  },
+  {
+   "part": 2,
+   "title": "She Taught Herself to Shoot on an Island of Polar Bears (Part 2)",
+   "words": 151,
+   "beats": 12,
+   "hook": "Three men vanished on the ice.",
+   "last_line": "Now she is the only human on an island full of polar bears.",
+   "hook_words": 6,
+   "hud_beats": 5,
+   "tags": 1,
+   "art": {},
+   "voice": {
+    "problems": 2,
+    "rushed": 1,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 54.2
+  },
+  {
+   "part": 3,
+   "title": "704 Days on Wrangel Island, and She Was the Only One Left (Part 3)",
+   "words": 146,
+   "beats": 13,
+   "hook": "She's the last person alive on Wrangel Island.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 8,
+   "hud_beats": 5,
+   "tags": 1,
+   "art": {},
+   "voice": {
+    "problems": 3,
+    "rushed": 1,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 54.9
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 1 ran 66 seconds (aim for 55 to 60).",
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}
