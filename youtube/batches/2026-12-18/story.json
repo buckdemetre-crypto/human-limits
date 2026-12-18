@@ -1,0 +1,698 @@
+{
+ "story": "Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
+ "summary": "A young Inupiaq seamstress hired for fifty dollars a month is left on an Arctic island with a dying man and a cat, teaches herself to shoot and outlasts all four explorers.",
+ "date": "2026-12-18",
+ "lessons_applied": [
+  "Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it down.",
+  "Hard names spelled phonetically in spoken (Wrangel as Rang-gul) because words came out off on 4 of 5 nights.",
+  "Every SVG has at least one data-loop so no beat freezes, and titles follow the best night (Pisces III): a hard number plus the stakes."
+ ],
+ "sources": [
+  "https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm",
+  "https://www.history.com/articles/ada-blackjack-inuit-wrangel-island",
+  "https://www.atlasobscura.com/articles/ada-blackjack-arctic-survivor",
+  "https://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson",
+  "https://daily.jstor.org/ada-blackjacks-secret-weapon/",
+  "https://en.wikipedia.org/wiki/Ada_Blackjack",
+  "https://www.library.dartmouth.edu/digital/digital-collections/collating-wrangel-island/ada-blackjack-diary"
+ ],
+ "check": [
+  "Landing date: Wikipedia says September 15, 1921; NPS and History say they sailed September 9 and arrived about a week later (16th). Script uses the 15th.",
+  "Rescue: the Donaldson reached Wrangel on August 19 and Ada was found on August 20 (Al Jazeera); Wikipedia says August 19. Script uses August 20.",
+  "Her age: born 1898 or 1899, so 22 or 23 in 1921. Script says twenty-three (NPS).",
+  "Distance to Siberia: about 90 miles (140 km) across the strait, per Wikipedia.",
+  "'About fifty below zero' in January 1923 comes from History.com; the unit is not given there (at that cold, F and C are close but not equal).",
+  "Diary quote 'thats pretty good for first time shooting' (May 21, 1923) is from the NPS article; kept with her spelling in the caption.",
+  "The 'mastered the island / another year' line paraphrases the crew as reported by Atlas Obscura."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Ada Blackjack, hired to sew, is left on Wrangel Island; the relief ship fails and three men walk off across the sea ice.",
+   "titles": [
+    "She Was Hired to Sew. She Became the Last One Alive (Part 1)",
+    "4 Explorers, 1 Seamstress, 1 Cat, and No Ship (Part 1)",
+    "90 Miles of Frozen Sea Between Them and Help (Part 1)"
+   ],
+   "description": "In 1921 a 23-year-old seamstress named Ada Blackjack joined four young explorers on Wrangel Island, north of Siberia, for fifty dollars a month. Then the ship that was meant to bring them home could not get through the ice.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "arctic",
+    "explorers",
+    "polarbear",
+    "alaska",
+    "adablackjack",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "The only survivors: a woman who couldn't shoot, and a cat.",
+     "spoken": "The only survivors... a woman who couldn't shoot, and a cat.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Her name was Ada Blackjack. She was twenty-three, and she needed money.",
+     "spoken": "Her name was Ada Blackjack. She was twenty-three, and she needed money.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": "Nome, Alaska, 1921"
+     },
+     "tag": "ADA BLACKJACK, 23"
+    },
+    {
+     "text": "Her little boy, Bennett, had tuberculosis. She'd left him in an orphanage in Nome, Alaska.",
+     "spoken": "Her little boy, Bennett, had tuberculosis. She'd left him, in an orphanage in Nome, Alaska.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "So she took a job. Fifty dollars a month, sewing for four young explorers.",
+     "spoken": "So she took a job. Fifty dollars a month... sewing for four young explorers.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "$50 A MONTH"
+    },
+    {
+     "text": "Their plan: claim Wrangel Island, north of Siberia, for the British Empire.",
+     "spoken": "Their plan... claim Rang-gul Island, north of Siberia, for the British Empire.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Wrangel Island, 1921"
+     }
+    },
+    {
+     "text": "September fifteenth, nineteen twenty-one. They land with six months of food, sled dogs, and a ship's cat named Vic.",
+     "spoken": "September fifteenth, nineteen twenty-one. They land with six months of food, sled dogs... and a ship's cat, named Vic.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "Landed September 15, 1921"
+     }
+    },
+    {
+     "text": "Ada is terrified of one thing. Polar bears.",
+     "spoken": "Ada is terrified of one thing... Polar bears.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "And Wrangel has more polar bear dens than anywhere on Earth.",
+     "spoken": "And Rang-gul has more polar bear dens, than anywhere on Earth.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "A ship is supposed to come for them in summer nineteen twenty-two.",
+     "spoken": "A ship is supposed to come for them, in summer, nineteen twenty-two.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 351,
+      "unit": "DAYS",
+      "sub": "Summer 1922"
+     }
+    },
+    {
+     "text": "Sea ice turns it back.",
+     "spoken": "Sea ice... turns it back.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "NO SHIP"
+    },
+    {
+     "text": "The food runs low. Lorne Knight gets scurvy.",
+     "spoken": "The food runs low. Lorne Knight... gets scurvy.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "January twenty-eighth, nineteen twenty-three. About fifty below zero.",
+     "spoken": "January twenty-eighth, nineteen twenty-three. About fifty below zero.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 500,
+      "unit": "DAYS",
+      "sub": "January 28, 1923"
+     }
+    },
+    {
+     "text": "Three men take the dogs and walk out onto the frozen sea, toward Siberia, ninety miles away.",
+     "spoken": "Three men take the dogs, and walk out onto the frozen sea... toward Siberia, ninety miles away.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "Toward Siberia"
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 500,
+      "unit": "DAYS",
+      "sub": "90 miles of sea ice to Siberia"
+     }
+    },
+    {
+     "text": "None of them is ever seen again.",
+     "spoken": "None of them... is ever seen again.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Alone with the dying Lorne Knight, Ada teaches herself to hunt; he dies on June 23, 1923.",
+   "titles": [
+    "She Taught Herself to Shoot on an Island of Polar Bears (Part 2)",
+    "646 Days In, the Last Man Died (Part 2)",
+    "One Woman, One Cat, and a Dying Explorer (Part 2)"
+   ],
+   "description": "With three men lost on the sea ice, Ada Blackjack had to keep herself and a dying explorer alive. She had never hunted before.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "arctic",
+    "explorers",
+    "polarbear",
+    "alaska",
+    "adablackjack",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Three men vanished on the ice. Ada is left with a dying man, and a cat.",
+     "spoken": "Three men vanished on the ice. Ada is left with a dying man... and a cat.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 500,
+      "unit": "DAYS",
+      "sub": "January 1923"
+     }
+    },
+    {
+     "text": "Knight can barely leave his sleeping bag. Now Ada has to feed them both.",
+     "spoken": "Knight can barely leave his sleeping bag. Now, Ada has to feed them both.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "She has never hunted. So she teaches herself to shoot.",
+     "spoken": "She has never hunted. So... she teaches herself to shoot.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Her first target is a tea tin. Her diary says: \"thats pretty good for first time shooting.\"",
+     "spoken": "Her first target is a tea tin. Her diary says... that's pretty good, for first time shooting.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "May 21, 1923"
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 613,
+      "unit": "DAYS",
+      "sub": "May 21, 1923"
+     }
+    },
+    {
+     "text": "She traps white foxes. She shoots birds. She gathers eggs.",
+     "spoken": "She traps white foxes. She shoots birds. She gathers eggs.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "She gives Knight most of the meat. He still blames her for not bringing enough.",
+     "spoken": "She gives Knight most of the meat. He still blames her, for not bringing enough.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "In her diary, she leaves a note for her son, in case she dies.",
+     "spoken": "In her diary, she leaves a note for her son... in case she dies.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": "April 2, 1923"
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 564,
+      "unit": "DAYS",
+      "sub": "April 2, 1923"
+     }
+    },
+    {
+     "text": "A black strip, for Bennett's school book bag.",
+     "spoken": "A black strip... for Bennett's school book bag.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "June twenty-third. Lorne Knight dies.",
+     "spoken": "June twenty-third... Lorne Knight dies.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": "June 23, 1923"
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 646,
+      "unit": "DAYS",
+      "sub": "June 23, 1923"
+     }
+    },
+    {
+     "text": "She's too weak to bury him. So she builds a wall of wooden boxes around his body, against the animals.",
+     "spoken": "She's too weak to bury him. So she builds a wall of wooden boxes around his body... against the animals.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then she moves into the storage tent, with Vic.",
+     "spoken": "Then she moves into the storage tent... with Vic.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 646,
+      "unit": "DAYS",
+      "sub": "Alone from June 23"
+     }
+    },
+    {
+     "text": "Now she is the only human on an island full of polar bears.",
+     "spoken": "Now... she is the only human, on an island full of polar bears.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "1 PERSON LEFT"
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Ada survives alone for two months with Vic the cat until the Donaldson finds her on August 20, 1923.",
+   "titles": [
+    "704 Days on Wrangel Island, and She Was the Only One Left (Part 3)",
+    "Alone With the Bears Until a Ship Came Out of the Fog (Part 3)",
+    "The Seamstress Who Outlived Four Explorers (Part 3)"
+   ],
+   "description": "Ada Blackjack spent nearly two months as the only person on Wrangel Island, with a cat named Vic. Then a ship appeared through the fog.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "arctic",
+    "explorers",
+    "polarbear",
+    "alaska",
+    "adablackjack",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "She's the last person alive on Wrangel Island. And she isn't giving up.",
+     "spoken": "She's the last person alive on Rang-gul Island. And she isn't giving up.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 646,
+      "unit": "DAYS",
+      "sub": "Last person on the island"
+     }
+    },
+    {
+     "text": "She builds a platform on top of her tent, to watch for bears.",
+     "spoken": "She builds a platform on top of her tent... to watch for bears.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "She hangs a rifle on a rack above her bed.",
+     "spoken": "She hangs a rifle, on a rack above her bed.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "She builds a boat from driftwood and canvas. A storm takes it. She builds another.",
+     "spoken": "She builds a boat from driftwood and canvas. A storm takes it... She builds another.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 680,
+      "unit": "DAYS",
+      "sub": "Summer 1923"
+     }
+    },
+    {
+     "text": "At night she reads her Bible, with Vic curled up beside her.",
+     "spoken": "At night, she reads her Bible... with Vic curled up beside her.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "August twentieth, nineteen twenty-three. Fog. Then, through a gap, a ship.",
+     "spoken": "August twentieth, nineteen twenty-three. Fog... Then, through a gap... a ship.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "August 20, 1923"
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 704,
+      "unit": "DAYS",
+      "sub": "August 20, 1923"
+     }
+    },
+    {
+     "text": "Ada runs to the beach.",
+     "spoken": "Ada runs to the beach.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Her first question is about the three men who walked to Siberia. They never arrived.",
+     "spoken": "Her first question is about the three men who walked to Siberia... They never arrived.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 704,
+      "unit": "DAYS",
+      "sub": "Rescue ship Donaldson"
+     }
+    },
+    {
+     "text": "Of five people, she is the only one left. Her and Vic.",
+     "spoken": "Of five people, she is the only one left. Her... and Vic.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "SOLE SURVIVOR"
+    },
+    {
+     "text": "The crew said she had mastered the island, and could likely have lasted another year.",
+     "spoken": "The crew said she had mastered the island... and could likely have lasted another year.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAYS ON WRANGEL",
+      "value": 704,
+      "unit": "DAYS",
+      "sub": "704 days after landing"
+     }
+    },
+    {
+     "text": "Her pay went to one thing: treatment for Bennett, in a Seattle hospital.",
+     "spoken": "Her pay went to one thing... treatment for Bennett, in a Seattle hospital.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": "Seattle"
+     }
+    },
+    {
+     "text": "The woman hired to sew outlived all four explorers.",
+     "spoken": "The woman hired to sew... outlived all four explorers.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "dusk",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
