@@ -44,7 +44,8 @@ def load(p, default):
 
 def count(text):
     """'1.2M views' / '1,234,567 views' / '12K' -> int"""
-    m = re.search(r"([\d.,]+)\s*([KMB]?)", (text or "").replace("\u00a0", " "), re.I)
+    text = (text or "").replace("\u00a0", " ")
+    m = re.search(r"([\d.,]+)\s*([KMB]?)\s+views", text, re.I) or re.search(r"([\d.,]+)\s*([KMB]?)", text, re.I)
     if not m:
         return 0
     try:
@@ -99,7 +100,8 @@ def lockup(v):
     """a Shorts tile on the search page: its title and '4.3M views' text sit in generic content fields"""
     s = json.dumps(v)
     texts = [json.loads(f'"{x}"') for x in re.findall(r'"(?:content|accessibilityText)":\s*"((?:[^"\\]|\\.){4,300})"', s)]
-    views = next((x for x in texts if re.search(r"[\d.,]+\s*[KMB]?\s+views", x)), "")
+    views = next((x for x in texts if re.fullmatch(r"[\d.,]+\s*[KMB]?\s+views.*", x.strip())), "") or \
+        next((x for x in texts if re.search(r"[\d.,]+\s*[KMB]?\s+views", x)), "")
     title = next((x for x in texts if x not in ("Add to queue", "Send feedback") and " views" not in x), "")
     vid = re.search(r'"videoId":\s*"([\w-]{11})"', s)
     return {"id": vid.group(1) if vid else None, "title": title, "views": count(views), "length": None,
