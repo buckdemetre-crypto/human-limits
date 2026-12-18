@@ -1,6 +1,6 @@
 name: Human Limits lessons (views before the nightly story)
 # Free. Runs after the evening posts and before the 1:17 AM ET story task: fetches public view counts from the
-# channel's RSS feed and rebuilds youtube/lessons.md, which the story task reads to learn from past nights.
+# channel's RSS feed, checks what is going viral in the niche, and rebuilds youtube/lessons.md, which the story task reads to learn from past nights.
 on:
   schedule:
     - cron: "53 4 * * *"   # 11:53 PM EST / 12:53 AM EDT: after the 11:30 PM post, before the 1:17 AM story task
@@ -19,6 +19,7 @@ jobs:
           git config user.name "hub-bot"; git config user.email "hub-bot@users.noreply.github.com"
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
+            python3 youtube/pipeline/trends.py   # what's going viral in the niche (public search + channel feeds)
             python3 youtube/pipeline/lessons.py
             git add youtube/lessons.md youtube/lessons
             git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
