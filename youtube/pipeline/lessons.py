@@ -98,11 +98,24 @@ def age_days(v):
         return None
 
 
+def views_1day(v):
+    """views at the first fetch 20 to 40 hours after publishing: a fair way to compare nights"""
+    try:
+        pub = dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))
+    except Exception:  # noqa: BLE001
+        return None
+    for ts, n in v.get("history", []):
+        h = (dt.datetime.fromisoformat(ts) - pub).total_seconds() / 3600
+        if 20 <= h <= 40:
+            return n
+    return None
+
+
 def views_by_part(db):
     out = {}
     for vid, v in db.get("videos", {}).items():
         if v.get("date") and "views" in v:
-            out[(v["date"], v["part"])] = dict(v, id=vid, age=age_days(v))
+            out[(v["date"], v["part"])] = dict(v, id=vid, age=age_days(v), day1=views_1day(v))
     return out
 
 
@@ -174,6 +187,56 @@ def build(db, stories):
                  "Bushman's Hole and Lincoln Hall.")
     L.append("")
 
+    # 3b. experiments: one small change per night, scored on views at about one day
+    exps = [(d, s) for d, s, _ in stories if s.get("experiment")]
+    L += ["## Experiments (one small change per night)", ""]
+    if exps:
+        L += ["Score: part 1 views about one day after posting, against the average of the 3 nights before it. "
+              "Keep a change that wins twice, drop one that loses twice.", "",
+              "| Night | Change tested | Part 1 at ~1 day | Before (avg) | Result |", "|---|---|---|---|---|"]
+        for d, s in exps[-10:]:
+            e = s["experiment"]
+            change = e.get("change", "") if isinstance(e, dict) else str(e)
+            v = vp.get((d, 1)); now = v and v.get("day1")
+            prev = [vp[(pd, 1)]["day1"] for pd, _, _ in stories if pd < d and vp.get((pd, 1)) and vp[(pd, 1)].get("day1") is not None][-3:]
+            base = sum(prev) / len(prev) if prev else None
+            if now is None or base is None:
+                res = "waiting"
+            else:
+                res = "better" if now > base * 1.2 else "worse" if now < base * 0.8 else "about the same"
+            L.append(f"| {d} | {change[:120]} | {now if now is not None else '–'} | {round(base) if base else '–'} | {res} |")
+    else:
+        L.append("No experiments logged yet. Each night sets \"experiment\" in story.json.")
+    L.append("")
+
+    # 3c. what's going viral elsewhere in the niche
+    tr = load(YT / "lessons" / "trends.json", {})
+    L += ["## Going viral in this niche right now", ""]
+    if tr.get("rising") or tr.get("search_top"):
+        L.append(f"From public YouTube search and channel feeds, fetched {tr.get('fetched', '?')}. "
+                 "Borrow the format, the hook and title pattern, the pacing and the topic. "
+                 "Never copy their script, footage, art or audio.")
+        rising = [v for v in tr.get("rising", []) if v.get("short")][:8]
+        if rising:
+            L += ["", "Fastest growing Shorts from channels in this niche (last 30 days):"]
+            L += [f"- {v['per_day']:,} views a day ({v['views']:,} in {v['days']}d), {v['channel']}: \"{v['title']}\"" for v in rising]
+        def item(v):
+            return (f"- {v['views']:,} views" + (f" in {v['age'].replace(' ago', '')}" if v.get("age") else "")
+                    + (", Short" if v.get("short") else ", long video") + (f", {v['channel']}" if v.get("channel") else "")
+                    + f": \"{v['title']}\"")
+        st = tr.get("search_top", [])
+        shorts = [v for v in st if v.get("short")][:8]
+        longs = [v for v in st if not v.get("short")][:5]
+        if shorts:
+            L += ["", "Biggest Shorts for niche searches (last 12 months):"] + [item(v) for v in shorts]
+        if longs:
+            L += ["", "Biggest long videos (good for story ideas and title patterns):"] + [item(v) for v in longs]
+        if tr.get("errors"):
+            L += ["", f"({len(tr['errors'])} searches or feeds failed last time.)"]
+    else:
+        L.append("Nothing fetched yet." + (" Errors: " + "; ".join(tr.get("errors", [])[:2]) if tr.get("errors") else ""))
+    L.append("")
+
     # 4. recurring production problems in the last 5 reviews
     recent = [r for _, _, r in stories[-5:] if r]
     if recent:
@@ -196,10 +259,12 @@ def build(db, stories):
               "Those are left out of the counts above.", ""]
 
     L += ["## How to use this tonight", "",
-          "1. Pick 1 to 3 concrete changes based on the sections above (for example a hook style that did well, "
-          "or a production problem to avoid). Never break the standing rules in the task.",
-          "2. Put them in story.json as \"lessons_applied\": [\"...\"] so the next nights can see if they helped.",
-          "3. Add a short dated entry to youtube/lessons_notes.md: what you changed and what to watch for.", ""]
+          "1. Pick 1 to 3 concrete changes based on the sections above (a hook or title pattern that is working here or "
+          "going viral elsewhere, or a production problem to avoid). Never break the standing rules in the task.",
+          "2. Put them in story.json as \"lessons_applied\": [\"...\"].",
+          "3. Pick ONE of them as tonight's experiment: \"experiment\": {\"change\": \"...\", \"why\": \"...\"}. "
+          "Keep everything else like the best recent nights, so the score above means something.",
+          "4. Add a short dated entry to youtube/lessons_notes.md: what you changed and what to watch for.", ""]
     return "\n".join(L)
 
 
