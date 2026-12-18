@@ -1,0 +1,15 @@
+name: tmp trends test
+on:
+  push:
+    branches: [claude/project-thread-iaor8k]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 youtube/pipeline/trends.py
+          python3 youtube/pipeline/lessons.py
+          sed -n '/## Going viral/,/## Problems/p' youtube/lessons.md
+          cat youtube/lessons/watch.json | head -40
+          python3 -c "import json;d=json.load(open('youtube/lessons/trends.json'));print(json.dumps(d['search_top'][:3],indent=1))"
