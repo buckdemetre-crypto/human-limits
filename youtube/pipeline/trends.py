@@ -79,8 +79,35 @@ def walk(o):
         for v in o: yield from walk(v)
 
 
-def search(q):
-    url = "https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": q})
+NICHE = re.compile(r"surviv|trapped|stranded|rescue|lost at sea|alone|alive|days|ocean|cave|mountain|everest|desert|jungle|arctic|"
+                   r"island|raft|crash|sinking|sank|submarine|diver|miner|storm|frozen|ice|avalanche|shipwreck|castaway", re.I)
+FILTERS = {"this year": "EgIIBQ%3D%3D", "short length": "EgIYAQ%3D%3D"}
+
+
+def age_days(text):
+    """'2w ago' / '3 months ago' / 'Streamed 5 days ago' -> days (None if unknown)"""
+    m = re.search(r"(\d+)\s*(s|sec|m|min|h|hour|d|day|w|week|mo|month|y|year)", text or "", re.I)
+    if not m:
+        return None
+    unit = m.group(2).lower()
+    mult = {"s": 0, "sec": 0, "m": 0, "min": 0, "h": 1 / 24, "hour": 1 / 24, "d": 1, "day": 1, "w": 7, "week": 7,
+            "mo": 30, "month": 30, "y": 365, "year": 365}[unit]
+    return max(int(m.group(1)) * mult, 0.25)
+
+
+def lockup(v):
+    """a Shorts tile on the search page: its title and '4.3M views' text sit in generic content fields"""
+    s = json.dumps(v)
+    texts = [json.loads(f'"{x}"') for x in re.findall(r'"(?:content|accessibilityText)":\s*"((?:[^"\\]|\\.){4,300})"', s)]
+    views = next((x for x in texts if re.search(r"[\d.,]+\s*[KMB]?\s+views", x)), "")
+    title = next((x for x in texts if x not in ("Add to queue", "Send feedback") and " views" not in x), "")
+    vid = re.search(r'"videoId":\s*"([\w-]{11})"', s)
+    return {"id": vid.group(1) if vid else None, "title": title, "views": count(views), "length": None,
+            "age": views.split("\u00b7")[-1].strip() if "\u00b7" in views else "", "channel": "", "channel_id": "", "short": True}
+
+
+def search(q, sp):
+    url = "https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": q}) + "&sp=" + sp
     page = get(url)
     m = re.search(r"var ytInitialData = (\{.*?\});</script>", page, re.S) or re.search(r'ytInitialData"\]\s*=\s*(\{.*?\});', page, re.S)
     if not m:
@@ -96,11 +123,7 @@ def search(q):
                         "channel": own.get("text", ""),
                         "channel_id": own.get("navigationEndpoint", {}).get("browseEndpoint", {}).get("browseId", "")})
         elif "shortsLockupViewModel" in d:
-            v = d["shortsLockupViewModel"]
-            md = v.get("overlayMetadata", {})
-            vid = re.search(r'"videoId":\s*"([\w-]{11})"', json.dumps(v.get("onTap", {})))
-            out.append({"id": vid.group(1) if vid else None, "title": txt(md.get("primaryText")), "views": count(txt(md.get("secondaryText"))),
-                        "length": None, "age": "", "channel": "", "channel_id": "", "short": True})
+            out.append(lockup(d["shortsLockupViewModel"]))
         elif "reelItemRenderer" in d:
             v = d["reelItemRenderer"]
             out.append({"id": v.get("videoId"), "title": txt(v.get("headline")), "views": count(txt(v.get("viewCountText"))),
@@ -132,14 +155,21 @@ def main():
     w.setdefault("channels", {})
     hits, errors = [], []
     for q in w.get("searches", []):
-        try:
-            for x in search(q):
-                x["query"] = q
-                if x.get("length") and x["length"] > 180:
-                    continue  # long videos: a different format
-                hits.append(x)
-        except Exception as e:  # noqa: BLE001
-            errors.append(f"search '{q}': {type(e).__name__}: {e}"[:200])
+        for fname, sp in FILTERS.items():
+            try:
+                for x in search(q, sp):
+                    x["query"] = q
+                    days = age_days(x.get("age"))
+                    if days is not None and days > 365:
+                        continue  # only what works now
+                    if not NICHE.search(x["title"]):
+                        continue
+                    x["days"] = days
+                    x["per_day"] = int(x["views"] / days) if days else None
+                    x["short"] = x.get("short") or bool(x.get("length") and x["length"] <= 180)
+                    hits.append(x)
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"search '{q}' ({fname}): {type(e).__name__}: {e}"[:200])
     seen, top = set(), []
     for x in sorted(hits, key=lambda x: -x["views"]):
         if x["id"] in seen: continue
@@ -147,7 +177,7 @@ def main():
     # channels that show up with a big short video are worth watching
     for x in top:
         cid = x.get("channel_id")
-        if cid and x["views"] >= 300_000:
+        if cid and x["views"] >= 100_000 and x.get("days"):
             c = w["channels"].setdefault(cid, {"name": x["channel"], "added": NOW.date().isoformat(), "hits": 0})
             c["hits"] = c.get("hits", 0) + 1
     # keep the 25 channels with the most hits
@@ -157,7 +187,7 @@ def main():
         try:
             name, vids = feed(cid)
             c["name"] = name or c.get("name", "")
-            recent += [v for v in vids if v["days"] <= 30]
+            recent += [v for v in vids if v["days"] <= 30 and NICHE.search(v["title"])]
         except Exception as e:  # noqa: BLE001
             errors.append(f"feed {c.get('name', cid)}: {type(e).__name__}: {e}"[:200])
     recent.sort(key=lambda v: -v["per_day"])

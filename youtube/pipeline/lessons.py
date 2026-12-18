@@ -220,10 +220,17 @@ def build(db, stories):
         if rising:
             L += ["", "Fastest growing Shorts from channels in this niche (last 30 days):"]
             L += [f"- {v['per_day']:,} views a day ({v['views']:,} in {v['days']}d), {v['channel']}: \"{v['title']}\"" for v in rising]
-        top = tr.get("search_top", [])[:8]
-        if top:
-            L += ["", "Biggest results for niche searches:"]
-            L += [f"- {v['views']:,} views" + (f", {v['channel']}" if v.get("channel") else "") + f": \"{v['title']}\"" for v in top]
+        def item(v):
+            return (f"- {v['views']:,} views" + (f" in {v['age'].replace(' ago', '')}" if v.get("age") else "")
+                    + (", Short" if v.get("short") else ", long video") + (f", {v['channel']}" if v.get("channel") else "")
+                    + f": \"{v['title']}\"")
+        st = tr.get("search_top", [])
+        shorts = [v for v in st if v.get("short")][:8]
+        longs = [v for v in st if not v.get("short")][:5]
+        if shorts:
+            L += ["", "Biggest Shorts for niche searches (last 12 months):"] + [item(v) for v in shorts]
+        if longs:
+            L += ["", "Biggest long videos (good for story ideas and title patterns):"] + [item(v) for v in longs]
         if tr.get("errors"):
             L += ["", f"({len(tr['errors'])} searches or feeds failed last time.)"]
     else:

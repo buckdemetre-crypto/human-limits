@@ -8,19 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          cd youtube/pipeline && python3 - <<'PY'
-          import trends, json, re, urllib.parse
-          for sp in ["EgIIBQ%3D%3D", "EgIYAQ%3D%3D"]:
-              page = trends.get("https://www.youtube.com/results?search_query=true+survival+story&sp=" + sp)
-              m = re.search(r"var ytInitialData = (\{.*?\});</script>", page, re.S)
-              print(sp, "found" if m else "NO DATA")
-              if not m: continue
-              d = json.loads(m.group(1))
-              for o in trends.walk(d):
-                  if "shortsLockupViewModel" in o:
-                      s = json.dumps(o["shortsLockupViewModel"])
-                      print("LOCKUP", re.findall(r'"(?:content|accessibilityText|text)":\s*"([^"]{0,120})"', s)[:8]); break
-              for o in trends.walk(d):
-                  if "videoRenderer" in o:
-                      v=o["videoRenderer"]; print("VR", trends.txt(v.get("title"))[:60], trends.txt(v.get("viewCountText")), trends.txt(v.get("publishedTimeText")))
-          PY
+          python3 youtube/pipeline/trends.py
+          python3 youtube/pipeline/lessons.py
+          sed -n '/## Going viral/,/## Problems/p' youtube/lessons.md
+          python3 -c "import json;print({c['name']:c['hits'] for c in json.load(open('youtube/lessons/watch.json'))['channels'].values()})"
