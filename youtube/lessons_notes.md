@@ -14,3 +14,8 @@ crossed out with a short reason, never silently deleted.
 - Rushed voice (5 of 5 nights): kept beats to 1 or 2 short sentences and put commas or "..." in "spoken" on every short reveal line. Wrangel spelled "Rang-gul" in spoken.
 - Every SVG has a data-loop; titles copy the Pisces III style (a hard number plus the stakes).
 - Next night: check voice_report.json for fewer "rushed" beats than Dec 17 (4), and whether a lone-survivor arctic story holds Part 2 views better than Dec 14 and Dec 16.
+
+## 2026-12-19 (USS Squalus / Sailfish and Sculpin)
+- Experiment: Part 1 opens by teasing the ending twist ("One day, this submarine would sink the crew of her rescuer"), the fate-twist hook common on viral history Shorts, instead of the opening event's most shocking fact.
+- Also: back to submarines (Pisces III and Perseus are the top two nights), Part 1 cut to 146 words (66 s at 159 last night), short reveal beats with "..." in spoken, fewer spelled-out dates.
+- Next night: compare Part 1 views and the Part 3 / Part 1 ratio with Pisces III and Perseus; check Part 1 length is under 60 s and whether Squalus/Sculpin/Rocek phonetics came out clean.

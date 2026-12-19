@@ -1,0 +1,719 @@
+{
+ "story": "USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)",
+ "summary": "Thirty-three men are pulled from the sunken submarine Squalus by a diving bell on a fraying wire; four years later, renamed Sailfish, she torpedoes a carrier holding the crew of Sculpin, the sub that found her.",
+ "date": "2026-12-19",
+ "lessons_applied": [
+  "Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).",
+  "Part 1 cut to about 145 words, because Part 1 ran 66 seconds last night at 159 words.",
+  "Kept beats short with commas or '...' in every reveal line, and fewer spelled-out dates, because rushed voice and words-off lines showed up again.",
+  "Titles keep the best nights' pattern: a hard number plus the stakes."
+ ],
+ "experiment": {
+  "change": "Part 1 opens by teasing the ending twist (a fate-twist hook: 'One day, this submarine would sink the crew of her rescuer') instead of the most shocking fact of the opening event.",
+  "why": "Viral history Shorts often open with the later irony so viewers stay to learn how it happens; compare Part 1 views and Part 3 to Part 1 retention with the Pisces III and Perseus nights."
+ },
+ "sources": [
+  "https://history.navy.mil/research/histories/ship-histories/danfs/s/squalus-ss-192/squalus-ss-192-sinking-rescure-of-survivors-and-salvage/lecture_squalus_rescue.html",
+  "https://history.navy.mil/browse-by-topic/ships/submarines/sculpin-ss-191.html",
+  "https://maritime-executive.com/editorials/the-rescue-of-the-submarine-uss-squalus",
+  "https://newenglandhistoricalsociety.com/the-great-submarine-rescue-squalus-2/",
+  "https://www.coffeeordie.com/squalus-rescue",
+  "https://pacificwarmuseum.org/about/news/the-rise-of-the-sailfish",
+  "https://militaryhistorynow.com/2023/12/03/sunk-twice-inside-one-american-sailors-astonishing-story-of-survival-in-the-pacific/",
+  "https://ibiblio.org/hyperwar/USN/SubLosses/SS_losses-sculpin.html"
+ ],
+ "check": [
+  "Depth: Navy lecture says 243 feet, most others 240 feet. Script says two hundred forty.",
+  "Dive time differs (7:40, 8:40 or about 9 a.m.), so the script gives no time.",
+  "The quote 'Hello, Wilkin' and Maness holding the 300-pound door for eight men come from the New England Historical Society and Coffee or Die accounts (based on Peter Maas, The Terrible Hours), not the Navy pages.",
+  "Trip sizes 7, 9, 9, 8 are from the Navy lecture (Momsen); the Pacific War Museum says about eight per trip.",
+  "'About ten sailors' hauling by hand and the four and a half hour wait are from the Navy lecture; Coffee or Die says the bell rose in 30-second increments.",
+  "Chuyo sinking date: militaryhistorynow gives 00:10 on 4 December 1943 for the first hit; the Navy Sculpin page says 2 December and ibiblio 31 December. The script says only 'just after midnight' and the stamp says December 4, 1943.",
+  "The 'crew of her rescuer' are Sculpin's 1943 crew, not necessarily the same men who found Squalus in 1939; the script says 'crew'.",
+  "Spoken pronunciations: Squalus as Skway-lus, Rocek as Roe-check (his own pronunciation is not confirmed)."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "USS Squalus floods on a test dive and sinks 240 feet; 26 die behind a door, 33 wait in the dark, and the only phone line to the surface snaps.",
+   "titles": [
+    "33 Men Alive 240 Feet Down. Then the Phone Line Snapped (Part 1)",
+    "This Submarine Would One Day Sink Its Rescuer's Crew (Part 1)",
+    "59 Men Dove. A Valve Was Left Open (Part 1)"
+   ],
+   "description": "In May 1939 the brand-new submarine USS Squalus flooded on a test dive and sank 240 feet off New Hampshire. Thirty-three men were still alive inside, and their one line to the surface had just snapped.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "submarine",
+    "ocean",
+    "navy",
+    "rescue",
+    "ww2",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "One day, this submarine would sink the crew of her rescuer.",
+     "spoken": "One day... this submarine would sink the crew of her rescuer.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "But first, someone had to rescue her.",
+     "spoken": "But first... someone had to rescue her.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "May, nineteen thirty-nine. The brand-new USS Squalus makes a test dive off New Hampshire. Fifty-nine men aboard.",
+     "spoken": "May, nineteen thirty-nine. The brand-new, U-S-S Skway-lus, makes a test dive off New Hampshire. Fifty-nine men aboard.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "Off New Hampshire, 1939"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "test dive, 59 men aboard"
+     }
+    },
+    {
+     "text": "But one valve that should be shut is wide open.",
+     "spoken": "But one valve that should be shut... is wide open.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 40,
+      "unit": "FT",
+      "sub": "seawater rushing in"
+     }
+    },
+    {
+     "text": "Seawater pours into the engine rooms. She sinks tail first, two hundred forty feet, to the bottom.",
+     "spoken": "Seawater pours into the engine rooms. She sinks tail first... two hundred forty feet, to the bottom.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "about 73 m down"
+     }
+    },
+    {
+     "text": "In the battery room, Lloyd Maness holds a three-hundred-pound steel door open. Men swim through.",
+     "spoken": "In the battery room, Lloyd Man-ess holds a three-hundred-pound steel door open. Men swim through.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "flooding from the stern"
+     }
+    },
+    {
+     "text": "Eight make it. Then he shuts it.",
+     "spoken": "Eight make it... Then, he shuts it.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Twenty-six men are left behind it. None of them survive.",
+     "spoken": "Twenty-six men are left behind it... None of them survive.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "26 LOST"
+    },
+    {
+     "text": "Thirty-three are alive, in the cold and the dark. The captain orders them to lie still and save air.",
+     "spoken": "Thirty-three are alive, in the cold, and the dark. The captain orders them to lie still, and save air.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "33 alive in the bow"
+     }
+    },
+    {
+     "text": "Up top, their sister sub, Sculpin, spots red smoke and a yellow buoy.",
+     "spoken": "Up top, their sister sub, Skul-pin, spots red smoke, and a yellow buoy.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "Isles of Shoals"
+     },
+     "tag": "SUBMARINE SUNK HERE"
+    },
+    {
+     "text": "A phone line runs down to the wreck. The captain gets two words out.",
+     "spoken": "A phone line runs down to the wreck. The captain gets two words out.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 240,
+      "unit": "FT",
+      "sub": "phone line to the surface"
+     }
+    },
+    {
+     "text": "“Hello, Wilkin.” Then the line snaps.",
+     "spoken": "Hello, Wilkin... Then, the line snaps.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "LINE CUT"
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "A diver fixes a cable to the hatch, an untested diving bell brings up 25 men, and on the last trip the wire jams and starts to break.",
+   "titles": [
+    "8 Men Hanging on 1 Fraying Wire, 240 Feet Down (Part 2)",
+    "A Diving Bell That Had Never Saved Anyone (Part 2)",
+    "25 Men Up. 8 Left. Then the Wire Jammed (Part 2)"
+   ],
+   "description": "To reach the sunken Squalus, the Navy sent down a steel diving bell that had never been used in a real rescue. It worked three times, and then, with the captain aboard, the wire began to break.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "submarine",
+    "rescue",
+    "diving",
+    "navy",
+    "ocean",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "They found the sunken sub. Then they lost her.",
+     "spoken": "They found the sunken sub... Then, they lost her.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN RESCUED",
+      "value": 0,
+      "unit": "OF 33",
+      "sub": "33 alive at 240 feet"
+     }
+    },
+    {
+     "text": "For hours, a tug drags a hook across the seabed. Finally, it snags her.",
+     "spoken": "For hours, a tug drags a hook across the seabed. Finally... it snags her.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Next morning, the rescue ship Falcon arrives with a steel diving bell never used in a real rescue.",
+     "spoken": "Next morning, the rescue ship Falcon arrives, with a steel diving bell never used in a real rescue.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "medium",
+      "stamp": "USS Falcon"
+     },
+     "tag": "FIRST REAL USE"
+    },
+    {
+     "text": "Diver Martin Sibitzky drops two hundred forty feet into cold black water.",
+     "spoken": "Diver Martin Sih-bit-skee drops two hundred forty feet, into cold, black water.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN RESCUED",
+      "value": 0,
+      "unit": "OF 33",
+      "sub": "diver going down"
+     }
+    },
+    {
+     "text": "He fastens a steel cable to the escape hatch. Inside, the men hear his boots on the hull, and cheer.",
+     "spoken": "He fastens a steel cable to the escape hatch. Inside, the men hear his boots on the hull... and cheer.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "The bell pulls itself down the cable, seals over the hatch, and opens.",
+     "spoken": "The bell pulls itself down the cable, seals over the hatch... and opens.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN RESCUED",
+      "value": 0,
+      "unit": "OF 33",
+      "sub": "bell sealed on the hatch"
+     }
+    },
+    {
+     "text": "Seven men climb in and ride it to the surface.",
+     "spoken": "Seven men climb in, and ride it to the surface.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN RESCUED",
+      "value": 7,
+      "unit": "OF 33",
+      "sub": "first trip up"
+     }
+    },
+    {
+     "text": "It goes back down. Nine more. Then nine more.",
+     "spoken": "It goes back down. Nine more... Then, nine more.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN RESCUED",
+      "value": 25,
+      "unit": "OF 33",
+      "sub": "three trips done"
+     }
+    },
+    {
+     "text": "Eight men are left, including the captain. It’s dark now.",
+     "spoken": "Eight men are left, including the captain. It's dark now.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN RESCUED",
+      "value": 25,
+      "unit": "OF 33",
+      "sub": "8 still below"
+     }
+    },
+    {
+     "text": "On the way up, the hauling wire jams on its reel.",
+     "spoken": "On the way up... the hauling wire jams on its reel.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "WIRE JAMMED"
+    },
+    {
+     "text": "They keep pulling. Strand by strand, the wire starts to break.",
+     "spoken": "They keep pulling. Strand by strand... the wire starts to break.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Eight men hang in the dark, on one fraying wire.",
+     "spoken": "Eight men hang in the dark... on one fraying wire.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Sailors haul the bell up by hand and all 33 live; four years later the raised sub, now Sailfish, torpedoes a carrier holding Sculpin's captured crew.",
+   "titles": [
+    "The Sub They Saved Torpedoed Their Crew 4 Years Later (Part 3)",
+    "33 Saved by Hand. Then the Twist No One Saw Coming (Part 3)",
+    "20 of 21 Died. Sunk by the Sub Their Ship Had Found (Part 3)"
+   ],
+   "description": "Sailors hauled the last eight Squalus survivors up by hand, and the Navy raised the sub and renamed her Sailfish. Four years later, in a typhoon, she torpedoed a Japanese carrier holding the crew of the sub that had found her.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "history",
+    "submarine",
+    "ww2",
+    "navy",
+    "twist",
+    "ocean",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Eight men are stuck in a steel bell, on a wire that’s coming apart.",
+     "spoken": "Eight men are stuck in a steel bell, on a wire that's coming apart.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN SAVED",
+      "value": 25,
+      "unit": "OF 33",
+      "sub": "8 still in the bell"
+     }
+    },
+    {
+     "text": "The crew lowers the bell back to the bottom. A diver cuts the jammed cable.",
+     "spoken": "The crew lowers the bell back to the bottom. A diver cuts the jammed cable.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN SAVED",
+      "value": 25,
+      "unit": "OF 33",
+      "sub": "bell back on the bottom"
+     }
+    },
+    {
+     "text": "Now there’s only one way up. By hand.",
+     "spoken": "Now there's only one way up... By hand.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "About ten sailors grab the damaged wire and haul, a few feet at a time.",
+     "spoken": "About ten sailors grab the damaged wire, and haul... a few feet at a time.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN SAVED",
+      "value": 25,
+      "unit": "OF 33",
+      "sub": "hauled up by hand"
+     }
+    },
+    {
+     "text": "Four and a half hours later, just after midnight, the bell breaks the surface.",
+     "spoken": "Four and a half hours later, just after midnight... the bell breaks the surface.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": "May 25, 1939"
+     }
+    },
+    {
+     "text": "All thirty-three are alive.",
+     "spoken": "All, thirty-three, are alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "MEN SAVED",
+      "value": 33,
+      "unit": "OF 33",
+      "sub": "26 lost in the stern"
+     },
+     "tag": "ALL 33 SAVED"
+    },
+    {
+     "text": "The Navy raises the wreck, renames her Sailfish, and sends her to war.",
+     "spoken": "The Navy raises the wreck, renames her Sailfish, and sends her to war.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "USS Sailfish"
+     }
+    },
+    {
+     "text": "Four years later, Sculpin is sunk in the Pacific. Forty-one of her crew are captured.",
+     "spoken": "Four years later, Skul-pin is sunk in the Pacific. Forty-one of her crew are captured.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "Pacific, 1943"
+     }
+    },
+    {
+     "text": "Twenty-one are locked aboard the Japanese carrier Chuyo, in the middle of a typhoon.",
+     "spoken": "Twenty-one are locked aboard the Japanese carrier Choo-yoh, in the middle of a typhoon.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Just after midnight, a torpedo hits the carrier.",
+     "spoken": "Just after midnight... a torpedo hits the carrier.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": "December 4, 1943"
+     }
+    },
+    {
+     "text": "It’s the Sailfish.",
+     "spoken": "It's... the Sailfish.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "capsule",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "SAME SUBMARINE"
+    },
+    {
+     "text": "Her crew has no idea who’s aboard. Twenty of the twenty-one Sculpin men die.",
+     "spoken": "Her crew has no idea who's aboard. Twenty of the twenty-one Skul-pin men die.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Only George Rocek survives.",
+     "spoken": "Only, George Roe-check, survives.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Sculpin once found Squalus. In the end, Squalus found Sculpin’s crew.",
+     "spoken": "Skul-pin once found Skway-lus... In the end, Skway-lus found Skul-pin's crew.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
