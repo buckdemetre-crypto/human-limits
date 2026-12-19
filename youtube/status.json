@@ -45,33 +45,38 @@
   {
    "t": 1797576376762,
    "text": "New batch: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797663433565,
+   "text": "New batch: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-18T06:46:16Z",
+ "updatedAt": "2026-12-19T06:57:13Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 18): Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923).",
+  "Latest batch (Dec 19): USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 18",
-  "desc": "Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-18",
+  "status": "Dec 19",
+  "desc": "USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-19",
   "details": [
-   "Part 1: Ada Blackjack, hired to sew, is left on Wrangel Island; the relief ship fails and three men walk off across the sea ice.",
-   "Part 2: Alone with the dying Lorne Knight, Ada teaches herself to hunt; he dies on June 23, 1923.",
-   "Part 3: Ada survives alone for two months with Vic the cat until the Donaldson finds her on August 20, 1923.",
-   "Check: Landing date: Wikipedia says September 15, 1921; NPS and History say they sailed September 9 and arrived about a week later (16th). Script uses the 15th.",
-   "Check: Rescue: the Donaldson reached Wrangel on August 19 and Ada was found on August 20 (Al Jazeera); Wikipedia says August 19. Script uses August 20.",
-   "Check: Her age: born 1898 or 1899, so 22 or 23 in 1921. Script says twenty-three (NPS).",
+   "Part 1: USS Squalus floods on a test dive and sinks 240 feet; 26 die behind a door, 33 wait in the dark, and the only phone line to the surface snaps.",
+   "Part 2: A diver fixes a cable to the hatch, an untested diving bell brings up 25 men, and on the last trip the wire jams and starts to break.",
+   "Part 3: Sailors haul the bell up by hand and all 33 live; four years later the raised sub, now Sailfish, torpedoes a carrier holding Sculpin's captured crew.",
+   "Check: Depth: Navy lecture says 243 feet, most others 240 feet. Script says two hundred forty.",
+   "Check: Dive time differs (7:40, 8:40 or about 9 a.m.), so the script gives no time.",
+   "Check: The quote 'Hello, Wilkin' and Maness holding the 300-pound door for eight men come from the New England Historical Society and Coffee or Die accounts (based on Peter Maas, The Terrible Hours), not the Navy pages.",
    "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.88)): \"Her name was Ada Blackjack. She was twenty-three, and she ne\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.89)): \"So she took a job. Fifty dollars a month, sewing for four yo\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.80)): \"Their plan: claim Wrangel Island, north of Siberia, for the \""
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.65)): \"May, nineteen thirty-nine. The brand-new USS Squalus makes a\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.88)): \"Seawater pours into the engine rooms. She sinks tail first, \"",
+   "Voice note: Part 1, beat 6 never got a clean take (words off (0.82)): \"In the battery room, Lloyd Maness holds a three-hundred-poun\""
   ]
  },
  "story_log": [
+  "Dec 19: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)",
   "Dec 18: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
   "Dec 17: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941)",
   "Dec 16: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
@@ -91,19 +96,19 @@
  ],
  "next": [
   {
-   "t": 1797647400000,
+   "t": 1797733800000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797651000000,
+   "t": 1797737400000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797654600000,
+   "t": 1797741000000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797661020000,
+   "t": 1797747420000,
    "text": "Next nightly batch"
   }
  ]
