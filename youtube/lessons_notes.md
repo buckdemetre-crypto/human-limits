@@ -19,3 +19,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: Part 1 opens by teasing the ending twist ("One day, this submarine would sink the crew of her rescuer"), the fate-twist hook common on viral history Shorts, instead of the opening event's most shocking fact.
 - Also: back to submarines (Pisces III and Perseus are the top two nights), Part 1 cut to 146 words (66 s at 159 last night), short reveal beats with "..." in spoken, fewer spelled-out dates.
 - Next night: compare Part 1 views and the Part 3 / Part 1 ratio with Pisces III and Perseus; check Part 1 length is under 60 s and whether Squalus/Sculpin/Rocek phonetics came out clean.
+
+## 2026-12-20 (Chris Lemons, 30 minutes on the North Sea floor without air)
+- Experiment: Part 1 spoils the survival in beat 2 ("And he lived.") so the hook is how, copying Perseus' "Only one came up" (a top-two night) and the spoiled-outcome hooks on big survival Shorts; last night's fate-twist tease is not repeated.
+- Also: back to deep water and a lone person cut off (Pisces III / Perseus pattern), all three parts 145 to 148 words with "..." in reveal lines, only two hard names (Lemmons, Yoo-ah-sah) spelled out in spoken.
+- Next night: compare Part 1 views and Part 3 / Part 1 ratio with Dec 17 and Dec 19; check every part is under 60 s and "rushed" count drops below last night's.
