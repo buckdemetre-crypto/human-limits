@@ -1,4 +1,4 @@
-"""Narration for each part: Kokoro blend of am_michael + am_onyx ("voice C").
+"""Narration for each part: Kokoro bm_lewis, British narrator ("voice L", picked Dec 20; was voice C = am_michael + am_onyx).
 
 Fallbacks, in order, if Kokoro can't be loaded: Chatterbox cloning the "michael" reference ("voice G"), then ElevenLabs (if ELEVENLABS_API_KEY and
 ELEVENLABS_VOICE_ID are set), then Pocket TTS "michael" directly.
@@ -46,12 +46,13 @@ def make_ref():
 
 
 engine, gen = None, None
-# Voice C: Kokoro blend (michael + onyx) is the main narrator; Chatterbox, ElevenLabs and Pocket TTS are fallbacks.
+# Voice L: Kokoro bm_lewis (British) is the main narrator; Chatterbox, ElevenLabs and Pocket TTS are fallbacks.
 try:
     import urllib.request
     from kokoro_onnx import Kokoro
-    KOKORO_BLEND = {"am_michael": 0.5, "am_onyx": 0.5}
-    KOKORO_SPEED = 1.05
+    KOKORO_BLEND = {"bm_lewis": 1.0}
+    KOKORO_SPEED = 1.0
+    KOKORO_LANG = "en-gb"
     KDIR = pathlib.Path.home() / ".cache" / "kokoro"
     KDIR.mkdir(parents=True, exist_ok=True)
     KURL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -63,9 +64,9 @@ try:
     style = sum(kok.get_voice_style(v) * w for v, w in KOKORO_BLEND.items())
 
     def gen(text, take):
-        audio, sample_rate = kok.create(text, voice=style, speed=KOKORO_SPEED - 0.03 * take, lang="en-us")
+        audio, sample_rate = kok.create(text, voice=style, speed=KOKORO_SPEED - 0.03 * take, lang=KOKORO_LANG)
         return resample(np.asarray(audio, dtype=np.float32), sample_rate, SR)
-    engine = "Kokoro blend (voice C: michael + onyx)"
+    engine = "Kokoro bm_lewis (voice L: British)"
 except Exception as e:  # noqa: BLE001
     gen = None
     problems.append(f"Kokoro unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
