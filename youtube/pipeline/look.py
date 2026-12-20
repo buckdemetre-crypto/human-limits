@@ -40,10 +40,10 @@ PLATES = {
 SUBJECT = {  # (setting, subject[, time]) -> plates that fit better than the setting default
     # people at sea: inside the boat or sub at night, on deck by day
     ("ocean", "figure", "night"): ["ocean-sub-interior"], ("ocean", "two_figures", "night"): ["ocean-sub-interior"],
-    ("ocean", "group", "night"): ["ocean-sub-interior"], ("ocean", "figure", "day"): ["ocean-ship-deck-day"],
-    ("ocean", "two_figures", "day"): ["ocean-ship-deck-day"], ("ocean", "group", "day"): ["ocean-ship-deck-day", "city-harbor-day"],
-    ("ocean", "group", "dusk"): ["ocean-ship-deck-night"], ("ocean", "figure", "dusk"): ["ocean-ship-deck-night"],
-    ("ocean", "cross_section"): ["ocean-deep", "ocean-seabed"], ("ocean", "capsule"): ["ocean-deep"],
+    ("ocean", "group", "night"): ["ocean-sub-interior"], ("ocean", "figure", "day"): ["ocean-open-day"],
+    ("ocean", "two_figures", "day"): ["ocean-open-day"], ("ocean", "group", "day"): ["ocean-open-day"],
+    ("ocean", "group", "dusk"): ["ocean-open-dusk"], ("ocean", "figure", "dusk"): ["ocean-open-dusk"],
+    ("ocean", "cross_section"): ["ocean-deep"], ("ocean", "capsule"): ["ocean-deep"],
     ("ocean", "lamp_face"): ["ocean-sub-interior"], ("ocean", "gauge"): ["ocean-sub-interior"],
     ("ocean", "radio"): ["ocean-sub-interior", "ocean-ship-deck-night"],
     ("mountain", "cross_section"): ["mountain-crevasse"], ("mountain", "rope_hands"): ["mountain-crevasse", "mountain-storm-night"],
@@ -80,20 +80,29 @@ def pick_plate(scene, seed):
     tries.append(SUBJECT.get((st, subj), []))
     tries.append((PLATES.get(st) or {}).get(tod, []))
     tries.append([p for t in (PLATES.get(st) or {}).values() for p in t])
+    global _LAST
     for opts in tries:
         opts = [p for p in opts if p in have]
         if opts:
-            return _pick(seed, opts)
+            # keep the same painting while the story stays in the same place, so the background doesn't jump around
+            _LAST = _LAST if _LAST in opts else _pick(seed, opts)
+            return _LAST
     return None
 
 
-def plate_css(scene):
-    """close-ups get a soft, darker plate so the object in front reads (lens depth of field)."""
+_LAST = None
+# busy painted places: softened so the story art and the people in front stay the clear subject
+BUSY = {"ocean-sub-interior", "city-control-room", "city-newsroom", "city-hospital", "mine-tunnel", "mine-flooded",
+        "ocean-ship-deck-day", "ocean-ship-deck-night", "city-harbor-day", "city-street-night", "jungle-floor"}
+
+
+def plate_css(scene, plate=None):
+    """the painting sits back as scenery: darker and calmer, more so for close-ups (lens depth of field)."""
     if scene.get("subject") in CLOSE:
-        return "filter:blur(7px) brightness(.62) saturate(.9)"
-    if scene.get("subject") == "cross_section":
-        return "filter:brightness(.8)"
-    return ""
+        return "filter:blur(9px) brightness(.5) saturate(.8)"
+    if plate in BUSY:
+        return "filter:blur(3px) brightness(.58) saturate(.75)"
+    return "filter:blur(1px) brightness(.72) saturate(.8)"
 
 
 def cast_of(scene):

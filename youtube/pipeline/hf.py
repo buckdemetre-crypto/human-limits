@@ -23,7 +23,7 @@ HF_VERSION = os.environ.get("HYPERFRAMES_VERSION", "0.10.25")
 CLOSE = ("lamp_face", "gauge", "calendar", "map", "rope_hands", "radio", "cross_section")
 KEY = re.compile(r"\d|^[A-Z][a-z]+$")
 SHOT_LEN = 3.0  # seconds per shot; a longer beat is cut into a wide shot then punch-ins
-PLATE_FADE = float(os.environ.get("HL_PLATE_FADE", "0.3"))  # how much of the art's flat backdrop stays over a painted plate
+PLATE_FADE = float(os.environ.get("HL_PLATE_FADE", "0.12"))  # how much of the art's flat backdrop stays over a painted plate
 
 
 def esc(s):
@@ -118,7 +118,7 @@ def build(n):
             pl, people = "", ""
             if plate:
                 (A / "bg").mkdir(exist_ok=True); shutil.copyfile(LK.BG / f"{plate}.webp", A / "bg" / f"{plate}.webp")
-                pl = f'<img id="{sid}-plate" class="full plate" src="assets/bg/{plate}.webp" style="{LK.plate_css(sh.scene)}">'
+                pl = f'<img id="{sid}-plate" class="full plate" src="assets/bg/{plate}.webp" style="{LK.plate_css(sh.scene, plate)}">'
                 d = M.pick(sd + 11, [1, -1])
                 js.append(f'tl.fromTo("#{sid}-plate",{{scale:1.06,x:{-18 * d}}},{{scale:1.1,x:{18 * d},duration:{dur:.3f},ease:"none"}},{start:.3f});')
             if cast:

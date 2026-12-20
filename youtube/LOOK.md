@@ -4,7 +4,7 @@ The HyperFrames renderer (`pipeline/hf.py`) adds two things to each shot that ha
 
 ## 1. Painted background plates (automatic)
 
-`assets/bg/<name>.webp` are painted backgrounds made once with Stable Diffusion (Animagine XL 4.0, openrail++ license) on a home PC. Each `.json` next to a plate holds its prompt and seed. The renderer (`pipeline/look.py`) picks one per shot from the beat's `setting`, `time`, `weather` and `subject`. It fades the art's own flat sky and water rectangles to 30% (`HL_PLATE_FADE`), so the painting shows through and the art's objects sit on top of it. Close-ups (gauge, map, radio and so on) get a blurred, darker plate.
+`assets/bg/<name>.webp` are painted backgrounds made once with Stable Diffusion (Animagine XL 4.0, openrail++ license) on a home PC. Each `.json` next to a plate holds its prompt and seed. The renderer (`pipeline/look.py`) picks one per shot from the beat's `setting`, `time`, `weather` and `subject`. It fades the art's own flat sky and water rectangles to 12% (`HL_PLATE_FADE`), so the painting shows through and the art's objects sit on top of it. Close-ups (gauge, map, radio and so on) get a blurred, darker plate.
 
 To choose a plate yourself, set `"bg"` in the beat's `scene` to one of these names:
 
