@@ -1,3 +1,4 @@
 work/
 __pycache__/
 youtube/assets/*.ttf
+youtube/rig/node_modules/

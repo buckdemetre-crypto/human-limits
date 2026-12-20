@@ -1,0 +1,7 @@
+{
+ "prompt": "masterpiece, high score, absurdres, no humans, scenery, old newspaper office, desks, typewriters, telephones, windows, daytime, warm window light, detailed anime background, painterly, cinematic lighting, volumetric light, atmospheric perspective, depth of field",
+ "negative": "person, people, human, 1girl, 1boy, character, face, text, letters, words, watermark, signature, logo, username, lowres, jpeg artifacts, worst quality, low quality, flat color, frame, border, multiple views",
+ "seed": 11,
+ "steps": 30,
+ "model": "Animagine XL 4.0 (openrail++)"
+}

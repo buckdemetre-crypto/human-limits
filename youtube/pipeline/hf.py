@@ -15,6 +15,7 @@ from PIL import Image
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import render as R  # noqa: E402
 import motion as M  # noqa: E402
+import look as LK  # noqa: E402  painted plates + rigged characters
 
 W, H, FPS, PAD, XF, END = R.W, R.H, R.FPS, R.PAD, R.XF, R.END
 WORK = R.WORK
@@ -22,6 +23,7 @@ HF_VERSION = os.environ.get("HYPERFRAMES_VERSION", "0.10.25")
 CLOSE = ("lamp_face", "gauge", "calendar", "map", "rope_hands", "radio", "cross_section")
 KEY = re.compile(r"\d|^[A-Z][a-z]+$")
 SHOT_LEN = 3.0  # seconds per shot; a longer beat is cut into a wide shot then punch-ins
+PLATE_FADE = float(os.environ.get("HL_PLATE_FADE", "0.3"))  # how much of the art's flat backdrop stays over a painted plate
 
 
 def esc(s):
@@ -32,7 +34,7 @@ def fmt(v):
     return f"{v:,.0f}" if abs(v) >= 10 or float(v).is_integer() else f"{v:.1f}"
 
 
-def custom_art(n, beat, A, sid):
+def custom_art(n, beat, A, sid, fade=None, hide_people=False):
     """custom art: if WORK/art/P<n>_B<beat>.svg exists and parses, copy it into the project and return its
     file name; otherwise (missing or broken SVG) return None so the shot falls back to the kit painter.
     Also writes depth layers <sid>-back/-dots/-scene/-front.svg when the art can be split (see motion.py)."""
@@ -45,6 +47,9 @@ def custom_art(n, beat, A, sid):
         if doc.documentElement.tagName.split(":")[-1] != "svg":
             raise ValueError("root is not <svg>")
         shutil.copyfile(src, A / f"{sid}.svg")
+        if fade is not None or hide_people:  # painted plate behind it / rig draws its people
+            txt = LK.prepare_art(src.read_text(), fade, hide_people)
+            src = A / f"{sid}-src.svg"; src.write_text(txt)
         try:
             layers = {} if M.is_marked(src) else (M.split_art(src) or {})
         except Exception as e:  # noqa: BLE001
@@ -96,7 +101,9 @@ def build(n):
         sid = f"s{si}"
         inner = []
         kind = sh.scene.get("subject")
-        art = custom_art(n, beat_of[si], A, sid)  # custom art: story-specific SVG for this beat, if any
+        plate = LK.pick_plate(sh.scene, sd)  # painted background for this shot, if the library has one
+        cast = LK.cast_of(sh.scene)
+        art = custom_art(n, beat_of[si], A, sid, fade=PLATE_FADE if plate else None, hide_people=bool(cast))
         if art:
             art, layers = art
             # camera wrapper (one move per shot) around depth layers that drift against each other
@@ -108,7 +115,16 @@ def build(n):
                 print(f"{sid}: scene stays still ({type(e).__name__}: {e})")
                 scene, found = f'<img id="{sid}-scene" class="full art" src="assets/{sid}-scene.svg">', {"fig": []}
             imgs = "".join(f'<img id="{sid}-{k}" class="full art" src="assets/{sid}-{k}.svg">' for k in ("back", "dots") if k in layers)
-            inner.append(f'<div id="{sid}-cam" class="cam">{imgs}{scene}</div>')
+            pl, people = "", ""
+            if plate:
+                (A / "bg").mkdir(exist_ok=True); shutil.copyfile(LK.BG / f"{plate}.webp", A / "bg" / f"{plate}.webp")
+                pl = f'<img id="{sid}-plate" class="full plate" src="assets/bg/{plate}.webp" style="{LK.plate_css(sh.scene)}">'
+                d = M.pick(sd + 11, [1, -1])
+                js.append(f'tl.fromTo("#{sid}-plate",{{scale:1.06,x:{-18 * d}}},{{scale:1.1,x:{18 * d},duration:{dur:.3f},ease:"none"}},{start:.3f});')
+            if cast:
+                people = f'<div id="{sid}-cast" class="full cast"></div>'
+                js.append(LK.cast_js(sid, start, dur, cast, sh.scene))
+            inner.append(f'<div id="{sid}-cam" class="cam">{pl}{imgs}{scene}{people}</div>')
             if "front" in layers:
                 inner.append(f'<img id="{sid}-front" class="full" src="assets/{sid}-front.svg">')
             if "back" in layers:
@@ -247,6 +263,7 @@ def build(n):
     steps = int(total * 12)
     js.append(f'tl.fromTo("#grain",{{x:0,y:0}},{{x:-271,y:-487,duration:{total},ease:"steps({steps})"}},0);')
 
+    shutil.copyfile(LK.RIG, A / "rig.js")
     R.vignette().save(A / "vignette.png")
     haze().save(A / "haze.png")
     g = np.random.default_rng(3).normal(0, 1, (H // 2 + 300, W // 2 + 200))
@@ -257,7 +274,7 @@ def build(n):
         .replace("%PART%", str(n)).replace("%SHOTS%", "\n".join(h for h in html if 'class="clip shot"' in h)) \
         .replace("%BODY%", "\n".join(h for h in html if 'class="clip shot"' not in h)).replace("%JS%", "\n".join(js)) \
         .replace("%WEATHER%", json.dumps(weather)).replace("%ENDCARD%", endc) \
-        .replace("%REVEALS%", json.dumps(reveals))
+        .replace("%REVEALS%", json.dumps(reveals)).replace("%CASTJS%", LK.SNIPPET)
     (proj / "index.html").write_text(page)
     (proj / "hyperframes.json").write_text(json.dumps({"paths": {"assets": "assets"}}))
     return proj, total
@@ -292,6 +309,7 @@ TEMPLATE = r"""<!doctype html>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=%W%, height=%H%" />
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="assets/rig.js"></script>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c; }
@@ -305,6 +323,8 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 .shot { position: absolute; inset: 0; overflow: hidden; }
 .fade { position: absolute; inset: 0; }
 .full { position: absolute; left: 0; top: 0; width: %W%px; height: %H%px; }
+.plate { object-fit: cover; }
+.cast { pointer-events: none; }
 .art { object-fit: cover; transform-origin: 50% 45%; }
 .layer { position: absolute; left: calc((100% - %W%px * 1.22) / 2); top: calc((100% - %H%px * 1.22) / 2); width: calc(%W%px * 1.22); height: calc(%H%px * 1.22); }
 .sprite { position: absolute; }
@@ -364,6 +384,7 @@ html, body { width: %W%px; height: %H%px; overflow: hidden; background: #05070c;
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
+%CASTJS%
 function drawOn(sel, at, d, self) {  // a drawn line traces itself on
   const g = document.querySelector(sel); if (!g) return; const el = self ? g : g.firstElementChild; if (!el || !el.getTotalLength) return;
   const L = Math.ceil(el.getTotalLength()) + 2; el.style.strokeDasharray = L;
@@ -406,7 +427,7 @@ function drawCam(t) {
   sw.style.transform = `translate(${(Wd / 2 - 750 + 420 * Math.sin(t * .21)).toFixed(1)}px,${(Hd * .38 - 750 + 380 * Math.sin(t * .13 + 1)).toFixed(1)}px)`;
 }
 const wxo = { t: 0 };
-tl.fromTo(wxo, { t: 0 }, { t: %TOTAL%, duration: %TOTAL%, ease: "none", onUpdate: () => { drawWx(wxo.t); drawCam(wxo.t); } }, 0);
+tl.fromTo(wxo, { t: 0 }, { t: %TOTAL%, duration: %TOTAL%, ease: "none", onUpdate: () => { drawWx(wxo.t); drawCam(wxo.t); drawCast(wxo.t); } }, 0);
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>
