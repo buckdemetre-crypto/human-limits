@@ -1,24 +1,8 @@
-# Painted look: backgrounds and characters
+# Animated characters
 
-The HyperFrames renderer (`pipeline/hf.py`) adds two things to each shot that has custom art. Both are optional, and a story without them renders like before.
+The HyperFrames renderer (`pipeline/hf.py`) can add animated people to a shot that has custom art. It is optional: a beat without `cast` renders like before.
 
-## 1. Painted background plates (automatic)
-
-`assets/bg/<name>.webp` are painted backgrounds made once with Stable Diffusion (Animagine XL 4.0, openrail++ license) on a home PC. Each `.json` next to a plate holds its prompt and seed. The renderer (`pipeline/look.py`) picks one per shot from the beat's `setting`, `time`, `weather` and `subject`. It fades the art's own flat sky and water rectangles to 12% (`HL_PLATE_FADE`), so the painting shows through and the art's objects sit on top of it. Close-ups (gauge, map, radio and so on) get a blurred, darker plate.
-
-To choose a plate yourself, set `"bg"` in the beat's `scene` to one of these names:
-
-- **Ocean:** `ocean-storm-night`, `ocean-calm-night`, `ocean-open-day`, `ocean-open-dusk`, `ocean-deep`, `ocean-seabed`, `ocean-sub-interior`, `ocean-ship-deck-day`, `ocean-ship-deck-night`, `ocean-rescue-ship`, `ocean-coast-cliffs`
-- **Arctic:** `arctic-ice-day`, `arctic-ice-night`, `arctic-ice-dusk`, `arctic-ship-in-ice`, `arctic-camp-night`, `arctic-tundra`
-- **Mountain:** `mountain-slope-day`, `mountain-summit-dusk`, `mountain-storm-night`, `mountain-crevasse`
-- **Sky:** `sky-clouds-day`, `sky-storm-night`, `sky-sunset`, `sky-jungle-canopy`
-- **Mine and cave:** `mine-tunnel`, `mine-flooded`, `mine-rescue-site`, `cave-flooded`
-- **City:** `city-street-night`, `city-control-room`, `city-newsroom`, `city-hospital`, `city-harbor-day`
-- **Other:** `desert-dunes-dusk`, `jungle-floor`
-
-When drawing custom art for a shot with a plate, keep the sky and sea as plain full-width rectangles first in the file, so they can be faded. Put the subject (the sub, the boat, the door) on top.
-
-## 2. Rigged characters (opt-in per beat)
+## Rigged characters (opt-in per beat)
 
 Add `"cast"` to a beat's `scene` to have animated, shaded people act in that shot. They're drawn by `assets/rig.js`, which is built from `youtube/rig/`. When a beat has a cast, the people drawn in its custom art are hidden, so nobody appears twice.
 
