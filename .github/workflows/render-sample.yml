@@ -40,6 +40,7 @@ jobs:
       - name: Voice
         run: |
           mkdir -p "$WORK"; cp "youtube/samples/${{ inputs.sample || 'hf-demo' }}/story.json" "$WORK/story.json"
+          if [ -d "youtube/samples/${{ inputs.sample || 'hf-demo' }}/art" ]; then cp -r "youtube/samples/${{ inputs.sample || 'hf-demo' }}/art" "$WORK/art"; fi
           python youtube/pipeline/voice.py
       - name: Render (old)
         run: |
