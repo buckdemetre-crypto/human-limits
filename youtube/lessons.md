@@ -1,17 +1,14 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-20 05:21 UTC. Views last fetched: 2026-12-19T05:20+00:00.
+Updated 2026-12-20 06:41 UTC. Views last fetched: 2026-12-19T05:20+00:00.
 
 ## Last night's production check
 
-2026-12-19: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)
-- Part 1: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 1: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 2: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 3: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3 ran 64 seconds (aim for 55 to 60).
-- That night tried: Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cut to about 145 words, because Part 1 ran 66 seconds last night at 159 words.; Kept beats short with commas or '...' in every reveal line, and fewer spelled-out dates, because rushed voice and words-off lines showed up again.; Titles keep the best nights' pattern: a hard number plus the stakes.
+2026-12-20: Chris Lemons, thirty minutes on the North Sea floor without air (2012)
+- Part 1: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 2: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- That night tried: Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 opens like Perseus ('Only one came up'): the outcome is given away on purpose and the hook is how.; Every part kept near 145 words with short beats and '...' in reveal lines, because rushed voice showed up 5 of 5 nights and Part 3 ran 64 seconds last night.; Fewer hard names (only Lemons and Yuasa spelled out in spoken) and no spelled-out full dates, because words-off lines keep showing up.
 
 ## How each night did on YouTube
 
@@ -19,8 +16,9 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | – | – | – | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
 | 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | – | – | – | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
-| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 188 (27h) | 66 (26h) | 29 (25h) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
+| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 188 (28h) | 66 (27h) | 29 (26h) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,019 (2d) | 643 (2d) | 965 (2d) | – |
 | 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 465 (3d) | 309 (3d) | 65 (3d) | – |
 | 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,063 (4d) | 264 (4d) | 925 (4d) | – |
@@ -28,7 +26,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-13 | Quecreek Mine, nine miners trapped by a flood 240 feet down  | – | – | – | – |
 | 2026-12-12 | Shackleton's Endurance, 28 men stranded in the Antarctic ice | 144 (7d) | 49 (7d) | 127 (7d) | – |
 | 2026-12-10 | Baby Jessica, 58 hours trapped in a Texas well (1987) | – | – | – | – |
-| 2026-12-09 | Joe Simpson, the rope cut on Siula Grande (1985) | 98 (10d) | 53 (10d) | 129 (10d) | – |
 
 ## What worked and what didn't
 
@@ -48,7 +45,6 @@ Under about 200 views the differences are mostly noise. Trust patterns that hold
 
 ## Problems that keep coming back
 
-- Art without animation marks: 1 of the last 5 nights
 - Rushed voice: 5 of the last 5 nights
 - Voice words off on lines without numbers: 5 of the last 5 nights
 

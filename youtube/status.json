@@ -49,33 +49,38 @@
   {
    "t": 1797663433565,
    "text": "New batch: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797748890446,
+   "text": "New batch: Chris Lemons, thirty minutes on the North Sea floor without air (2012). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-19T06:57:13Z",
+ "updatedAt": "2026-12-20T06:41:30Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 19): USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943).",
+  "Latest batch (Dec 20): Chris Lemons, thirty minutes on the North Sea floor without air (2012).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 19",
-  "desc": "USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-19",
+  "status": "Dec 20",
+  "desc": "Chris Lemons, thirty minutes on the North Sea floor without air (2012), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-20",
   "details": [
-   "Part 1: USS Squalus floods on a test dive and sinks 240 feet; 26 die behind a door, 33 wait in the dark, and the only phone line to the surface snaps.",
-   "Part 2: A diver fixes a cable to the hatch, an untested diving bell brings up 25 men, and on the last trip the wire jams and starts to break.",
-   "Part 3: Sailors haul the bell up by hand and all 33 live; four years later the raised sub, now Sailfish, torpedoes a carrier holding Sculpin's captured crew.",
-   "Check: Depth: Navy lecture says 243 feet, most others 240 feet. Script says two hundred forty.",
-   "Check: Dive time differs (7:40, 8:40 or about 9 a.m.), so the script gives no time.",
-   "Check: The quote 'Hello, Wilkin' and Maness holding the 300-pound door for eight men come from the New England Historical Society and Coffee or Die accounts (based on Peter Maas, The Terrible Hours), not the Navy pages.",
+   "Part 1: The ship's positioning fails in a gale and drags Chris Lemons until his lifeline snaps 300 feet down.",
+   "Part 2: Alone on the seabed with about five minutes of gas and rescue thirty minutes away, Chris curls up and blacks out.",
+   "Part 3: The crew expects a body, but after about thirty minutes without gas Chris wakes up, and goes back to diving.",
+   "Check: Bailout gas: Wikipedia says about 5 minutes, Business Insider 6, CBC 8 or 9. Story says 'about five'.",
+   "Check: Time cut off: most sources say about 30 minutes; some say up to 38 or 40. Story says about thirty.",
+   "Check: Depth: official incident summary says 91 m (about 300 ft); press says 100 m / 330 to 338 ft. Story says three hundred feet.",
    "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.65)): \"May, nineteen thirty-nine. The brand-new USS Squalus makes a\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.88)): \"Seawater pours into the engine rooms. She sinks tail first, \"",
-   "Voice note: Part 1, beat 6 never got a clean take (words off (0.82)): \"In the battery room, Lloyd Maness holds a three-hundred-poun\""
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.82)): \"September, twenty twelve. The North Sea, in rough weather.\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.86)): \"Chris Lemons is thirty-two, a saturation diver. He lives for\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.85)): \"He and his partner, Dave Yuasa, ride a diving bell three hun\""
   ]
  },
  "story_log": [
+  "Dec 20: Chris Lemons, thirty minutes on the North Sea floor without air (2012)",
   "Dec 19: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)",
   "Dec 18: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
   "Dec 17: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941)",
@@ -96,19 +101,19 @@
  ],
  "next": [
   {
-   "t": 1797733800000,
+   "t": 1797820200000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797737400000,
+   "t": 1797823800000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797741000000,
+   "t": 1797827400000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797747420000,
+   "t": 1797833820000,
    "text": "Next nightly batch"
   }
  ]
