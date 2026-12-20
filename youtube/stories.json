@@ -73,5 +73,65 @@
    "story": "Chris Lemons, thirty minutes on the North Sea floor without air (2012)",
    "date": "2026-12-20"
   }
+ ],
+ "also_covered_note": "Early channel posts made before the pipeline. Never repeat these either. Kept out of covered because hub.py needs a real date there.",
+ "also_covered": [
+  "Bushman's Hole, Dave Shaw's deep cave dive (2005)",
+  "Alexei Leonov, stuck outside his spacecraft on the first spacewalk (1965)"
+ ],
+ "ideas_note": "Demetre asked on 2026-12-20 for more videos like the caving ones. Starting ideas for the nightly task, caving and underground first. Not yet fact-checked: verify with 3 sources before using. hub.py adds a used story to covered.",
+ "ideas": [
+  {
+   "topic": "caving",
+   "story": "Floyd Collins, pinned by a rock in Sand Cave, Kentucky (1925)"
+  },
+  {
+   "topic": "caving",
+   "story": "Johann Westhauser, injured 1,000 m down in Riesending Cave, Germany, 11-day rescue (2014)"
+  },
+  {
+   "topic": "caving",
+   "story": "Emily Davis Mobley, broken leg deep in Lechuguilla Cave, New Mexico (1991)"
+  },
+  {
+   "topic": "caving",
+   "story": "Alfred Boegli and three others trapped 10 days by floodwater in Hoelloch Cave, Switzerland (1952)"
+  },
+  {
+   "topic": "caving",
+   "story": "British soldiers trapped by floods in Cueva Alpazat, Mexico (2004)"
+  },
+  {
+   "topic": "tight spaces",
+   "story": "John Jones, stuck head-down in Nutty Putty Cave, Utah (2009)"
+  },
+  {
+   "topic": "cave diving",
+   "story": "Plura cave, Norway: two divers lost and the friends who brought them home (2014)"
+  },
+  {
+   "topic": "cave diving",
+   "story": "Sheck Exley's last dive in Zacaton sinkhole, Mexico (1994)"
+  },
+  {
+   "topic": "mine",
+   "story": "Sago Mine, Randal McCloy the sole survivor (2006)"
+  },
+  {
+   "topic": "mine",
+   "story": "Beaconsfield gold mine, two men in a cage for 14 days, Tasmania (2006)"
+  },
+  {
+   "topic": "mine",
+   "story": "Springhill mine bump, survivors found after 6 and 8 days, Nova Scotia (1958)"
+  },
+  {
+   "topic": "underground limits",
+   "story": "Michel Siffre, two months alone in a glacier cave with no clock (1962)"
+  },
+  {
+   "topic": "underground limits",
+   "story": "Beatriz Flamini, 500 days alone in a cave in Spain (2021-2023)"
+  }
  ]
 }
