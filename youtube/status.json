@@ -53,33 +53,38 @@
   {
    "t": 1797748890446,
    "text": "New batch: Chris Lemons, thirty minutes on the North Sea floor without air (2012). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797835797407,
+   "text": "New batch: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-20T06:41:30Z",
+ "updatedAt": "2026-12-21T06:49:57Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 20): Chris Lemons, thirty minutes on the North Sea floor without air (2012).",
+  "Latest batch (Dec 21): Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 20",
-  "desc": "Chris Lemons, thirty minutes on the North Sea floor without air (2012), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-20",
+  "status": "Dec 21",
+  "desc": "Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-21",
   "details": [
-   "Part 1: The ship's positioning fails in a gale and drags Chris Lemons until his lifeline snaps 300 feet down.",
-   "Part 2: Alone on the seabed with about five minutes of gas and rescue thirty minutes away, Chris curls up and blacks out.",
-   "Part 3: The crew expects a body, but after about thirty minutes without gas Chris wakes up, and goes back to diving.",
-   "Check: Bailout gas: Wikipedia says about 5 minutes, Business Insider 6, CBC 8 or 9. Story says 'about five'.",
-   "Check: Time cut off: most sources say about 30 minutes; some say up to 38 or 40. Story says about thirty.",
-   "Check: Depth: official incident summary says 91 m (about 300 ft); press says 100 m / 330 to 338 ft. Story says three hundred feet.",
-   "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.82)): \"September, twenty twelve. The North Sea, in rough weather.\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.86)): \"Chris Lemons is thirty-two, a saturation diver. He lives for\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.85)): \"He and his partner, Dave Yuasa, ride a diving bell three hun\""
+   "Part 1: Johann Westhauser is hit by a rockfall about 1,000 m down in Riesending Cave, and one friend starts the 12-hour climb out for help.",
+   "Part 2: Rescuers reach Johann, a doctor diagnoses a brain injury, and they decide the only way out is to carry him by hand.",
+   "Part 3: More than 700 rescuers from five countries haul Johann up through the shafts, and he reaches daylight after more than eleven days.",
+   "Check: Companion's climb out: Wikipedia says about 10 hours over 6 km; NPR and the Irish Times say about 12 hours. Script says 'about twelve hours'.",
+   "Check: Cave temperature: NZ Herald says 3 C, Irish Times says 4 C. Script says 'about three degrees' and 'just above freezing'.",
+   "Check: Depth of the cave: 1,148 m (Wikipedia, Al Jazeera) vs about 1,180 m (Irish Times); the accident was about 1,000 m down.",
+   "Voice: Kokoro bm_lewis (voice L: British)",
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.89)): \"He was trapped three thousand feet inside a mountain.\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.84)): \"June, twenty fourteen. The Bavarian Alps, near the Austrian \"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.67)): \"Johann Westhauser is fifty-two, a physicist from Stuttgart. \""
   ]
  },
  "story_log": [
+  "Dec 21: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)",
   "Dec 20: Chris Lemons, thirty minutes on the North Sea floor without air (2012)",
   "Dec 19: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)",
   "Dec 18: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
@@ -101,19 +106,19 @@
  ],
  "next": [
   {
-   "t": 1797820200000,
+   "t": 1797906600000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797823800000,
+   "t": 1797910200000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797827400000,
+   "t": 1797913800000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797833820000,
+   "t": 1797920220000,
    "text": "Next nightly batch"
   }
  ]

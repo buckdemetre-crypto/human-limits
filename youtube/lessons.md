@@ -1,14 +1,16 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-21 05:46 UTC. Views last fetched: 2026-12-21T05:46+00:00.
+Updated 2026-12-21 06:49 UTC. Views last fetched: 2026-12-21T05:46+00:00.
 
 ## Last night's production check
 
-2026-12-20: Chris Lemons, thirty minutes on the North Sea floor without air (2012)
-- Part 1: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 2: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- That night tried: Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 opens like Perseus ('Only one came up'): the outcome is given away on purpose and the hook is how.; Every part kept near 145 words with short beats and '...' in reveal lines, because rushed voice showed up 5 of 5 nights and Part 3 ran 64 seconds last night.; Fewer hard names (only Lemons and Yuasa spelled out in spoken) and no spelled-out full dates, because words-off lines keep showing up.
+2026-12-21: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)
+- Part 1 ran 64 seconds (aim for 55 to 60).
+- Part 2 ran 62 seconds (aim for 55 to 60).
+- Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 3 ran 67 seconds (aim for 55 to 60).
+- That night tried: Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; last night was a deep-sea diver, so not the same sub-type.; All three titles share the same core number (3,000 Feet) so the parts read as one series, aimed at the Part 2 drop seen on Ada Blackjack and Pisces III.; Kept every part near 150 words with 1 or 2 short sentences per beat and '...' in reveal lines, because rushed voice showed up 5 of the last 5 nights.; Only two hard names spelled out in spoken (Westhauser, Riesending), because words-off lines keep showing up.
 
 ## How each night did on YouTube
 
@@ -16,8 +18,9 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 76 (3h) | 29 (2h) | 224 (1h) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
-| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 413 (27h) | 616 (26h) | 297 (25h) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
+| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | – | – | – | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 76 (4h) | 29 (3h) | 224 (2h) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
+| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 413 (28h) | 616 (27h) | 297 (26h) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
 | 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,001 (2d) | 106 (2d) | 751 (2d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (3d) | 848 (3d) | 1,050 (3d) | – |
 | 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (4d) | 315 (4d) | 66 (4d) | – |
@@ -25,7 +28,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-14 | Ewa Wisnierska, sucked into a thunderstorm higher than Evere | 43 (6d) | 43 (6d) | 60 (6d) | – |
 | 2026-12-13 | Quecreek Mine, nine miners trapped by a flood 240 feet down  | – | – | – | – |
 | 2026-12-12 | Shackleton's Endurance, 28 men stranded in the Antarctic ice | 144 (8d) | 49 (8d) | 127 (8d) | – |
-| 2026-12-10 | Baby Jessica, 58 hours trapped in a Texas well (1987) | – | – | – | – |
 
 ## What worked and what didn't
 
@@ -45,7 +47,7 @@ Under about 200 views the differences are mostly noise. Trust patterns that hold
 
 ## Problems that keep coming back
 
-- Rushed voice: 5 of the last 5 nights
+- Rushed voice: 4 of the last 5 nights
 - Voice words off on lines without numbers: 5 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
