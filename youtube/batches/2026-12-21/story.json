@@ -1,0 +1,736 @@
+{
+ "story": "Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)",
+ "summary": "A rockfall injures a cave researcher about 3,000 feet inside Germany's deepest cave, and more than 700 rescuers spend eleven days carrying him out by hand.",
+ "date": "2026-12-21",
+ "lessons_applied": [
+  "Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; last night was a deep-sea diver, so not the same sub-type.",
+  "All three titles share the same core number (3,000 Feet) so the parts read as one series, aimed at the Part 2 drop seen on Ada Blackjack and Pisces III.",
+  "Kept every part near 150 words with 1 or 2 short sentences per beat and '...' in reveal lines, because rushed voice showed up 5 of the last 5 nights.",
+  "Only two hard names spelled out in spoken (Westhauser, Riesending), because words-off lines keep showing up."
+ ],
+ "experiment": {
+  "change": "Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels like the same story the viewer just watched.",
+  "why": "Part 2 views drop hard on several nights (Ada Blackjack 106 vs 1,001, Pisces III 264 vs 1,063); score it by the Part 2 / Part 1 view ratio against Dec 15, 17, 18 and 19. Last two experiments were Part 1 hooks, so this is a new change."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Riesending_Cave_rescue",
+  "https://en.wikipedia.org/wiki/Riesending_Cave",
+  "https://www.npr.org/sections/thetwo-way/2014/06/19/323706156/injured-german-cave-researcher-rescued-after-2-week-ordeal",
+  "https://www.cbsnews.com/amp/news/germany-cave-rescue-brings-johann-westhauser-back",
+  "https://www.irishtimes.com/news/world/europe/doctor-descends-vast-bavarian-cave-to-treat-injured-man-1.1827328",
+  "https://www.aljazeera.com/amp/news/2014/6/20/trapped-german-caver-rescued-after-12-days",
+  "https://www.nzherald.co.nz/world/rescuers-will-take-a-week-to-bring-brain-injured-caver-to-surface/BZDNKFWNZZX5YHVOD5RYI7OGAI/"
+ ],
+ "check": [
+  "Companion's climb out: Wikipedia says about 10 hours over 6 km; NPR and the Irish Times say about 12 hours. Script says 'about twelve hours'.",
+  "Cave temperature: NZ Herald says 3 C, Irish Times says 4 C. Script says 'about three degrees' and 'just above freezing'.",
+  "Depth of the cave: 1,148 m (Wikipedia, Al Jazeera) vs about 1,180 m (Irish Times); the accident was about 1,000 m down.",
+  "Entrance drop: Irish Times says the cave starts with a 300 m sheer drop (script: 'nearly a thousand feet'); not on Wikipedia.",
+  "Time trapped: 11 days 10 hours 40 minutes (NYT via NPR); headlines say 11, 12 or 'two weeks'. Script says 'more than eleven days'.",
+  "Doctors: the Irish Times says an Austrian doctor was expected to reach him around midnight on June 8; Wikipedia says the first physician (Martin Göksu) reached him on the evening of June 11. Script uses June 11.",
+  "Discovery: Wikipedia says found 1995/1996 by others, with Westhauser among the first explorers (2002); Al Jazeera calls him one of its discoverers. Script only says he knew it better than almost anyone."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Johann Westhauser is hit by a rockfall about 1,000 m down in Riesending Cave, and one friend starts the 12-hour climb out for help.",
+   "titles": [
+    "He Was Trapped 3,000 Feet Inside a Mountain (Part 1)",
+    "A Rock Hit Him 3,000 Feet Underground (Part 1)",
+    "Germany's Deepest Cave Trapped the Man Who Knew It Best (Part 1)"
+   ],
+   "description": "In June 2014, physicist and caver Johann Westhauser, 52, climbed into Riesending, Germany's deepest cave, with two friends. It was a cave he had spent years exploring. At about 1:30 in the morning, roughly 1,000 metres (3,280 feet) underground, a rockfall hit him in the head while he hung on a rope. He was alive but could not climb, and there was no phone or radio that deep. One friend stayed with him, and the other began a climb of about 12 hours back to the surface. Would anyone reach him in time?\n\nPart 1 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "cave",
+    "caverescue",
+    "riesending",
+    "germany",
+    "alps",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He was trapped three thousand feet inside a mountain.",
+     "spoken": "He was trapped... three thousand feet inside a mountain.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3280,
+      "unit": "FT",
+      "sub": "about 1,000 m underground"
+     }
+    },
+    {
+     "text": "And he knew this cave better than almost anyone.",
+     "spoken": "And he knew this cave... better than almost anyone.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "June, twenty fourteen. The Bavarian Alps, near the Austrian border.",
+     "spoken": "June, twenty fourteen. The Bavarian Alps, near the Austrian border.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": "Untersberg, 2014"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "cave entrance, 5,900 ft up"
+     }
+    },
+    {
+     "text": "Johann Westhauser is fifty-two, a physicist from Stuttgart. With two friends, he climbs into Riesending, Germany's deepest cave.",
+     "spoken": "Yohan West-how-zer is fifty-two, a physicist from Stuttgart. With two friends, he climbs into Reez-en-ding, Germany's deepest cave.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "Riesending Cave"
+     }
+    },
+    {
+     "text": "It opens with a sheer drop of nearly a thousand feet.",
+     "spoken": "It opens with a sheer drop... of nearly a thousand feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 984,
+      "unit": "FT",
+      "sub": "the 300 m entrance drop"
+     }
+    },
+    {
+     "text": "They go deeper for hours, through narrow, slimy passages. The air is just above freezing.",
+     "spoken": "They go deeper for hours, through narrow, slimy passages. The air is just above freezing.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "At one thirty in the morning, Johann is hanging on a rope, about three thousand feet down.",
+     "spoken": "At one thirty in the morning, Johann is hanging on a rope... about three thousand feet down.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3280,
+      "unit": "FT",
+      "sub": "about 1,000 m down"
+     }
+    },
+    {
+     "text": "Then a rock breaks loose above him.",
+     "spoken": "Then... a rock breaks loose above him.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "ROCKFALL"
+    },
+    {
+     "text": "It hits his head. He's alive, but badly hurt. He can't climb.",
+     "spoken": "It hits his head. He's alive... but badly hurt. He can't climb.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3280,
+      "unit": "FT",
+      "sub": "no way to climb out"
+     }
+    },
+    {
+     "text": "There's no phone down here. No radio.",
+     "spoken": "There's no phone down here. No radio.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "NO SIGNAL"
+    },
+    {
+     "text": "One friend stays with him. The other starts climbing out, alone, to get help.",
+     "spoken": "One friend stays with him. The other starts climbing out, alone, to get help.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "For a fit caver, the climb out takes about twelve hours.",
+     "spoken": "For a fit caver, the climb out... takes about twelve hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3280,
+      "unit": "FT",
+      "sub": "6 km of passages to the exit"
+     }
+    },
+    {
+     "text": "And nobody up there knows yet.",
+     "spoken": "And nobody up there... knows yet.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "lamp_face",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Rescuers reach Johann, a doctor diagnoses a brain injury, and they decide the only way out is to carry him by hand.",
+   "titles": [
+    "3,000 Feet Down With a Brain Injury. The Only Way Out Is Up (Part 2)",
+    "They Had to Carry Him 3,000 Feet Up By Hand (Part 2)",
+    "Rescuers Sent Texts Through Solid Rock to Save Him (Part 2)"
+   ],
+   "description": "Johann Westhauser lies injured about 3,000 feet inside Germany's deepest cave while his friend climbs out to raise the alarm. That evening the first teams go in, sending text messages to the surface through solid rock. They reach him the next morning, but he is too hurt to move. The cave is only about 3 degrees Celsius, and a doctor who reaches him on June 11 finds a brain injury. With no machines possible, the rescuers make a plan to carry him out by hand. How long can that take?\n\nPart 2 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "cave",
+    "caverescue",
+    "riesending",
+    "germany",
+    "alps",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Three thousand feet down, with a head injury, and the only way out is up.",
+     "spoken": "Three thousand feet down, with a head injury... and the only way out, is up.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 1,
+      "unit": "",
+      "sub": "Sunday, June 8"
+     }
+    },
+    {
+     "text": "His friend climbs for about twelve hours. In daylight, he calls for help.",
+     "spoken": "His friend climbs for about twelve hours. In daylight, he calls for help.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "That evening, eleven rescuers go in.",
+     "spoken": "That evening, eleven rescuers go in.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 1,
+      "unit": "",
+      "sub": "the first teams enter"
+     }
+    },
+    {
+     "text": "They talk to the surface by text message, sent through solid rock.",
+     "spoken": "They talk to the surface by text message... sent through solid rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "TEXTS THROUGH ROCK"
+    },
+    {
+     "text": "Just before six the next morning, they reach Johann. He's too hurt to move.",
+     "spoken": "Just before six the next morning, they reach Johann. He's too hurt to move.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 2,
+      "unit": "",
+      "sub": "Monday, June 9"
+     }
+    },
+    {
+     "text": "It's about three degrees Celsius down here. With a head wound, cold is one of the biggest dangers.",
+     "spoken": "It's about three degrees Celsius down here. With a head wound... cold is one of the biggest dangers.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "A doctor has to climb down. The first one reaches him on June eleventh.",
+     "spoken": "A doctor has to climb down. The first one reaches him... on June eleventh.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 4,
+      "unit": "",
+      "sub": "Wednesday, June 11"
+     }
+    },
+    {
+     "text": "It's a brain injury. He could start bleeding inside his skull at any time.",
+     "spoken": "It's a brain injury. He could start bleeding inside his skull... at any time.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "BRAIN INJURY"
+    },
+    {
+     "text": "So they decide to carry him out. By hand.",
+     "spoken": "So they decide... to carry him out. By hand.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "No engines. No machines. Just ropes, bolts, and people.",
+     "spoken": "No engines. No machines. Just ropes, bolts... and people.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 5,
+      "unit": "",
+      "sub": "the plan is set"
+     }
+    },
+    {
+     "text": "They strap him to a stretcher, wrapped in a sleeping bag and foam to keep him warm.",
+     "spoken": "They strap him to a stretcher, wrapped in a sleeping bag and foam, to keep him warm.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "A fit caver gets out in twelve hours.",
+     "spoken": "A fit caver gets out in twelve hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Carrying Johann, it could take a week.",
+     "spoken": "Carrying Johann... it could take a week.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 6,
+      "unit": "",
+      "sub": "Friday, June 13: the haul begins"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "More than 700 rescuers from five countries haul Johann up through the shafts, and he reaches daylight after more than eleven days.",
+   "titles": [
+    "700 People Carried Him 3,000 Feet Out of a Cave (Part 3)",
+    "After 11 Days 3,000 Feet Down, He Saw Daylight (Part 3)",
+    "The Cave Nearly Killed Him. He Went Back (Part 3)"
+   ],
+   "description": "Johann Westhauser, injured by a rockfall about 3,000 feet down in Riesending Cave, has to be carried out on a stretcher. Rescuers came from Germany, Italy, Austria, Switzerland and Croatia, and more than 700 people took part, with up to 60 inside the cave at once. In the vertical shafts, they used their own bodies as counterweights. On June 19, 2014, at 11:44 in the morning, he reached the surface after more than eleven days and was flown to a trauma hospital in Murnau. Police sealed the cave entrance, and by 2016 Johann had recovered and was exploring caves again.\n\nPart 3 of 3. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "cave",
+    "caverescue",
+    "riesending",
+    "germany",
+    "alps",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "One injured man, three thousand feet down, and a week of climbing to bring him home.",
+     "spoken": "One injured man, three thousand feet down... and a week of climbing, to bring him home.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 6,
+      "unit": "",
+      "sub": "Friday, June 13"
+     }
+    },
+    {
+     "text": "Rescuers pour in from Italy, Austria, Switzerland and Croatia. Many are cavers themselves.",
+     "spoken": "Rescuers pour in from Italy, Austria, Switzerland, and Croatia. Many are cavers themselves.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "RESCUERS FROM 5 COUNTRIES"
+    },
+    {
+     "text": "In the end, more than seven hundred people take part.",
+     "spoken": "In the end... more than seven hundred people take part.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 8,
+      "unit": "",
+      "sub": "the stretcher keeps rising"
+     }
+    },
+    {
+     "text": "Up to sixty of them are inside the mountain at the same time.",
+     "spoken": "Up to sixty of them are inside the mountain, at the same time.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "In the vertical shafts, rescuers hang on the other end of the rope, using their own bodies as counterweights.",
+     "spoken": "In the vertical shafts, rescuers hang on the other end of the rope... using their own bodies as counterweights.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "NO MACHINES"
+    },
+    {
+     "text": "On the last night, they stop five hundred ninety feet below the surface.",
+     "spoken": "On the last night, they stop... five hundred ninety feet below the surface.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 11,
+      "unit": "",
+      "sub": "Wednesday night, 590 ft to go"
+     }
+    },
+    {
+     "text": "Thursday morning, June nineteenth, they start the final climb.",
+     "spoken": "Thursday morning, June nineteenth, they start the final climb.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 12,
+      "unit": "",
+      "sub": "Thursday, June 19"
+     }
+    },
+    {
+     "text": "At eleven forty-four, Johann Westhauser comes out into daylight.",
+     "spoken": "At eleven forty-four... Yohan West-how-zer comes out, into daylight.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": "11:44 am"
+     }
+    },
+    {
+     "text": "He had been trapped for more than eleven days.",
+     "spoken": "He had been trapped... for more than eleven days.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 12,
+      "unit": "",
+      "sub": "trapped since June 8"
+     }
+    },
+    {
+     "text": "A helicopter flies him to a trauma hospital in Murnau.",
+     "spoken": "A helicopter flies him to a trauma hospital in Moor-now.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "day",
+      "weather": "clear",
+      "subject": "plane",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Police sealed the cave's entrance. Now you need a special permit to go in.",
+     "spoken": "Police sealed the cave's entrance. Now you need a special permit, to go in.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "ENTRANCE SEALED"
+    },
+    {
+     "text": "And Johann? He recovered.",
+     "spoken": "And Johann? He recovered.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "By twenty sixteen, he was exploring caves again.",
+     "spoken": "By twenty sixteen... he was exploring caves again.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -24,3 +24,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: Part 1 spoils the survival in beat 2 ("And he lived.") so the hook is how, copying Perseus' "Only one came up" (a top-two night) and the spoiled-outcome hooks on big survival Shorts; last night's fate-twist tease is not repeated.
 - Also: back to deep water and a lone person cut off (Pisces III / Perseus pattern), all three parts 145 to 148 words with "..." in reveal lines, only two hard names (Lemmons, Yoo-ah-sah) spelled out in spoken.
 - Next night: compare Part 1 views and Part 3 / Part 1 ratio with Dec 17 and Dec 19; check every part is under 60 s and "rushed" count drops below last night's.
+
+## 2026-12-21 (Johann Westhauser, Riesending Cave rescue)
+- Experiment: all three first titles repeat the same headline number ("3,000 Feet") and Part 2 opens by restating it, to fight the Part 2 drop (Ada 106 vs 1,001, Pisces III 264 vs 1,063). New change; the last two nights tested Part 1 hooks.
+- Also: back to a caver trapped deep underground (user asked for more caving; Bushman's Hole pattern, and the claustrophobic "trapped in a cave" stories that go viral, like Nutty Putty); parts 146 to 156 words, short beats, "..." in reveal lines; only Westhauser and Riesending spelled out.
+- Next night: compare the Part 2 / Part 1 ratio with Dec 15, 17, 18 and 19; check rushed and words-off counts. Pick a non-cave sub-type (deep water, wreck or mine) or a different underground type.
