@@ -1,0 +1,685 @@
+{
+ "story": "Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)",
+ "summary": "An earthquake buries three miners nearly a kilometre down; two survive in a crushed steel basket on one muesli bar and dripping water until rescuers tunnel through rock five times harder than concrete.",
+ "date": "2026-12-22",
+ "lessons_applied": [
+  "Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each night.",
+  "Part 1 opens on a strange human detail (two men sharing one muesli bar) with the depth inside the same sentence.",
+  "First titles copy the Perseus pattern that pulled 1,000+ views on all three parts: a hard count of men, then who came out.",
+  "Parts cut to about 135 to 150 words with fewer '...' pauses, because all three Riesending parts ran over 60 seconds (62 to 67)."
+ ],
+ "experiment": {
+  "change": "Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count.",
+  "why": "Recent hooks tested the fate twist (Dec 19) and a spoiled outcome (Dec 20); viral survival Shorts often open on one odd, concrete object. Score it by Part 1 views against Dec 17, 19 and 20. Last night's experiment was titles, so this is not a repeat."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Beaconsfield_Mine_collapse",
+  "https://www.aljazeera.com/news/2006/5/9/trapped-australian-miners-rescued",
+  "https://theconversation.com/one-of-the-beaconsfield-miners-has-died-his-story-hooked-the-nation-for-20-years-296259",
+  "https://knowledge.aidr.org.au/resources/industrial-beaconsfield-mine-tasmania",
+  "https://australiangeographic.com.au/?p=21704"
+ ],
+ "check": [
+  "Collapse time: The Conversation says 9:23 pm, Wikipedia says 9:26 pm. The script says 'just after nine at night'; the art label says 9:23 PM.",
+  "Quake size: Wikipedia and Australian Geographic give about 2.3; not used in the script.",
+  "Depth: AIDR gives 925 m; other outlets say about 1 km. Script uses 'three thousand feet' (925 m is about 3,035 ft).",
+  "Basket space: Australian Geographic gives 1.5 'cubic' metres but describes it as floor area; script says one and a half square metres.",
+  "Todd Russell's death: The Conversation (Nov 11, 2026) says he died at 54 after a long illness. Only one outlet checked for this; confirm before relying on the exact date."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "An earthquake brings the rock down at Beaconsfield; Larry Knight is killed and Webb and Russell are pinned in a crushed basket, presumed dead.",
+   "titles": [
+    "17 Men Went Underground. 3 Didn't Come Up (Part 1)",
+    "Buried 3,000 Feet Down With One Muesli Bar (Part 1)",
+    "The Earthquake That Buried Two Miners Alive (Part 1)"
+   ],
+   "description": "On the night of April 25, 2006, a small earthquake shook the Beaconsfield gold mine in Tasmania, Australia. Seventeen men were working underground. About 925 metres down, Brant Webb and Todd Russell were in a steel basket on the arm of a telehandler, with Larry Knight driving below them, when the rock came down. Fourteen men escaped. Three were missing, and the town feared the worst. What nobody knew was that two of them were still alive. How long could they last?\n\nPart 1 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minecollapse",
+    "mining",
+    "trappedunderground",
+    "beaconsfield",
+    "tasmania",
+    "australia",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Buried three thousand feet down, two miners shared one muesli bar.",
+     "spoken": "Buried three thousand feet down, two miners shared one muesli bar.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3035,
+      "unit": "FT",
+      "sub": "925 m below the surface"
+     }
+    },
+    {
+     "text": "And up top, everyone thought they were dead.",
+     "spoken": "And up top... everyone thought they were dead.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "April twenty-fifth, two thousand six. Beaconsfield gold mine, on the island of Tasmania, Australia.",
+     "spoken": "April twenty-fifth, two thousand six. Beaconsfield gold mine, on the island of Tasmania, Australia.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Beaconsfield, 2006"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3035,
+      "unit": "FT",
+      "sub": "the 925 m level"
+     }
+    },
+    {
+     "text": "Brant Webb, thirty-seven, and Todd Russell, thirty-four, stand in a steel basket on a machine's arm. They're fixing steel mesh to the rock.",
+     "spoken": "Brant Webb, thirty-seven, and Todd Russell, thirty-four, stand in a steel basket on a machine's arm. They're fixing steel mesh to the rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Below them, Larry Knight, forty-four, drives the machine.",
+     "spoken": "Below them, Larry Knight, forty-four, drives the machine.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Seventeen men are underground. Just after nine at night, a small earthquake hits.",
+     "spoken": "Seventeen men are underground. Just after nine at night... a small earthquake hits.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3035,
+      "unit": "FT",
+      "sub": "17 men underground"
+     },
+     "tag": "EARTHQUAKE"
+    },
+    {
+     "text": "The rock above them comes down. Tonnes of it.",
+     "spoken": "The rock above them... comes down. Tonnes of it.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Larry Knight is killed.",
+     "spoken": "Larry Knight is killed.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Webb and Russell are pinned in the crushed basket, under loose, packed rock. Their space is one and a half square metres.",
+     "spoken": "Webb and Russell are pinned in the crushed basket, under loose, packed rock. Their space is one and a half square metres.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3035,
+      "unit": "FT",
+      "sub": "buried under tonnes of rock"
+     },
+     "tag": "PINNED IN THE BASKET"
+    },
+    {
+     "text": "Fourteen men get out. Three are missing, somewhere under the rockfall.",
+     "spoken": "Fourteen men get out. Three are missing, somewhere under the rockfall.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Nobody up there knows that two of them... are still breathing.",
+     "spoken": "Nobody up there knows that two of them... are still breathing.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3035,
+      "unit": "FT",
+      "sub": "presumed dead"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "In the dark they live on dripping water and one muesli bar until rescuers hear their voices on day six, behind rock five times harder than concrete.",
+   "titles": [
+    "They Heard Voices Coming From Inside the Rock (Part 2)",
+    "Buried 3,000 Feet Down, Everyone Thought They Were Dead (Part 2)",
+    "One Muesli Bar, Two Miners, Six Days in the Dark (Part 2)"
+   ],
+   "description": "Two miners were buried alive almost a kilometre under Tasmania, and everyone above thought they were dead. In the dark, Brant Webb and Todd Russell cut at the rubble with utility knives, caught dripping water in their helmets and shared a single muesli bar. A remote-controlled loader dug into the rockfall and found the body of their workmate Larry Knight. Then, on the sixth day, two rescuers heard voices inside the rock. But between them stood rock five times harder than concrete. Could anyone reach them?\n\nPart 2 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minecollapse",
+    "mining",
+    "trappedunderground",
+    "beaconsfield",
+    "tasmania",
+    "australia",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Two miners, buried alive, and the world thinks they're dead.",
+     "spoken": "Two miners, buried alive... and the world thinks they're dead.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "925 m underground"
+     }
+    },
+    {
+     "text": "In total darkness, they cut themselves free of the rubble with utility knives.",
+     "spoken": "In total darkness, they cut themselves free of the rubble with utility knives.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They catch water dripping through the rock in their helmets, and drink it.",
+     "spoken": "They catch water dripping through the rock... in their helmets, and drink it.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "rain",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "no food yet"
+     }
+    },
+    {
+     "text": "Their only food is one muesli bar. They eat it in small pieces. Part of Russell's half falls out of his pocket, and it's gone.",
+     "spoken": "Their only food is one muesli bar. They eat it in small pieces. Part of Russell's half falls out of his pocket... and it's gone.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "ONE MUESLI BAR"
+    },
+    {
+     "text": "Above them, a remote-controlled loader with two cameras digs into the rockfall.",
+     "spoken": "Above them, a remote-controlled loader with two cameras digs into the rockfall.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "search goes on"
+     }
+    },
+    {
+     "text": "It finds Larry Knight's body.",
+     "spoken": "It finds Larry Knight's body.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Day six. Five forty-five p.m. Rescuers Pat Ball and Steve Saltmarsh stop and listen.",
+     "spoken": "Day six. Five forty-five p.m. Rescuers Pat Ball and Steve Saltmarsh stop... and listen.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "April 30, 2006"
+     }
+    },
+    {
+     "text": "Voices. Coming from inside the rock.",
+     "spoken": "Voices... coming from inside the rock.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Webb and Russell are alive, after five nights under the rock.",
+     "spoken": "Webb and Russell are alive... after five nights under the rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They're shouting: \"We're in here!\"",
+     "spoken": "They're shouting... We're in here!",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "found alive"
+     },
+     "tag": "FOUND ALIVE"
+    },
+    {
+     "text": "But between them and the rescuers is quartz, rock five times harder than concrete.",
+     "spoken": "But between them and the rescuers... is quartz, rock five times harder than concrete.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "And if they drill too fast... the roof could come down on them.",
+     "spoken": "And if they drill too fast... the roof could come down on them.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "still trapped"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Rescuers feed them through a pipe, tunnel sixteen metres through hard rock, and on May 9 the two men walk out and flip their tags to safe.",
+   "titles": [
+    "14 Days Buried Alive, Then They Clocked Off (Part 3)",
+    "The Rescue Tunnel Through Rock Harder Than Concrete (Part 3)",
+    "They Walked Out of the Mine on Their Own Feet (Part 3)"
+   ],
+   "description": "Found alive after six days, Brant Webb and Todd Russell still had to wait while rescuers fed them through a plastic pipe about 90 mm wide: water, food, letters from home and two iPods. A large drill bored a shaft, then miners cut a 16-metre tunnel sideways through hard rock. At 4:27 a.m. on May 9, 2006, they broke through. Webb and Russell walked out of the lift on their own and flipped their safety tags to safe. Russell went to Larry Knight's funeral hours later. He died in November 2026, aged 54.\n\nPart 3 of 3. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minecollapse",
+    "mining",
+    "trappedunderground",
+    "beaconsfield",
+    "tasmania",
+    "australia",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "They've been found alive. Now rescuers have to cut through solid rock to reach them.",
+     "spoken": "They've been found alive. Now rescuers have to cut through solid rock... to reach them.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "925 m underground"
+     }
+    },
+    {
+     "text": "First, they drill a hole about ninety millimetres wide and line it with a plastic pipe.",
+     "spoken": "First, they drill a hole about ninety millimetres wide, and line it with a plastic pipe.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Down it go water, food, dry clothes, letters from home, and two iPods.",
+     "spoken": "Down it go water, food, dry clothes, letters from home, and two iPods.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 7,
+      "unit": "DAYS",
+      "sub": "supplies through the pipe"
+     },
+     "tag": "LIFELINE PIPE"
+    },
+    {
+     "text": "One is loaded with Foo Fighters.",
+     "spoken": "One is loaded with Foo Fighters.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then a big drill bores a shaft, and miners cut sixteen metres sideways through hard rock.",
+     "spoken": "Then a big drill bores a shaft, and miners cut sixteen metres sideways, through hard rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 10,
+      "unit": "DAYS",
+      "sub": "tunnel creeping forward"
+     }
+    },
+    {
+     "text": "May ninth. Four twenty-seven a.m. After fourteen nights, rescuers break through.",
+     "spoken": "May ninth. Four twenty-seven a.m. After fourteen nights... rescuers break through.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": "May 9, 2006"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 14,
+      "unit": "DAYS",
+      "sub": "14 nights underground"
+     }
+    },
+    {
+     "text": "Webb and Russell ride the lift up and walk out on their own feet, fists in the air.",
+     "spoken": "Webb and Russell ride the lift up... and walk out on their own feet, fists in the air.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 14,
+      "unit": "DAYS",
+      "sub": "out at 5:58 a.m."
+     }
+    },
+    {
+     "text": "Then they do what every miner does at the end of a shift.",
+     "spoken": "Then they do what every miner does at the end of a shift.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They flip their tags on the board to safe.",
+     "spoken": "They flip their tags on the board... to safe.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 14,
+      "unit": "DAYS",
+      "sub": "both men safe"
+     },
+     "tag": "SAFE"
+    },
+    {
+     "text": "Hours later, Russell is at Larry Knight's funeral.",
+     "spoken": "Hours later, Russell is at Larry Knight's funeral.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "This November, Todd Russell died. He was fifty-four.",
+     "spoken": "This November, Todd Russell died. He was fifty-four.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They went to work one night, and clocked off fourteen days later.",
+     "spoken": "They went to work one night... and clocked off fourteen days later.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 14,
+      "unit": "DAYS",
+      "sub": "April 25 to May 9, 2006"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}

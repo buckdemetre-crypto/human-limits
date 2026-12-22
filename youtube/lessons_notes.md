@@ -29,3 +29,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: all three first titles repeat the same headline number ("3,000 Feet") and Part 2 opens by restating it, to fight the Part 2 drop (Ada 106 vs 1,001, Pisces III 264 vs 1,063). New change; the last two nights tested Part 1 hooks.
 - Also: back to a caver trapped deep underground (user asked for more caving; Bushman's Hole pattern, and the claustrophobic "trapped in a cave" stories that go viral, like Nutty Putty); parts 146 to 156 words, short beats, "..." in reveal lines; only Westhauser and Riesending spelled out.
 - Next night: compare the Part 2 / Part 1 ratio with Dec 15, 17, 18 and 19; check rushed and words-off counts. Pick a non-cave sub-type (deep water, wreck or mine) or a different underground type.
+
+## 2026-12-22 (Beaconsfield mine collapse, Webb and Russell, 14 days)
+- Experiment: Part 1 hook leads with a strange human object ("two miners shared one muesli bar") instead of a bare depth or death count, the odd-detail opener common on viral survival Shorts. Score by Part 1 views vs Dec 17, 19, 20.
+- Also: mine collapse after last night's cave (sub-type change); Part 1 first title copies Perseus ("17 Men Went Underground. 3 Didn't Come Up"); parts cut to 134/142/148 words with fewer "..." because Riesending ran 62 to 67 s.
+- Next night: check all parts land at 55 to 60 s at this length; compare Part 2 / Part 1 ratio with Dec 21's same-number titles. Pick a cave dive or deep water next, not a mine.
