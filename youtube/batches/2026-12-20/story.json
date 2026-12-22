@@ -1,0 +1,710 @@
+{
+ "story": "Chris Lemons, thirty minutes on the North Sea floor without air (2012)",
+ "summary": "A saturation diver's lifeline snaps 300 feet down when his ship drifts away; he is found unconscious half an hour later and wakes up.",
+ "date": "2026-12-20",
+ "lessons_applied": [
+  "Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.",
+  "Part 1 opens like Perseus ('Only one came up'): the outcome is given away on purpose and the hook is how.",
+  "Every part kept near 145 words with short beats and '...' in reveal lines, because rushed voice showed up 5 of 5 nights and Part 3 ran 64 seconds last night.",
+  "Fewer hard names (only Lemons and Yuasa spelled out in spoken) and no spelled-out full dates, because words-off lines keep showing up."
+ ],
+ "experiment": {
+  "change": "Part 1 gives away the survival in beat 2 ('And he lived.') so the question is how, instead of last night's fate-twist tease.",
+  "why": "Perseus Part 1 ('Only one came up') is a top-two night, and spoiled-outcome hooks are common on big survival Shorts; compare Part 1 views and Part 3 / Part 1 ratio with Dec 17 and Dec 19."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Last_Breath_(2019_film)",
+  "https://www.cbc.ca/radio/thecurrent/lemons-diving-survival-story-1.7487922",
+  "https://www.businessinsider.in/a-diver-survived-more-than-30-minutes-at-the-bottom-of-the-north-sea-after-his-oxygen-cord-was-severed-in-an-oil-rig-repair-job-gone-horribly-wrong/articleshow/69270953.cms",
+  "https://www.cadc.ca/blog/?p=258",
+  "https://forum.gcaptain.com/t/incident-timeline-bibby-offshore-dsv-loses-dp-in-30-knots-with-divers-below/8559",
+  "https://www.nbc.com/nbc-insider/where-are-the-real-divers-from-last-breath-rescue-mission-now"
+ ],
+ "check": [
+  "Bailout gas: Wikipedia says about 5 minutes, Business Insider 6, CBC 8 or 9. Story says 'about five'.",
+  "Time cut off: most sources say about 30 minutes; some say up to 38 or 40. Story says about thirty.",
+  "Depth: official incident summary says 91 m (about 300 ft); press says 100 m / 330 to 338 ft. Story says three hundred feet.",
+  "Years diving afterwards: CBC says 10 more years, NBC 11. Story says ten more years.",
+  "Who revived him is told differently (Yuasa mouth-to-mouth vs. breathing on arrival in the incident summary), so the story only says he woke up.",
+  "The quote 'I resigned myself quite quickly' is from CBC's account of his book; check exact wording."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "The ship's positioning fails in a gale and drags Chris Lemons until his lifeline snaps 300 feet down.",
+   "titles": [
+    "He Lay 300 Feet Underwater With No Air for 30 Minutes (Part 1)",
+    "His Lifeline Snapped 300 Feet Down. He Lived (Part 1)",
+    "One Hose Kept Him Alive. Then the Ship Drifted (Part 1)"
+   ],
+   "description": "Three hundred feet under the North Sea, one hose brings a diver everything he needs to live. Then the ship above him starts to drift.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "diving",
+    "ocean",
+    "northsea",
+    "saturationdiving",
+    "deepsea",
+    "rescue",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He spent thirty minutes on the seabed with no air.",
+     "spoken": "He spent thirty minutes... on the seabed... with no air.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 300,
+      "unit": "FT",
+      "sub": "91 m down, North Sea"
+     }
+    },
+    {
+     "text": "And he lived.",
+     "spoken": "And he... lived.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "September, twenty twelve. The North Sea, in rough weather.",
+     "spoken": "September, twenty twelve. The North Sea, in rough weather.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "North Sea, 2012"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "the surface, rough seas"
+     }
+    },
+    {
+     "text": "Chris Lemons is thirty-two, a saturation diver. He lives for weeks at a time, sealed in a pressure chamber on a ship called Bibby Topaz.",
+     "spoken": "Chris Lemmons is thirty-two, a saturation diver. He lives for weeks at a time, sealed in a pressure chamber, on a ship called, Bibby Topaz.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": "Bibby Topaz"
+     }
+    },
+    {
+     "text": "He and his partner, Dave Yuasa, ride a diving bell three hundred feet down, to work on a steel structure on the seabed.",
+     "spoken": "He and his partner, Dave Yoo-ah-sah, ride a diving bell three hundred feet down, to work on a steel structure on the seabed.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 300,
+      "unit": "FT",
+      "sub": "the bell reaches the seabed"
+     }
+    },
+    {
+     "text": "Everything comes down one hose, the umbilical. His breathing gas, hot water for his suit, power for his light, and his radio.",
+     "spoken": "Everything comes down one hose... the umbilical. His breathing gas, hot water for his suit, power for his light, and his radio.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "ONE HOSE. EVERYTHING."
+    },
+    {
+     "text": "Up top, the wind is blowing thirty knots, and the seas are rough.",
+     "spoken": "Up top, the wind is blowing thirty knots... and the seas are rough.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "30-knot wind at the surface"
+     }
+    },
+    {
+     "text": "Then the system holding the ship in place fails.",
+     "spoken": "Then... the system holding the ship in place, fails.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "POSITIONING FAILURE"
+    },
+    {
+     "text": "Bibby Topaz starts drifting. And it drags both divers across the seabed.",
+     "spoken": "Bibby Topaz starts drifting. And it drags both divers, across the seabed.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 300,
+      "unit": "FT",
+      "sub": "dragged by the drifting ship"
+     }
+    },
+    {
+     "text": "Chris's hose catches on the side of the steel. The ship keeps moving.",
+     "spoken": "Chris's hose catches on the side of the steel. The ship keeps moving.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 300,
+      "unit": "FT",
+      "sub": "hose snagged on the structure"
+     }
+    },
+    {
+     "text": "The hose stretches tight.",
+     "spoken": "The hose... stretches tight.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then it snaps.",
+     "spoken": "Then... it snaps.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "UMBILICAL SNAPPED"
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Alone on the seabed with about five minutes of gas and rescue thirty minutes away, Chris curls up and blacks out.",
+   "titles": [
+    "5 Minutes of Air. Rescue Was 30 Minutes Away (Part 2)",
+    "His Partner Got Within Reach. Then the Ship Pulled Him Away (Part 2)",
+    "Alone on the Seabed, 300 Feet Down, in the Dark (Part 2)"
+   ],
+   "description": "His hose is gone, his light is gone, and the ship can't come back for half an hour. Chris Lemons has about five minutes of gas.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "diving",
+    "ocean",
+    "northsea",
+    "saturationdiving",
+    "deepsea",
+    "rescue",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "His hose is gone. All he has left is about five minutes of gas on his back.",
+     "spoken": "His hose is gone. All he has left, is about five minutes of gas on his back.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "GAS LEFT",
+      "value": 5,
+      "unit": "MIN",
+      "sub": "emergency tank on his back"
+     }
+    },
+    {
+     "text": "No light. No radio. No hot water in his suit. Just cold and black.",
+     "spoken": "No light. No radio. No hot water, in his suit. Just cold... and black.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "NO RADIO CONTACT"
+    },
+    {
+     "text": "Dave swims back for him, until his own hose runs out. Just short.",
+     "spoken": "Dave swims back for him... until his own hose runs out. Just short.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "GAS LEFT",
+      "value": 5,
+      "unit": "MIN",
+      "sub": "Dave can't reach him"
+     }
+    },
+    {
+     "text": "Then the drifting ship drags Dave away too.",
+     "spoken": "Then the drifting ship, drags Dave away too.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Chris climbs back on top of the structure, searching the black water for any light, any sign of the ship.",
+     "spoken": "Chris climbs back on top of the structure, searching the black water, for any light, any sign of the ship.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Nothing.",
+     "spoken": "Nothing.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "ALONE ON THE SEABED"
+    },
+    {
+     "text": "On deck, the crew fights to steer the ship by hand. They know they can't reach him for at least thirty minutes.",
+     "spoken": "On deck, the crew fights to steer the ship by hand. They know they can't reach him, for at least thirty minutes.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "His tank holds about five.",
+     "spoken": "His tank holds... about five.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "GAS LEFT",
+      "value": 5,
+      "unit": "MIN",
+      "sub": "rescue: at least 30 min away"
+     }
+    },
+    {
+     "text": "Chris curls up on the cold steel, where he thinks he's most likely to be found.",
+     "spoken": "Chris curls up on the cold steel, where he thinks he's most likely to be found.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He thinks about the things he'll never do. Like having children.",
+     "spoken": "He thinks about the things he'll never do. Like having children.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Later he wrote, \"I resigned myself quite quickly.\"",
+     "spoken": "Later he wrote... I resigned myself, quite quickly.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then his last gas runs out.",
+     "spoken": "Then... his last gas runs out.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "GAS LEFT",
+      "value": 0,
+      "unit": "MIN",
+      "sub": "bailout empty"
+     }
+    },
+    {
+     "text": "And everything goes dark.",
+     "spoken": "And everything... goes dark.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "GAS LEFT",
+      "value": 0,
+      "unit": "MIN",
+      "sub": "unconscious, 300 ft down"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "The crew expects a body, but after about thirty minutes without gas Chris wakes up, and goes back to diving.",
+   "titles": [
+    "They Expected a Body. Then the Diver Woke Up (Part 3)",
+    "30 Minutes Without Air at 300 Feet. Then He Opened His Eyes (Part 3)",
+    "Doctors Still Can't Fully Explain How He Survived (Part 3)"
+   ],
+   "description": "After half an hour cut off on the seabed, the crew thought they were recovering a body. Chris Lemons woke up, and went back to the deep three weeks later.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "diving",
+    "ocean",
+    "northsea",
+    "saturationdiving",
+    "miracle",
+    "rescue",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Chris is unconscious on the seabed, three hundred feet down, with no gas at all.",
+     "spoken": "Chris is unconscious on the seabed, three hundred feet down... with no gas at all.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Finally, the crew gets the ship back under control, and steers it back over the structure.",
+     "spoken": "Finally, the crew gets the ship back under control... and steers it back over the structure.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "An underwater robot camera finds him. He isn't moving.",
+     "spoken": "An underwater robot camera finds him. He isn't moving.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "ROV FINDS HIM"
+    },
+    {
+     "text": "Everyone on the ship thinks they're recovering a body.",
+     "spoken": "Everyone on the ship... thinks they're recovering a body.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Dave goes back out, grabs Chris, and hauls him to the bell.",
+     "spoken": "Dave goes back out, grabs Chris, and hauls him to the bell.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "About thirty minutes after the hose snapped, they get him inside.",
+     "spoken": "About thirty minutes after the hose snapped... they get him inside.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CUT OFF",
+      "value": 30,
+      "unit": "MIN",
+      "sub": "back inside the diving bell"
+     }
+    },
+    {
+     "text": "His body temperature has dropped to around twenty-seven degrees Celsius.",
+     "spoken": "His body temperature has dropped, to around twenty-seven degrees Celsius.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CUT OFF",
+      "value": 30,
+      "unit": "MIN",
+      "sub": "body temperature about 27 °C"
+     }
+    },
+    {
+     "text": "Then he wakes up. Confused, but alive.",
+     "spoken": "Then... he wakes up. Confused... but alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "HE WAKES UP"
+    },
+    {
+     "text": "No brain damage. Doctors still can't fully explain it.",
+     "spoken": "No brain damage. Doctors still can't fully explain it.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CUT OFF",
+      "value": 30,
+      "unit": "MIN",
+      "sub": "no lasting damage"
+     }
+    },
+    {
+     "text": "The best guess is the icy water slowed his body down, and his gas mix was rich in oxygen.",
+     "spoken": "The best guess, is the icy water slowed his body down... and his gas mix was rich in oxygen.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Three weeks later, he goes back to diving.",
+     "spoken": "Three weeks later... he goes back to diving.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": "3 weeks later"
+     },
+     "tag": "BACK IN 3 WEEKS"
+    },
+    {
+     "text": "He dives for ten more years. And he marries his fiancée.",
+     "spoken": "He dives for ten more years. And he marries his fiancée.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Thirty minutes without air. And he went back down.",
+     "spoken": "Thirty minutes without air... and he went back down.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "CUT OFF",
+      "value": 30,
+      "unit": "MIN",
+      "sub": "Chris Lemons, North Sea, 2012"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-21",
+ "story": "Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)",
+ "made": "2026-12-21T06:49:50+00:00",
+ "voice_engine": "Kokoro bm_lewis (voice L: British)",
+ "lessons_applied": [
+  "Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; last night was a deep-sea diver, so not the same sub-type.",
+  "All three titles share the same core number (3,000 Feet) so the parts read as one series, aimed at the Part 2 drop seen on Ada Blackjack and Pisces III.",
+  "Kept every part near 150 words with 1 or 2 short sentences per beat and '...' in reveal lines, because rushed voice showed up 5 of the last 5 nights.",
+  "Only two hard names spelled out in spoken (Westhauser, Riesending), because words-off lines keep showing up."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "He Was Trapped 3,000 Feet Inside a Mountain (Part 1)",
+   "words": 146,
+   "beats": 13,
+   "hook": "He was trapped three thousand feet inside a mountain.",
+   "last_line": "And nobody up there knows yet.",
+   "hook_words": 9,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 0,
+    "words_off": 4,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 64.5
+  },
+  {
+   "part": 2,
+   "title": "3,000 Feet Down With a Brain Injury. The Only Way Out Is Up (Part 2)",
+   "words": 156,
+   "beats": 13,
+   "hook": "Three thousand feet down, with a head injury, and the only way out is up.",
+   "last_line": "Carrying Johann, it could take a week.",
+   "hook_words": 15,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 2,
+    "rushed": 0,
+    "words_off": 2,
+    "words_off_with_numbers": 2
+   },
+   "seconds": 62.2
+  },
+  {
+   "part": 3,
+   "title": "700 People Carried Him 3,000 Feet Out of a Cave (Part 3)",
+   "words": 150,
+   "beats": 14,
+   "hook": "One injured man, three thousand feet down, and a week of climbing to bring him home.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 16,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 7,
+    "rushed": 0,
+    "words_off": 7,
+    "words_off_with_numbers": 5
+   },
+   "seconds": 66.8
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1 ran 64 seconds (aim for 55 to 60).",
+  "Part 2 ran 62 seconds (aim for 55 to 60).",
+  "Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 67 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}

@@ -45,33 +45,53 @@
   {
    "t": 1797576376762,
    "text": "New batch: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797663433565,
+   "text": "New batch: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797748890446,
+   "text": "New batch: Chris Lemons, thirty minutes on the North Sea floor without air (2012). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797835797407,
+   "text": "New batch: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1797921643561,
+   "text": "New batch: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-18T06:46:16Z",
+ "updatedAt": "2026-12-22T06:40:43Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 18): Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923).",
+  "Latest batch (Dec 22): Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 18",
-  "desc": "Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-18",
+  "status": "Dec 22",
+  "desc": "Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-22",
   "details": [
-   "Part 1: Ada Blackjack, hired to sew, is left on Wrangel Island; the relief ship fails and three men walk off across the sea ice.",
-   "Part 2: Alone with the dying Lorne Knight, Ada teaches herself to hunt; he dies on June 23, 1923.",
-   "Part 3: Ada survives alone for two months with Vic the cat until the Donaldson finds her on August 20, 1923.",
-   "Check: Landing date: Wikipedia says September 15, 1921; NPS and History say they sailed September 9 and arrived about a week later (16th). Script uses the 15th.",
-   "Check: Rescue: the Donaldson reached Wrangel on August 19 and Ada was found on August 20 (Al Jazeera); Wikipedia says August 19. Script uses August 20.",
-   "Check: Her age: born 1898 or 1899, so 22 or 23 in 1921. Script says twenty-three (NPS).",
-   "Voice: Kokoro blend (voice C: michael + onyx)",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.88)): \"Her name was Ada Blackjack. She was twenty-three, and she ne\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.89)): \"So she took a job. Fifty dollars a month, sewing for four yo\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.80)): \"Their plan: claim Wrangel Island, north of Siberia, for the \""
+   "Part 1: An earthquake brings the rock down at Beaconsfield; Larry Knight is killed and Webb and Russell are pinned in a crushed basket, presumed dead.",
+   "Part 2: In the dark they live on dripping water and one muesli bar until rescuers hear their voices on day six, behind rock five times harder than concrete.",
+   "Part 3: Rescuers feed them through a pipe, tunnel sixteen metres through hard rock, and on May 9 the two men walk out and flip their tags to safe.",
+   "Check: Collapse time: The Conversation says 9:23 pm, Wikipedia says 9:26 pm. The script says 'just after nine at night'; the art label says 9:23 PM.",
+   "Check: Quake size: Wikipedia and Australian Geographic give about 2.3; not used in the script.",
+   "Check: Depth: AIDR gives 925 m; other outlets say about 1 km. Script uses 'three thousand feet' (925 m is about 3,035 ft).",
+   "Voice: Kokoro bm_lewis (voice L: British)",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.64)): \"April twenty-fifth, two thousand six. Beaconsfield gold mine\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.82)): \"Brant Webb, thirty-seven, and Todd Russell, thirty-four, sta\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.82)): \"Below them, Larry Knight, forty-four, drives the machine.\""
   ]
  },
  "story_log": [
+  "Dec 22: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)",
+  "Dec 21: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)",
+  "Dec 20: Chris Lemons, thirty minutes on the North Sea floor without air (2012)",
+  "Dec 19: USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)",
   "Dec 18: Ada Blackjack, sole human survivor of the Wrangel Island expedition (1921-1923)",
   "Dec 17: John Capes, sole escape from the submarine HMS Perseus, 171 feet down (1941)",
   "Dec 16: Guðlaugur Friðþórsson, six-hour swim through freezing seas off Iceland (1984)",
@@ -91,19 +111,19 @@
  ],
  "next": [
   {
-   "t": 1797647400000,
+   "t": 1797993000000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797651000000,
+   "t": 1797996600000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1797654600000,
+   "t": 1798000200000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1797661020000,
+   "t": 1798006620000,
    "text": "Next nightly batch"
   }
  ]

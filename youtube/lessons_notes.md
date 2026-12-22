@@ -14,3 +14,23 @@ crossed out with a short reason, never silently deleted.
 - Rushed voice (5 of 5 nights): kept beats to 1 or 2 short sentences and put commas or "..." in "spoken" on every short reveal line. Wrangel spelled "Rang-gul" in spoken.
 - Every SVG has a data-loop; titles copy the Pisces III style (a hard number plus the stakes).
 - Next night: check voice_report.json for fewer "rushed" beats than Dec 17 (4), and whether a lone-survivor arctic story holds Part 2 views better than Dec 14 and Dec 16.
+
+## 2026-12-19 (USS Squalus / Sailfish and Sculpin)
+- Experiment: Part 1 opens by teasing the ending twist ("One day, this submarine would sink the crew of her rescuer"), the fate-twist hook common on viral history Shorts, instead of the opening event's most shocking fact.
+- Also: back to submarines (Pisces III and Perseus are the top two nights), Part 1 cut to 146 words (66 s at 159 last night), short reveal beats with "..." in spoken, fewer spelled-out dates.
+- Next night: compare Part 1 views and the Part 3 / Part 1 ratio with Pisces III and Perseus; check Part 1 length is under 60 s and whether Squalus/Sculpin/Rocek phonetics came out clean.
+
+## 2026-12-20 (Chris Lemons, 30 minutes on the North Sea floor without air)
+- Experiment: Part 1 spoils the survival in beat 2 ("And he lived.") so the hook is how, copying Perseus' "Only one came up" (a top-two night) and the spoiled-outcome hooks on big survival Shorts; last night's fate-twist tease is not repeated.
+- Also: back to deep water and a lone person cut off (Pisces III / Perseus pattern), all three parts 145 to 148 words with "..." in reveal lines, only two hard names (Lemmons, Yoo-ah-sah) spelled out in spoken.
+- Next night: compare Part 1 views and Part 3 / Part 1 ratio with Dec 17 and Dec 19; check every part is under 60 s and "rushed" count drops below last night's.
+
+## 2026-12-21 (Johann Westhauser, Riesending Cave rescue)
+- Experiment: all three first titles repeat the same headline number ("3,000 Feet") and Part 2 opens by restating it, to fight the Part 2 drop (Ada 106 vs 1,001, Pisces III 264 vs 1,063). New change; the last two nights tested Part 1 hooks.
+- Also: back to a caver trapped deep underground (user asked for more caving; Bushman's Hole pattern, and the claustrophobic "trapped in a cave" stories that go viral, like Nutty Putty); parts 146 to 156 words, short beats, "..." in reveal lines; only Westhauser and Riesending spelled out.
+- Next night: compare the Part 2 / Part 1 ratio with Dec 15, 17, 18 and 19; check rushed and words-off counts. Pick a non-cave sub-type (deep water, wreck or mine) or a different underground type.
+
+## 2026-12-22 (Beaconsfield mine collapse, Webb and Russell, 14 days)
+- Experiment: Part 1 hook leads with a strange human object ("two miners shared one muesli bar") instead of a bare depth or death count, the odd-detail opener common on viral survival Shorts. Score by Part 1 views vs Dec 17, 19, 20.
+- Also: mine collapse after last night's cave (sub-type change); Part 1 first title copies Perseus ("17 Men Went Underground. 3 Didn't Come Up"); parts cut to 134/142/148 words with fewer "..." because Riesending ran 62 to 67 s.
+- Next night: check all parts land at 55 to 60 s at this length; compare Part 2 / Part 1 ratio with Dec 21's same-number titles. Pick a cave dive or deep water next, not a mine.

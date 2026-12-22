@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-19",
+ "story": "USS Squalus, the sunken sub that later torpedoed her rescuer's crew (1939-1943)",
+ "made": "2026-12-19T06:57:04+00:00",
+ "voice_engine": "Kokoro blend (voice C: michael + onyx)",
+ "lessons_applied": [
+  "Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).",
+  "Part 1 cut to about 145 words, because Part 1 ran 66 seconds last night at 159 words.",
+  "Kept beats short with commas or '...' in every reveal line, and fewer spelled-out dates, because rushed voice and words-off lines showed up again.",
+  "Titles keep the best nights' pattern: a hard number plus the stakes."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "33 Men Alive 240 Feet Down. Then the Phone Line Snapped (Part 1)",
+   "words": 146,
+   "beats": 12,
+   "hook": "One day, this submarine would sink the crew of her rescuer.",
+   "last_line": "“Hello, Wilkin.” Then the line snaps.",
+   "hook_words": 11,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 1,
+    "words_off": 5,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 58.1
+  },
+  {
+   "part": 2,
+   "title": "8 Men Hanging on 1 Fraying Wire, 240 Feet Down (Part 2)",
+   "words": 147,
+   "beats": 12,
+   "hook": "They found the sunken sub.",
+   "last_line": "Eight men hang in the dark, on one fraying wire.",
+   "hook_words": 5,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 2,
+    "rushed": 1,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 54.6
+  },
+  {
+   "part": 3,
+   "title": "The Sub They Saved Torpedoed Their Crew 4 Years Later (Part 3)",
+   "words": 155,
+   "beats": 15,
+   "hook": "Eight men are stuck in a steel bell, on a wire that’s coming apart.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 14,
+   "hud_beats": 4,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 2
+   },
+   "seconds": 63.5
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 1: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 64 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}

@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-22",
+ "story": "Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)",
+ "made": "2026-12-22T06:40:34+00:00",
+ "voice_engine": "Kokoro bm_lewis (voice L: British)",
+ "lessons_applied": [
+  "Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each night.",
+  "Part 1 opens on a strange human detail (two men sharing one muesli bar) with the depth inside the same sentence.",
+  "First titles copy the Perseus pattern that pulled 1,000+ views on all three parts: a hard count of men, then who came out.",
+  "Parts cut to about 135 to 150 words with fewer '...' pauses, because all three Riesending parts ran over 60 seconds (62 to 67)."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "17 Men Went Underground. 3 Didn't Come Up (Part 1)",
+   "words": 134,
+   "beats": 11,
+   "hook": "Buried three thousand feet down, two miners shared one muesli bar.",
+   "last_line": "Nobody up there knows that two of them... are still breathing.",
+   "hook_words": 11,
+   "hud_beats": 5,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 60.5
+  },
+  {
+   "part": 2,
+   "title": "They Heard Voices Coming From Inside the Rock (Part 2)",
+   "words": 142,
+   "beats": 12,
+   "hook": "Two miners, buried alive, and the world thinks they're dead.",
+   "last_line": "And if they drill too fast... the roof could come down on them.",
+   "hook_words": 10,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 1,
+    "rushed": 0,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 59.0
+  },
+  {
+   "part": 3,
+   "title": "14 Days Buried Alive, Then They Clocked Off (Part 3)",
+   "words": 149,
+   "beats": 13,
+   "hook": "They've been found alive.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 4,
+   "hud_beats": 7,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 62.2
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 62 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}
