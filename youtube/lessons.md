@@ -1,7 +1,7 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-22 06:40 UTC. Views last fetched: 2026-12-22T05:34+00:00.
+Updated 2026-12-22 21:34 UTC. Views last fetched: 2026-12-22T21:34+00:00.
 
 ## Last night's production check
 
@@ -17,21 +17,21 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | – | – | – | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
-| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 27 (4h) | 1 (3h) | 0 (2h) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 126 (28h) | 50 (27h) | 244 (26h) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
-| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (2d) | 692 (2d) | 309 (2d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
-| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,013 (3d) | 107 (3d) | 759 (3d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
-| 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (4d) | 850 (4d) | 1,050 (4d) | – |
-| 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (5d) | 315 (5d) | 66 (5d) | – |
-| 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,063 (6d) | 264 (6d) | 925 (6d) | – |
-| 2026-12-14 | Ewa Wisnierska, sucked into a thunderstorm higher than Evere | 43 (7d) | 43 (7d) | 60 (7d) | – |
+| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 120 (19h) | 35 (18h) | 24 (17h) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (43h) | 51 (42h) | 250 (41h) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
+| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (3d) | 695 (3d) | 309 (3d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
+| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (4d) | 107 (4d) | 759 (4d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
+| 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (5d) | 850 (5d) | 1,053 (5d) | – |
+| 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (6d) | 315 (6d) | 66 (6d) | – |
+| 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,063 (7d) | 264 (7d) | 925 (7d) | – |
+| 2026-12-14 | Ewa Wisnierska, sucked into a thunderstorm higher than Evere | 43 (8d) | 43 (8d) | 60 (8d) | – |
 | 2026-12-13 | Quecreek Mine, nine miners trapped by a flood 240 feet down  | – | – | – | – |
 
 ## What worked and what didn't
 
 Most watched (at least 1.5 days old):
 - 1,063 views, 2026-12-15 part 1: title "They Fell 1,575 Feet to the Ocean Floor (Part 1)". Opens: "Their submarine hit the ocean floor at forty miles an hour."
-- 1,050 views, 2026-12-17 part 3: title "He Died Branded a Liar. Then Divers Found the Submarine (Part 3)". Opens: "He beat the sea floor. Now he has to beat the sea, and the enemy."
+- 1,053 views, 2026-12-17 part 3: title "He Died Branded a Liar. Then Divers Found the Submarine (Part 3)". Opens: "He beat the sea floor. Now he has to beat the sea, and the enemy."
 - 1,033 views, 2026-12-17 part 1: title "61 Men Sank in This Submarine. Only One Came Up (Part 1)". Opens: "Sixty-one men sank in this submarine. Only one came up."
 
 Least watched:
@@ -39,9 +39,48 @@ Least watched:
 - 43 views, 2026-12-14 part 2: title "She Blacked Out Inside a Thunderstorm (Part 2)". Opens: "A storm is sucking her upward at sixty-five feet a second, and her wing can't fight it."
 - 43 views, 2026-12-14 part 1: title "A Storm Carried Her Higher Than Everest (Part 1)". Opens: "A thunderstorm carried her higher than Mount Everest."
 
-Part 3 gets on average 88% of part 1's views (8 nights). Higher means the cliffhangers keep people coming back.
+Part 3 gets on average 101% of part 1's views (9 nights). Higher means the cliffhangers keep people coming back.
 
 Under about 200 views the differences are mostly noise. Trust patterns that hold over 3 or more nights.
+
+## Experiments (one small change per night)
+
+Score: part 1 views about one day after posting, against the average of the 3 nights before it. Keep a change that wins twice, drop one that loses twice.
+
+| Night | Change tested | Part 1 at ~1 day | Before (avg) | Result |
+|---|---|---|---|---|
+| 2026-12-19 | Part 1 opens by teasing the ending twist (a fate-twist hook: 'One day, this submarine would sink the crew of her rescuer | 413 | 688 | worse |
+| 2026-12-20 | Part 1 gives away the survival in beat 2 ('And he lived.') so the question is how, instead of last night's fate-twist te | 126 | 596 | worse |
+| 2026-12-21 | Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels | – | 519 | waiting |
+| 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 519 | waiting |
+
+## Going viral in this niche right now
+
+From public YouTube search and channel feeds, fetched 2026-12-22T21:34+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
+
+Fastest growing Shorts from channels in this niche (last 30 days):
+- 8,358 views a day (9,603 in 1.1d), Be The Captain: "How a Rescue Sub Seals Onto a Sunken Submarine"
+- 6,740 views a day (1,685 in 0.2d), Be The Captain: "The Secret Submarine "Knock Code" for SOS"
+- 4,176 views a day (1,044 in 0.2d), eXtreme: "Arun Tiwari’s Terrifying Last Descent on Everest"
+- 3,862 views a day (8,784 in 2.3d), Be The Captain: "How You Actually Escape a Sunken Submarine"
+- 3,438 views a day (3,950 in 1.1d), eXtreme: "His Everest Summit Photo Turned Into a Nightmare"
+
+Biggest Shorts for niche searches (last 12 months):
+- 55,000,000 views in 1y, Short: "✅ SURVIVAL SKILLS: She Kicked the Cup…Then THIS Happened!😱#camping #bushcraft #outdoors #lifehacks"
+- 54,000,000 views in 1y, Short: "Cave diving #meme #memes #shortvideo #shorts #funny #funnyvideo"
+- 16,000,000 views in 8mo, Short: "The Teen who Survived a Plane Crash AND 11 Days in the Amazon"
+- 15,000,000 views in 2mo, Short: "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts"
+- 12,000,000 views in 8mo, Short: "This Cave Diver Almost Drowned In Cave...😨"
+- 12,000,000 views in 1y, Short: "When you survive a plane crash 💀 #relatable #funny"
+- 6,500,000 views in 2mo, Short: "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing"
+- 6,100,000 views in 4w, Short: "Five Divers Swam Into This Cave. None of Them Came Back 🦈"
+
+Biggest long videos (good for story ideas and title patterns):
+- 13,507,525 views in 3mo, long video, SmartHER News: "A 9/11 Survivor Finally Shares the Story She Kept Private for 25 Years"
+- 3,493,516 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
+- 3,336,671 views in 7mo, long video, The Fool: "OceanGate Is Worse Than You Thought"
+- 2,891,499 views in 8mo, long video, fern: "How One Man Survived Air India 171"
+- 2,844,778 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
 
 ## Problems that keep coming back
 
@@ -52,6 +91,7 @@ Note: the voice checker often marks lines with spelled-out numbers as "words off
 
 ## How to use this tonight
 
-1. Pick 1 to 3 concrete changes based on the sections above (for example a hook style that did well, or a production problem to avoid). Never break the standing rules in the task.
-2. Put them in story.json as "lessons_applied": ["..."] so the next nights can see if they helped.
-3. Add a short dated entry to youtube/lessons_notes.md: what you changed and what to watch for.
+1. Pick 1 to 3 concrete changes based on the sections above (a hook or title pattern that is working here or going viral elsewhere, or a production problem to avoid). Never break the standing rules in the task.
+2. Put them in story.json as "lessons_applied": ["..."].
+3. Pick ONE of them as tonight's experiment: "experiment": {"change": "...", "why": "..."}. Keep everything else like the best recent nights, so the score above means something.
+4. Add a short dated entry to youtube/lessons_notes.md: what you changed and what to watch for.
