@@ -1,7 +1,0 @@
-1-chatterbox-default-dramatic: ok, 7.3s audio in 90s
-2-chatterbox-michael-dramatic: ok, 9.2s audio in 107s
-3-chatterbox-british-george-dramatic: ok, 11.1s audio in 126s
-4-chatterbox-fenrir-intense: ok, 10.4s audio in 118s
-turbo: FAILED No module named 'chatterbox.tts_turbo'
-6-pocket-javert: ok, 19.4s audio in 9s
-6-pocket-jean: ok, 13.0s audio in 6s
