@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-23",
+ "story": "Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)",
+ "made": "2026-12-23T06:53:40+00:00",
+ "voice_engine": "Kokoro bm_lewis (voice L: British)",
+ "lessons_applied": [
+  "Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nutty Putty, Lacueva, five divers into a cave).",
+  "First titles use the viral 'The ___ Cave Tragedy' naming pattern instead of a number headline.",
+  "Every Finnish name and Plura spelled out phonetically in spoken, because words-off came up on 5 of the last 5 nights.",
+  "Part 3 kept near 150 words with short beats, because Part 3 ran 62 seconds last night."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "The Plura Cave Tragedy, 360 Feet Under the Ice (Part 1)",
+   "words": 158,
+   "beats": 15,
+   "hook": "Under the ice, his friend's body was blocking the tunnel.",
+   "last_line": "Straight toward the body blocking the tunnel.",
+   "hook_words": 10,
+   "hud_beats": 5,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 0,
+    "words_off": 6,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 70.4
+  },
+  {
+   "part": 2,
+   "title": "The Plura Cave Tragedy: The Body in the Tunnel (Part 2)",
+   "words": 163,
+   "beats": 13,
+   "hook": "A dead diver is jammed in a tunnel three hundred sixty feet under Norway.",
+   "last_line": "And above him, the hole they cut in the ice is freezing shut.",
+   "hook_words": 14,
+   "hud_beats": 4,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 7,
+    "rushed": 0,
+    "words_off": 7,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 70.0
+  },
+  {
+   "part": 3,
+   "title": "The Plura Cave Tragedy: The Friends Who Went Back (Part 3)",
+   "words": 162,
+   "beats": 16,
+   "hook": "Two friends are dead.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 4,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 8,
+    "rushed": 0,
+    "words_off": 8,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 74.5
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 1 ran 70 seconds (aim for 55 to 60).",
+  "Part 2: 6 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 2 ran 70 seconds (aim for 55 to 60).",
+  "Part 3: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 74 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}

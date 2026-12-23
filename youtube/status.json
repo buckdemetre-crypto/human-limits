@@ -61,33 +61,38 @@
   {
    "t": 1797921643561,
    "text": "New batch: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798008830905,
+   "text": "New batch: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-22T06:40:43Z",
+ "updatedAt": "2026-12-23T06:53:50Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 22): Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006).",
+  "Latest batch (Dec 23): Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 22",
-  "desc": "Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-22",
+  "status": "Dec 23",
+  "desc": "Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-23",
   "details": [
-   "Part 1: An earthquake brings the rock down at Beaconsfield; Larry Knight is killed and Webb and Russell are pinned in a crushed basket, presumed dead.",
-   "Part 2: In the dark they live on dripping water and one muesli bar until rescuers hear their voices on day six, behind rock five times harder than concrete.",
-   "Part 3: Rescuers feed them through a pipe, tunnel sixteen metres through hard rock, and on May 9 the two men walk out and flip their tags to safe.",
-   "Check: Collapse time: The Conversation says 9:23 pm, Wikipedia says 9:26 pm. The script says 'just after nine at night'; the art label says 9:23 PM.",
-   "Check: Quake size: Wikipedia and Australian Geographic give about 2.3; not used in the script.",
-   "Check: Depth: AIDR gives 925 m; other outlets say about 1 km. Script uses 'three thousand feet' (925 m is about 3,035 ft).",
+   "Part 1: Under the ice of Plura, Huotarinen gets stuck at 110 m and drowns while Grönqvist tries to help; three friends are already on their way down toward his body.",
+   "Part 2: Rantanen squeezes past the body, Uusimäki dies, and Känkänen turns back alone through the deepest section toward a hole that is freezing shut.",
+   "Part 3: Känkänen breaks through the ice after 11.5 hours, British experts call the recovery too dangerous, and seven weeks later the Finns go back in secret and bring both friends home.",
+   "Check: Helsingin Sanomat withheld Jari Uusimäki's surname at his family's request; Wikipedia and Jill Heinerth's article name him. The script uses his full name.",
+   "Check: Recovery timing: BBC says about seven weeks later, Helsingin Sanomat says the bodies came out on 26 March 2014 (seven weeks after 6 February); the five-day operation started a few days before.",
+   "Check: Depth where Huotarinen died: 110 m (BBC) or 111 m (Helsingin Sanomat). Deepest point given as 130 m (HS, Heinerth) or over 130 m (BBC).",
    "Voice: Kokoro bm_lewis (voice L: British)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.64)): \"April twenty-fifth, two thousand six. Beaconsfield gold mine\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.82)): \"Brant Webb, thirty-seven, and Todd Russell, thirty-four, sta\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.82)): \"Below them, Larry Knight, forty-four, drives the machine.\""
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.76)): \"February sixth, twenty fourteen. Five Finnish divers cut a h\"",
+   "Voice note: Part 1, beat 6 never got a clean take (words off (0.67)): \"Five hours. Down to four hundred twenty-seven feet.\"",
+   "Voice note: Part 1, beat 7 never got a clean take (words off (0.47)): \"Patrik Grönqvist and Jari Huotarinen go first. Three friends\""
   ]
  },
  "story_log": [
+  "Dec 23: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)",
   "Dec 22: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)",
   "Dec 21: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)",
   "Dec 20: Chris Lemons, thirty minutes on the North Sea floor without air (2012)",
@@ -111,19 +116,19 @@
  ],
  "next": [
   {
-   "t": 1797993000000,
+   "t": 1798079400000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1797996600000,
+   "t": 1798083000000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798000200000,
+   "t": 1798086600000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798006620000,
+   "t": 1798093020000,
    "text": "Next nightly batch"
   }
  ]

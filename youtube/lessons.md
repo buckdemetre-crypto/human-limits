@@ -1,14 +1,18 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-23 05:35 UTC. Views last fetched: 2026-12-22T21:34+00:00.
+Updated 2026-12-23 06:53 UTC. Views last fetched: 2026-12-23T06:53+00:00.
 
 ## Last night's production check
 
-2026-12-22: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)
-- Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3 ran 62 seconds (aim for 55 to 60).
-- That night tried: Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each night.; Part 1 opens on a strange human detail (two men sharing one muesli bar) with the depth inside the same sentence.; First titles copy the Perseus pattern that pulled 1,000+ views on all three parts: a hard count of men, then who came out.; Parts cut to about 135 to 150 words with fewer '...' pauses, because all three Riesending parts ran over 60 seconds (62 to 67).
+2026-12-23: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)
+- Part 1: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 1 ran 70 seconds (aim for 55 to 60).
+- Part 2: 6 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 2 ran 70 seconds (aim for 55 to 60).
+- Part 3: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 3 ran 74 seconds (aim for 55 to 60).
+- That night tried: Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nutty Putty, Lacueva, five divers into a cave).; First titles use the viral 'The ___ Cave Tragedy' naming pattern instead of a number headline.; Every Finnish name and Plura spelled out phonetically in spoken, because words-off came up on 5 of the last 5 nights.; Part 3 kept near 150 words with short beats, because Part 3 ran 62 seconds last night.
 
 ## How each night did on YouTube
 
@@ -16,16 +20,16 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
-| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | – | – | – | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
-| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 120 (27h) | 35 (26h) | 24 (25h) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (2d) | 51 (2d) | 250 (2d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
-| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (3d) | 695 (3d) | 309 (3d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
+| 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | – | – | – | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
+| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 0 (4h) | 0 (3h) | 1 (2h) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
+| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 127 (28h) | 40 (27h) | 30 (26h) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (2d) | 53 (2d) | 251 (2d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
+| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (3d) | 695 (3d) | 310 (3d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
 | 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (4d) | 107 (4d) | 759 (4d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (5d) | 850 (5d) | 1,053 (5d) | – |
 | 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (6d) | 315 (6d) | 66 (6d) | – |
 | 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,063 (7d) | 264 (7d) | 925 (7d) | – |
 | 2026-12-14 | Ewa Wisnierska, sucked into a thunderstorm higher than Evere | 43 (8d) | 43 (8d) | 60 (8d) | – |
-| 2026-12-13 | Quecreek Mine, nine miners trapped by a flood 240 feet down  | – | – | – | – |
 
 ## What worked and what didn't
 
@@ -51,8 +55,9 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 |---|---|---|---|---|
 | 2026-12-19 | Part 1 opens by teasing the ending twist (a fate-twist hook: 'One day, this submarine would sink the crew of her rescuer | 413 | 688 | worse |
 | 2026-12-20 | Part 1 gives away the survival in beat 2 ('And he lived.') so the question is how, instead of last night's fate-twist te | 126 | 596 | worse |
-| 2026-12-21 | Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels | – | 519 | waiting |
-| 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 519 | waiting |
+| 2026-12-21 | Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels | 127 | 519 | worse |
+| 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 222 | waiting |
+| 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
 
 ## Going viral in this niche right now
 
@@ -86,7 +91,7 @@ Biggest long videos (good for story ideas and title patterns):
 
 ## Problems that keep coming back
 
-- Rushed voice: 3 of the last 5 nights
+- Rushed voice: 2 of the last 5 nights
 - Voice words off on lines without numbers: 5 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
