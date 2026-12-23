@@ -1,7 +1,7 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-22 21:34 UTC. Views last fetched: 2026-12-22T21:34+00:00.
+Updated 2026-12-23 05:35 UTC. Views last fetched: 2026-12-22T21:34+00:00.
 
 ## Last night's production check
 
@@ -17,8 +17,8 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | – | – | – | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
-| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 120 (19h) | 35 (18h) | 24 (17h) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (43h) | 51 (42h) | 250 (41h) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
+| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 120 (27h) | 35 (26h) | 24 (25h) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (2d) | 51 (2d) | 250 (2d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
 | 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (3d) | 695 (3d) | 309 (3d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
 | 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (4d) | 107 (4d) | 759 (4d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (5d) | 850 (5d) | 1,053 (5d) | – |
@@ -56,31 +56,33 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 
 ## Going viral in this niche right now
 
-From public YouTube search and channel feeds, fetched 2026-12-22T21:34+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
+From public YouTube search and channel feeds, fetched 2026-12-23T05:35+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
 
 Fastest growing Shorts from channels in this niche (last 30 days):
-- 8,358 views a day (9,603 in 1.1d), Be The Captain: "How a Rescue Sub Seals Onto a Sunken Submarine"
-- 6,740 views a day (1,685 in 0.2d), Be The Captain: "The Secret Submarine "Knock Code" for SOS"
-- 4,176 views a day (1,044 in 0.2d), eXtreme: "Arun Tiwari’s Terrifying Last Descent on Everest"
-- 3,862 views a day (8,784 in 2.3d), Be The Captain: "How You Actually Escape a Sunken Submarine"
-- 3,438 views a day (3,950 in 1.1d), eXtreme: "His Everest Summit Photo Turned Into a Nightmare"
+- 13,265 views a day (6,405 in 0.5d), Be The Captain: "The Secret Submarine "Knock Code" for SOS"
+- 6,674 views a day (9,897 in 1.5d), Be The Captain: "How a Rescue Sub Seals Onto a Sunken Submarine"
+- 3,409 views a day (8,892 in 2.6d), Be The Captain: "How You Actually Escape a Sunken Submarine"
+- 470 views a day (4,952 in 10.5d), Be The Captain: "6.5 Hours in a Life Raft: "We’d Eat Dylan First" #offshoresailing #sailing #seamanship"
+- 257 views a day (1,905 in 7.4d), How to Survive Show: "How 21 Runners Froze in a Deadly Ultramarathon: The Gansu Tragedy #Shorts #Ultramarathon #Survival"
 
 Biggest Shorts for niche searches (last 12 months):
 - 55,000,000 views in 1y, Short: "✅ SURVIVAL SKILLS: She Kicked the Cup…Then THIS Happened!😱#camping #bushcraft #outdoors #lifehacks"
-- 54,000,000 views in 1y, Short: "Cave diving #meme #memes #shortvideo #shorts #funny #funnyvideo"
+- 23,000,000 views in 7mo, Short: "The Nutty Putty Cave Tragedy..."
 - 16,000,000 views in 8mo, Short: "The Teen who Survived a Plane Crash AND 11 Days in the Amazon"
 - 15,000,000 views in 2mo, Short: "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts"
 - 12,000,000 views in 8mo, Short: "This Cave Diver Almost Drowned In Cave...😨"
-- 12,000,000 views in 1y, Short: "When you survive a plane crash 💀 #relatable #funny"
-- 6,500,000 views in 2mo, Short: "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing"
 - 6,100,000 views in 4w, Short: "Five Divers Swam Into This Cave. None of Them Came Back 🦈"
+- 5,200,000 views in 2mo, Short: "Teenager Survived Without Her Forearms and Fought for Justice #crimenews #survivalstory #hitchhiking"
+- 3,900,000 views in 11mo, Short: "Cave Diving Turned Into a Nightmare..."
 
 Biggest long videos (good for story ideas and title patterns):
-- 13,507,525 views in 3mo, long video, SmartHER News: "A 9/11 Survivor Finally Shares the Story She Kept Private for 25 Years"
-- 3,493,516 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
-- 3,336,671 views in 7mo, long video, The Fool: "OceanGate Is Worse Than You Thought"
-- 2,891,499 views in 8mo, long video, fern: "How One Man Survived Air India 171"
-- 2,844,778 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
+- 13,511,086 views in 3mo, long video, SmartHER News: "A 9/11 Survivor Finally Shares the Story She Kept Private for 25 Years"
+- 3,494,378 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
+- 2,892,139 views in 8mo, long video, fern: "How One Man Survived Air India 171"
+- 2,852,125 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
+- 2,347,283 views in 3w, long video, True Survival Stories: "They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her"
+
+(16 searches or feeds failed last time.)
 
 ## Problems that keep coming back
 
