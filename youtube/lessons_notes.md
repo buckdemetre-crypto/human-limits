@@ -34,3 +34,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: Part 1 hook leads with a strange human object ("two miners shared one muesli bar") instead of a bare depth or death count, the odd-detail opener common on viral survival Shorts. Score by Part 1 views vs Dec 17, 19, 20.
 - Also: mine collapse after last night's cave (sub-type change); Part 1 first title copies Perseus ("17 Men Went Underground. 3 Didn't Come Up"); parts cut to 134/142/148 words with fewer "..." because Riesending ran 62 to 67 s.
 - Next night: check all parts land at 55 to 60 s at this length; compare Part 2 / Part 1 ratio with Dec 21's same-number titles. Pick a cave dive or deep water next, not a mine.
+
+## 2026-12-23 (Plura cave, Norway, two Finnish divers lost and recovered in secret)
+- Experiment: all three first titles use the viral "The ___ Cave Tragedy" naming pattern ("The Plura Cave Tragedy, 360 Feet Under the Ice") instead of a count or depth headline, copied from the two biggest cave Shorts on the viral list (Nutty Putty 23M, Lacueva 15M). Score by Part 1 views vs Dec 19, 20, 21.
+- Also: cave dive after last night's mine (sub-type change); every Finnish name and Plura spelled phonetically in spoken (words-off 5 of 5 nights); parts 154/153/157 words with short beats.
+- Next night: check Part 3 stays under 60 s at 157 words and whether the phonetic names cut words-off. Pick deep water, a wreck or a non-diving cave next, not another cave dive.

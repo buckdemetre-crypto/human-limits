@@ -1,0 +1,769 @@
+{
+ "story": "Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)",
+ "summary": "Five Finnish divers try to cross the flooded Plura cave under Norwegian ice; two die 110 m down, the survivors barely escape, and when experts call a recovery too dangerous, the friends go back in secret.",
+ "date": "2026-12-23",
+ "lessons_applied": [
+  "Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nutty Putty, Lacueva, five divers into a cave).",
+  "First titles use the viral 'The ___ Cave Tragedy' naming pattern instead of a number headline.",
+  "Every Finnish name and Plura spelled out phonetically in spoken, because words-off came up on 5 of the last 5 nights.",
+  "Part 3 kept near 150 words with short beats, because Part 3 ran 62 seconds last night."
+ ],
+ "experiment": {
+  "change": "First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') instead of a hard count or depth number.",
+  "why": "The two biggest cave Shorts on the viral list are titled this way (Nutty Putty Cave Tragedy, 23M; Lacueva cave diving tragedy, 15M). Recent experiments tested Part 1 hooks (Dec 19, 20, 22) and same-number titles (Dec 21), so a title naming pattern is new. Score by Part 1 views at about one day."
+ },
+ "sources": [
+  "https://www.thedailystar.net/world/the-cave-divers-who-went-back-their-friends-1221010",
+  "https://dynamic.hs.fi/2014/deep",
+  "https://en.wikipedia.org/wiki/Pluragrotta",
+  "https://en.wikipedia.org/wiki/Diving_into_the_Unknown",
+  "https://www.divepacific.co.nz/post/friendship-runs-deep",
+  "https://www.dn.pt/arquivo/diario-de-noticias/5-dias-e-101-horas-para-resgatar-de-elevada-profundidade-cadaveres-dos-amigos-5166044.html",
+  "https://www.lifeinnorway.net/plura-cave-disaster"
+ ],
+ "check": [
+  "Helsingin Sanomat withheld Jari Uusimäki's surname at his family's request; Wikipedia and Jill Heinerth's article name him. The script uses his full name.",
+  "Recovery timing: BBC says about seven weeks later, Helsingin Sanomat says the bodies came out on 26 March 2014 (seven weeks after 6 February); the five-day operation started a few days before.",
+  "Depth where Huotarinen died: 110 m (BBC) or 111 m (Helsingin Sanomat). Deepest point given as 130 m (HS, Heinerth) or over 130 m (BBC).",
+  "Känkänen turned back at 85 m (dn.pt) or 90 m (Heinerth) during the recovery; not used in the script.",
+  "Uusimäki's exact cause of death is not known from the sources; the script only says he switched to backup gas and died moments later.",
+  "The secret recovery team was 17 Finnish and 10 Norwegian divers (Heinerth) or 27 people (dn.pt)."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Under the ice of Plura, Huotarinen gets stuck at 110 m and drowns while Grönqvist tries to help; three friends are already on their way down toward his body.",
+   "titles": [
+    "The Plura Cave Tragedy, 360 Feet Under the Ice (Part 1)",
+    "Five Divers Went Under the Ice. Only Three Came Up (Part 1)",
+    "His Friend Got Stuck 364 Feet Down in a Flooded Cave (Part 1)"
+   ],
+   "description": "On February 6, 2014, five experienced Finnish divers cut a hole in the frozen Plura pond in northern Norway. Their plan was a five-hour dive on underwater scooters through a flooded cave, down to about 130 metres, and out through a second cave on the far side of the hill. The water was two degrees Celsius. About an hour in, Patrik Grönqvist turned around and found his partner Jari Huotarinen wedged in a narrow gap at 110 metres, his scooter line caught under a rock. Three more friends were about to follow them in. What would they find in the tunnel?\n\nPart 1 of 3 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "cavediving",
+    "caving",
+    "scubadiving",
+    "plura",
+    "norway",
+    "underwater",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Under the ice, his friend's body was blocking the tunnel.",
+     "spoken": "Under the ice, his friend's body was blocking the tunnel.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 364,
+      "unit": "FT",
+      "sub": "111 m below the ice"
+     }
+    },
+    {
+     "text": "And the way back was even longer.",
+     "spoken": "And the way back... was even longer.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "February sixth, twenty fourteen. Five Finnish divers cut a hole in the frozen Plura pond, in Norway.",
+     "spoken": "February sixth, twenty fourteen. Five Finnish divers cut a hole in the frozen Ploo-rah pond, in Norway.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "Plura, Norway, 2014"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "the frozen pond"
+     }
+    },
+    {
+     "text": "The water under it is two degrees Celsius.",
+     "spoken": "The water under it is two degrees Celsius.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "WATER 2°C / 36°F"
+    },
+    {
+     "text": "The plan: scooter through a flooded cave, and come up in another cave on the far side.",
+     "spoken": "The plan: scooter through a flooded cave, and come up in another cave on the far side.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Five hours. Down to four hundred twenty-seven feet.",
+     "spoken": "Five hours. Down to, four hundred twenty-seven feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 427,
+      "unit": "FT",
+      "sub": "130 m, the deepest point"
+     }
+    },
+    {
+     "text": "Patrik Grönqvist and Jari Huotarinen go first. Three friends follow later.",
+     "spoken": "Pah-trick Grern-kvist and Yah-ree Hwoh-tah-ree-nen go first. Three friends follow later.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "An hour in, Grönqvist looks back. Huotarinen is gone.",
+     "spoken": "An hour in, Grern-kvist looks back. Hwoh-tah-ree-nen... is gone.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He finds him wedged in a narrow gap, waving his light.",
+     "spoken": "He finds him wedged in a narrow gap, waving his light.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 364,
+      "unit": "FT",
+      "sub": "111 m down"
+     },
+     "tag": "STUCK IN A RESTRICTION"
+    },
+    {
+     "text": "The line on his scooter is caught under a rock.",
+     "spoken": "The line on his scooter is caught under a rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Grönqvist hands him a backup mouthpiece. About ten breaths. Back to his rebreather. Again.",
+     "spoken": "Grern-kvist hands him a backup mouthpiece. About ten breaths. Back to his rebreather. Again.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then he breathes in water.",
+     "spoken": "Then... he breathes in water.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Grönqvist stays twenty minutes. He can't pull him free.",
+     "spoken": "Grern-kvist stays twenty minutes. He can't pull him free.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 361,
+      "unit": "FT",
+      "sub": "110 m, twenty minutes"
+     }
+    },
+    {
+     "text": "And within the hour, three friends will dive in behind them.",
+     "spoken": "And within the hour, three friends will dive in behind them.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Straight toward the body blocking the tunnel.",
+     "spoken": "Straight toward... the body blocking the tunnel.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Rantanen squeezes past the body, Uusimäki dies, and Känkänen turns back alone through the deepest section toward a hole that is freezing shut.",
+   "titles": [
+    "The Plura Cave Tragedy: The Body in the Tunnel (Part 2)",
+    "He Had to Squeeze Past His Dead Friend 364 Feet Down (Part 2)",
+    "Alone in a Flooded Cave, With the Way Out Freezing Shut (Part 2)"
+   ],
+   "description": "Jari Huotarinen is dead, jammed in a narrow passage 110 metres under the Plura cave in Norway, and three friends are diving straight toward him. Patrik Grönqvist has more than 400 minutes of decompression ahead and swims on alone to the exit cave. Vesa Rantanen reaches the body, cannot free it, and strips off gear to squeeze past. Behind him, Jari Uusimäki dies moments after switching to his backup gas. Kai Känkänen is now alone, and has to turn back through the deepest part of the cave. Can he make it back to a hole in the ice that is freezing over?\n\nPart 2 of 3 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "cavediving",
+    "caving",
+    "scubadiving",
+    "plura",
+    "norway",
+    "underwater",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "A dead diver is jammed in a tunnel three hundred sixty feet under Norway. And three friends are swimming right at him.",
+     "spoken": "A dead diver is jammed in a tunnel three hundred sixty feet under Norway. And three friends are swimming right at him.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 364,
+      "unit": "FT",
+      "sub": "where Huotarinen is stuck"
+     }
+    },
+    {
+     "text": "On the far side, Grönqvist checks his dive computer. More than four hundred minutes of decompression.",
+     "spoken": "On the far side, Grern-kvist checks his dive computer. More than four hundred minutes of decompression.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "400+ MIN OF DECO"
+    },
+    {
+     "text": "He swims on, alone, toward the exit cave.",
+     "spoken": "He swims on, alone, toward the exit cave.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Vesa Rantanen reaches the body first.",
+     "spoken": "Veh-sah Rahn-tah-nen reaches the body first.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 364,
+      "unit": "FT",
+      "sub": "the narrow gap"
+     }
+    },
+    {
+     "text": "He tries to free it. It won't move.",
+     "spoken": "He tries to free it. It won't, move.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "So he strips off gear, and squeezes past his dead friend.",
+     "spoken": "So... he strips off gear, and squeezes past his dead friend.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 364,
+      "unit": "FT",
+      "sub": "turning back meant going deeper"
+     }
+    },
+    {
+     "text": "Behind him, Kai Känkänen sees Jari Uusimäki swinging strangely in the water.",
+     "spoken": "Behind him, Kai Kan-kah-nen sees Yah-ree Oo-see-mah-kee swinging strangely in the water.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Uusimäki switches to his backup gas. Känkänen checks it. It's on.",
+     "spoken": "Oo-see-mah-kee switches to his backup gas. Kan-kah-nen checks it. It's on.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Moments later, Uusimäki is dead too.",
+     "spoken": "Moments later... Oo-see-mah-kee is dead too.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "TWO DEAD"
+    },
+    {
+     "text": "Now Känkänen is alone, and he can't get past the body. He turns back.",
+     "spoken": "Now Kan-kah-nen is alone, and he can't get past the body. He turns back.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Back through the deepest part of the cave. Four hundred twenty-seven feet.",
+     "spoken": "Back through the deepest part of the cave. Four hundred twenty-seven feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 427,
+      "unit": "FT",
+      "sub": "130 m, alone"
+     }
+    },
+    {
+     "text": "His scooter fails. Ahead are hours of decompression, in water two degrees above freezing.",
+     "spoken": "His scooter fails. Ahead are hours of decompression, in water two degrees above freezing.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "And above him, the hole they cut in the ice is freezing shut.",
+     "spoken": "And above him, the hole they cut in the ice... is freezing shut.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Känkänen breaks through the ice after 11.5 hours, British experts call the recovery too dangerous, and seven weeks later the Finns go back in secret and bring both friends home.",
+   "titles": [
+    "The Plura Cave Tragedy: The Friends Who Went Back (Part 3)",
+    "Experts Said It Was Too Dangerous. So His Friends Went Back (Part 3)",
+    "27 Divers Broke the Rules to Bring Their Friends Home (Part 3)"
+   ],
+   "description": "Kai Känkänen finally reached the Plura pond at about 1:30 in the morning, after an 11.5-hour dive, and broke through a centimetre of ice that had formed over the hole. Patrik Grönqvist and Vesa Rantanen made it out the far side, but Rantanen cut his decompression short and suffered spinal cord damage. Norway brought in British cave divers who later helped rescue the boys in Thailand's Tham Luang cave, but they judged the recovery too dangerous, and police banned diving. Seven weeks later, 27 Finnish and Norwegian divers went back in secret and brought both bodies out on March 26, 2014. Nobody was charged, and their story became the documentary Diving Into the Unknown.\n\nPart 3 of 3 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "cavediving",
+    "caving",
+    "scubadiving",
+    "plura",
+    "norway",
+    "underwater",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Two friends are dead. And the last man is swimming up to a frozen hole.",
+     "spoken": "Two friends are dead. And the last man is swimming up to a frozen hole.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DIVE TIME",
+      "value": 690,
+      "unit": "MIN",
+      "sub": "still underwater"
+     }
+    },
+    {
+     "text": "At one thirty a.m., Känkänen punches through the ice. Eleven and a half hours underwater.",
+     "spoken": "At one thirty a.m., Kan-kah-nen punches through the ice. Eleven and a half hours underwater.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "night",
+      "weather": "snow",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DIVE TIME",
+      "value": 690,
+      "unit": "MIN",
+      "sub": "11.5 hours, Känkänen"
+     },
+     "tag": "1:30 A.M."
+    },
+    {
+     "text": "Grönqvist had surfaced after eight and a half.",
+     "spoken": "Grern-kvist had surfaced after eight and a half.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "snow",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DIVE TIME",
+      "value": 510,
+      "unit": "MIN",
+      "sub": "8.5 hours, Grönqvist"
+     }
+    },
+    {
+     "text": "Rantanen cut his decompression stops eighty minutes short.",
+     "spoken": "Rahn-tah-nen cut his decompression stops eighty minutes short.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "It damaged his spinal cord.",
+     "spoken": "It damaged... his spinal cord.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "British cave experts judged the recovery too dangerous.",
+     "spoken": "British cave experts judged the recovery too dangerous.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Police closed the cave to all divers.",
+     "spoken": "Police closed the cave to all divers.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "DIVING BANNED"
+    },
+    {
+     "text": "Four years later, those same divers would help save the boys in Thailand's Tham Luang cave.",
+     "spoken": "Four years later, those same divers would help save the boys in Thailand's Tahm Loo-ahng cave.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "But the Finns would not leave their friends there.",
+     "spoken": "But the Finns... would not leave their friends there.",
+     "reveal": true,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Seven weeks later, they came back. In secret.",
+     "spoken": "Seven weeks later, they came back... In secret.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "radio",
+      "shot": "wide",
+      "stamp": "March 2014"
+     }
+    },
+    {
+     "text": "Twenty-seven divers. About a tonne of gear, by sled and snowmobile.",
+     "spoken": "Twenty-seven divers. About a tonne of gear, by sled and snowmobile.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "17 FINNS, 10 NORWEGIANS"
+    },
+    {
+     "text": "Grönqvist and Sami Paakkarinen went deepest. Rantanen, still injured, ran it from the surface.",
+     "spoken": "Grern-kvist and Sami Pah-kah-ree-nen went deepest. Rahn-tah-nen, still injured, ran it from the surface.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DIVE TIME",
+      "value": 6060,
+      "unit": "MIN",
+      "sub": "101 hours of diving, 5 days"
+     }
+    },
+    {
+     "text": "On March twenty-sixth, both men were brought out.",
+     "spoken": "On March twenty-sixth, both men were brought out.",
+     "reveal": false,
+     "scene": {
+      "setting": "arctic",
+      "time": "day",
+      "weather": "snow",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DIVE TIME",
+      "value": 6060,
+      "unit": "MIN",
+      "sub": "the recovery is done"
+     }
+    },
+    {
+     "text": "The next morning, they told the police. Nobody was charged.",
+     "spoken": "The next morning, they told the police. Nobody was charged.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "snow",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "The experts said it was too dangerous. Their friends brought them home.",
+     "spoken": "The experts said it was too dangerous... Their friends brought them home.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
