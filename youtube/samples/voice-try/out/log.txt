@@ -1,6 +1,0 @@
-1-chatterbox-own-voice-calm: ok, 9.2s audio in 48s
-2-chatterbox-puck: ok, 10.4s audio in 56s
-3-chatterbox-echo: ok, 8.6s audio in 44s
-4-chatterbox-michael-clear: ok, 9.7s audio in 49s
-5-pocket-marius: ok, 13.4s audio in 6s
-6-pocket-alba: ok, 9.9s audio in 4s
