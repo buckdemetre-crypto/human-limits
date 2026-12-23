@@ -1,0 +1,6 @@
+1-michael-steady: ok, 9.7s audio in 57s
+2-michael-more-emotion: ok, 9.4s audio in 47s
+3-michael-most-dramatic: ok, 9.7s audio in 48s
+4-michael-deeper-onyx-mix: ok, 9.4s audio in 48s
+5-michael-slower: ok, 9.4s audio in 49s
+6-michael-another-take: ok, 9.8s audio in 53s
