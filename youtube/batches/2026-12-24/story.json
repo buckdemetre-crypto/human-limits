@@ -1,0 +1,683 @@
+{
+ "story": "Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)",
+ "summary": "An explosion traps thirteen men in the Sago coal mine; after 41 hours a garbled radio report tells their families twelve are alive, but only Randal McCloy survived.",
+ "date": "2026-12-24",
+ "lessons_applied": [
+  "Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 to 59 seconds at 134 to 146 words.",
+  "Mine disaster after last night's cave dive, so the underground sub-type changes; the story has the lone-survivor twist that made Perseus a top night.",
+  "Part 1 first title copies the Perseus pattern (a hard count of men, then how many came out), the channel's best title shape.",
+  "Few hard names, each spelled for the voice (Say-go, Toe-ler), and only short '...' pauses on reveal lines, to cut words-off and keep the time down."
+ ],
+ "experiment": {
+  "change": "All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74.",
+  "why": "Last night's parts ran 70 to 74 seconds; the 52 to 58 second nights (Dec 20) were not worse, and the viral Shorts in the niche are short and fast. Not tested before; the last two nights tested a hook object and title naming. Score by Part 1 views against Dec 21, 22 and 23."
+ },
+ "sources": [
+  "https://www.npr.org/2006/01/04/5082049/twelve-men-found-dead-in-west-virginia-coal-mine",
+  "https://www.npr.org/2006/04/27/5366921/text-of-mine-survivor-randal-mccloys-letter",
+  "https://www.foxnews.com/story/timeline-what-went-wrong-at-mine-explosion",
+  "https://foxnews.com/story/doomed-miners-wrote-farewell-notes-to-families",
+  "https://www.cbsnews.com/news/rescuers-got-close-to-miners",
+  "https://www.history.com/this-day-in-history/january-2/13-coal-miners-are-trapped-in-sago-mine-disaster-west-virginia",
+  "https://www.spokesman.com/stories/2006/mar/31/miracle-miner-goes-home-much-sooner-than-expected",
+  "https://usminedisasters.miningquiz.com/download/SagoMineDisasterJuly2006FINAL.pdf",
+  "https://arlweb.msha.gov/FATALS/2006/FAB06c1-12.asp"
+ ],
+ "check": [
+  "Explosion time: 6:26 a.m. per the mine-clock correction in the MSHA-based report; MSHA's preliminary bulletin says about 6:30 a.m.",
+  "Curtain size: McCloy's letter says it enclosed about 35 feet; NPR described a fabric barrier about 20 feet wide (neither is in the script).",
+  "McCloy's age is given as 26 (Spokesman-Review) and 27 (NPR); left out of the script.",
+  "The 1,300 ppm carbon monoxide reading came from a borehole about 300 feet from the face, not inside the curtain; the script says 'a hole down near them'.",
+  "'Within twenty minutes' vs 'nearly three hours': ICG said it knew within about 20 minutes; families were told around 2:30 to 3 a.m. The script says 'nearly three hours'.",
+  "Hours on the data panel are counted from 6:26 a.m. on January 2 (41 h at 11:45 p.m. Jan 3, 42 h at 12:30 a.m., about 44 h at about 3 a.m. Jan 4)."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "The Sago Mine explodes; twelve men survive the blast, at least four air packs fail, they wall themselves in behind a curtain, and the first rescuers turn back 2,000 feet away.",
+   "titles": [
+    "13 Men Were Trapped in This Mine. Only One Came Out (Part 1)",
+    "Their Air Packs Failed 260 Feet Underground (Part 1)",
+    "The Sago Mine Tragedy: Help Got Within 2,000 Feet (Part 1)"
+   ],
+   "description": "On the morning of January 2, 2006, the first shift after New Year's, an explosion tore through the Sago coal mine near Tallmansville, West Virginia. Thirteen men were trapped about 260 feet underground. Terry Helms was killed by the blast, and the other twelve pulled on emergency air packs meant to give about an hour of oxygen, but at least four did not work. They sealed themselves in behind a curtain at the coal face. An hour later, a crew got within 2,000 feet of them. What happened next?\n\nPart 1 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minedisaster",
+    "mining",
+    "trappedunderground",
+    "sagomine",
+    "westvirginia",
+    "coalminers",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Church bells rang for twelve miners found alive.",
+     "spoken": "Church bells rang for twelve miners found alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Eleven of them were already dead.",
+     "spoken": "Eleven of them... were already dead.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Sago Mine, West Virginia. January second, two thousand six. Six twenty-six a.m.",
+     "spoken": "Say-go Mine, West Virginia. January second, two thousand six. Six twenty-six, A M.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "Sago Mine, 2006"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "6:26 a.m., January 2"
+     }
+    },
+    {
+     "text": "First shift after New Year's. Thirteen men are deep inside, two hundred sixty feet down.",
+     "spoken": "First shift after New Year's. Thirteen men are deep inside, two hundred sixty feet down.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "260 ft below the surface"
+     }
+    },
+    {
+     "text": "Then an explosion rips through the mine.",
+     "spoken": "Then... an explosion rips through the mine.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "6:26 a.m."
+     },
+     "tag": "EXPLOSION"
+    },
+    {
+     "text": "Terry Helms is killed by the blast. Twelve men survive it.",
+     "spoken": "Terry Helms is killed by the blast. Twelve men survive it.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Smoke fills the tunnel. They pull on emergency air packs, about an hour of oxygen each.",
+     "spoken": "Smoke fills the tunnel. They pull on emergency air packs, about an hour of oxygen each.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "about 1 hour of air each"
+     }
+    },
+    {
+     "text": "At least four don't work.",
+     "spoken": "At least four... don't work.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "4 AIR PACKS FAILED"
+    },
+    {
+     "text": "Randal McCloy shares his with Jerry Groves. They try to walk out. The air is too thick.",
+     "spoken": "Randal McCloy shares his with Jerry Groves. They try to walk out. The air is too thick.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "So they retreat to the coal face and hang a curtain to seal themselves in.",
+     "spoken": "So, they retreat to the coal face, and hang a curtain to seal themselves in.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "One hour after the blast, a five-man crew gets within two thousand feet of them.",
+     "spoken": "One hour after the blast, a five-man crew gets within two thousand feet of them.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 1,
+      "unit": "HRS",
+      "sub": "2,000 ft from the trapped men"
+     },
+     "tag": "2,000 FT AWAY"
+    },
+    {
+     "text": "Then the gas turns them back.",
+     "spoken": "Then... the gas turns them back.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 1,
+      "unit": "HRS",
+      "sub": "rescuers forced out"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Behind the curtain the men hammer on roof bolts with no answer, pray, and write letters home while carbon monoxide rises; 41 hours in, rescuers reach them and a radio report says twelve alive.",
+   "titles": [
+    "Trapped 260 Feet Down, They Wrote Letters Home (Part 2)",
+    "They Hammered on the Rock for Help. Nobody Answered (Part 2)",
+    "41 Hours Trapped Behind a Curtain in the Sago Mine (Part 2)"
+   ],
+   "description": "Twelve miners were sealed behind a curtain deep in West Virginia's Sago Mine, and the first rescue crew had turned back. Up top, it took about eleven hours before rescue teams went in. Below, the men took turns beating on the roof bolts with a sledgehammer, hoping someone would hear. Nobody answered. Their foreman, Junior Toler, led them in prayer, and some wrote letters to their families. A hole drilled near them found 1,300 parts per million of carbon monoxide. After 41 hours, rescuers finally reached the curtain. What did they radio up?\n\nPart 2 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minedisaster",
+    "mining",
+    "trappedunderground",
+    "sagomine",
+    "westvirginia",
+    "coalminers",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Twelve men behind a curtain. Help came within two thousand feet, then left.",
+     "spoken": "Twelve men behind a curtain. Help came within two thousand feet, then left.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 1,
+      "unit": "HRS",
+      "sub": "rescuers 2,000 ft away"
+     }
+    },
+    {
+     "text": "Up top, officials take eleven hours to send rescue teams in.",
+     "spoken": "Up top, officials take eleven hours to send rescue teams in.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 11,
+      "unit": "HRS",
+      "sub": "teams enter about 5:25 p.m."
+     },
+     "tag": "11 HOURS TO GO IN"
+    },
+    {
+     "text": "Below, the men take turns with a sledgehammer, beating on the steel roof bolts.",
+     "spoken": "Below, the men take turns with a sledgehammer, beating on the steel roof bolts.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They pull off their air packs to swing harder.",
+     "spoken": "They pull off their air packs to swing harder.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Nobody answers.",
+     "spoken": "Nobody... answers.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "NO ANSWER"
+    },
+    {
+     "text": "So they sit and wait. McCloy lies low, taking shallow breaths.",
+     "spoken": "So, they sit, and wait. McCloy lies low, taking shallow breaths.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Their foreman, Junior Toler, leads them in prayer.",
+     "spoken": "Their foreman, Junior Toe-ler, leads them in prayer.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then someone says they should write to their families.",
+     "spoken": "Then someone says they should write to their families.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "McCloy writes to his wife, Anna, and his kids. He tucks it into a friend's lunch box.",
+     "spoken": "McCloy writes to his wife, Anna, and his kids. He tucks it into a friend's lunch box.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Day two. Rescuers drill a hole down near them. Thirteen hundred parts per million of carbon monoxide.",
+     "spoken": "Day two. Rescuers drill a hole down near them. Thirteen hundred parts per million of carbon monoxide.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "day",
+      "weather": "dust",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "1,300 PPM CO"
+    },
+    {
+     "text": "One by one, the men pass out.",
+     "spoken": "One by one... the men pass out.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Forty-one hours in, rescuers reach the curtain.",
+     "spoken": "Forty-one hours in, rescuers reach the curtain.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 41,
+      "unit": "HRS",
+      "sub": "about 11:45 p.m., January 3"
+     }
+    },
+    {
+     "text": "Then a radio message hits the surface. Twelve alive.",
+     "spoken": "Then a radio message hits the surface... Twelve alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 41,
+      "unit": "HRS",
+      "sub": "11:45 p.m."
+     },
+     "tag": "\"12 ALIVE\""
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "The town celebrates twelve survivors, but the truth is one; for nearly three hours nobody tells the families, Randal McCloy survives a coma and goes home, and Junior Toler's last note is found.",
+   "titles": [
+    "The Town Was Told 12 Miners Lived. Only One Did (Part 3)",
+    "The Church Bells Rang for the Wrong News (Part 3)",
+    "The Last Note From 260 Feet Down (Part 3)"
+   ],
+   "description": "Just before midnight on January 3, 2006, word reached the surface that twelve Sago miners were alive, and families at Sago Baptist Church cheered as the bells rang. By 12:30 a.m. the command center knew the truth: one survivor, eleven men dead, but the families were not told for nearly three hours. The survivor, Randal McCloy, was carried out unconscious after about 41 hours underground. He spent weeks in a coma with a brain injury and went home on March 30, 2006. Junior Toler left a note telling his family it wasn't bad, he just went to sleep.\n\nPart 3 of 3. Follow Human Limits for more true survival stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minedisaster",
+    "mining",
+    "trappedunderground",
+    "sagomine",
+    "westvirginia",
+    "coalminers",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Twelve miners alive. That's the word on the surface just before midnight.",
+     "spoken": "Twelve miners alive. That's the word on the surface just before midnight.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 41,
+      "unit": "HRS",
+      "sub": "11:45 p.m., January 3"
+     }
+    },
+    {
+     "text": "At Sago Baptist Church, families run outside cheering. The church bells ring.",
+     "spoken": "At Say-go Baptist Church, families run outside cheering. The church bells ring.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "Sago Baptist Church"
+     }
+    },
+    {
+     "text": "The governor announces it. TV calls it a miracle.",
+     "spoken": "The governor announces it. TV calls it a miracle.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "\"MIRACLE\""
+    },
+    {
+     "text": "But at twelve thirty, the command center hears the truth.",
+     "spoken": "But at twelve thirty... the command center hears the truth.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 42,
+      "unit": "HRS",
+      "sub": "12:30 a.m., January 4"
+     }
+    },
+    {
+     "text": "One survivor. Eleven men found dead.",
+     "spoken": "One survivor. Eleven men... found dead.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 42,
+      "unit": "HRS",
+      "sub": "12 of 13 men lost"
+     },
+     "tag": "1 SURVIVOR"
+    },
+    {
+     "text": "For nearly three hours, nobody tells the families.",
+     "spoken": "For nearly three hours... nobody tells the families.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 44,
+      "unit": "HRS",
+      "sub": "families told about 3 a.m."
+     },
+     "tag": "3 HOURS OF SILENCE"
+    },
+    {
+     "text": "The one who lived is Randal McCloy. He's carried out unconscious.",
+     "spoken": "The one who lived is Randal McCloy. He's carried out unconscious.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He spends weeks in a coma with a brain injury. On March thirtieth, he goes home.",
+     "spoken": "He spends weeks in a coma, with a brain injury. On March thirtieth, he goes home.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "medium",
+      "stamp": "March 30, 2006"
+     }
+    },
+    {
+     "text": "Some of the men behind the curtain had left goodbye notes.",
+     "spoken": "Some of the men behind the curtain had left goodbye notes.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Junior Toler wrote his on the back of an insurance form, in shaky letters.",
+     "spoken": "Junior Toe-ler wrote his on the back of an insurance form, in shaky letters.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "“It wasn't bad,” he wrote. “I just went to sleep.”",
+     "spoken": "“It wasn't bad,” he wrote... “I just went to sleep.”",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}

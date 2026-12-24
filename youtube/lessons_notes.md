@@ -39,3 +39,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: all three first titles use the viral "The ___ Cave Tragedy" naming pattern ("The Plura Cave Tragedy, 360 Feet Under the Ice") instead of a count or depth headline, copied from the two biggest cave Shorts on the viral list (Nutty Putty 23M, Lacueva 15M). Score by Part 1 views vs Dec 19, 20, 21.
 - Also: cave dive after last night's mine (sub-type change); every Finnish name and Plura spelled phonetically in spoken (words-off 5 of 5 nights); parts 154/153/157 words with short beats.
 - Next night: check Part 3 stays under 60 s at 157 words and whether the phonetic names cut words-off. Pick deep water, a wreck or a non-diving cave next, not another cave dive.
+
+## 2026-12-24 (Sago Mine, twelve announced alive, one survived)
+- Experiment: all three parts cut to about 122 to 134 words in 12 or 13 beats, aiming for 50 to 58 s, because last night's 154-word parts ran 70 to 74 s with the British narrator. Score by Part 1 views vs Dec 21, 22, 23.
+- Also: mine disaster after last night's cave dive (sub-type change); Part 1 first title copies Perseus ("13 Men Were Trapped in This Mine. Only One Came Out"); hook is the false "twelve alive" report with church bells, the lone-survivor twist pattern; only Sago and Toler spelled phonetically.
+- Next night: check every part ran under 60 s at this length and whether Part 3 / Part 1 holds; pick a cave or deep-water story next, not another mine.
