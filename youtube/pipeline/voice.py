@@ -1,8 +1,7 @@
-"""Narration for each part: Kokoro bm_lewis, British narrator ("voice L", picked Dec 20; was voice C = am_michael + am_onyx).
-
-Fallbacks, in order, if Kokoro can't be loaded: Chatterbox cloning the "michael" reference ("voice G"), then ElevenLabs (if ELEVENLABS_API_KEY and
+"""Narration for each part: Chatterbox cloning a Kokoro am_michael clip, "slower" setting ("voice M", picked Dec 24).
+Fallbacks, in order: Kokoro am_michael, then Chatterbox cloning the "michael" reference ("voice G"), then ElevenLabs (if ELEVENLABS_API_KEY and
 ELEVENLABS_VOICE_ID are set), then Pocket TTS "michael" directly.
-Every take is checked with faster-whisper; bad takes are regenerated with the next seed (up to 5).
+Every take is checked with faster-whisper; bad takes are regenerated with the next seed (up to 3 for Chatterbox, 5 otherwise).
 Writes work/PartN_narration.wav (polished) and work/PartN_beats.json (beat start/end in seconds).
 """
 import json, os, re, subprocess, pathlib, difflib
@@ -46,30 +45,50 @@ def make_ref():
 
 
 engine, gen = None, None
-# Voice L: Kokoro bm_lewis (British) is the main narrator; Chatterbox, ElevenLabs and Pocket TTS are fallbacks.
+MAX_TAKES = 5
+# Voice M (Demetre's pick, Dec 24: samples/voices/michael/5-michael-slower.mp3): Chatterbox cloning a Kokoro
+# am_michael clip, with emotion. exaggeration 0.75, cfg_weight 0.5 (slower, more careful), temperature 0.9.
+REF_M = ROOT / "assets" / "ref_kokoro_michael.wav"
 try:
-    import urllib.request
-    from kokoro_onnx import Kokoro
-    KOKORO_BLEND = {"bm_lewis": 1.0}
-    KOKORO_SPEED = 1.0
-    KOKORO_LANG = "en-gb"
-    KDIR = pathlib.Path.home() / ".cache" / "kokoro"
-    KDIR.mkdir(parents=True, exist_ok=True)
-    KURL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
-    for fn in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
-        if not (KDIR / fn).exists():
-            urllib.request.urlretrieve(KURL + fn, str(KDIR / (fn + ".part")))
-            (KDIR / (fn + ".part")).rename(KDIR / fn)
-    kok = Kokoro(str(KDIR / "kokoro-v1.0.onnx"), str(KDIR / "voices-v1.0.bin"))
-    style = sum(kok.get_voice_style(v) * w for v, w in KOKORO_BLEND.items())
+    import torch
+    from chatterbox.tts import ChatterboxTTS
+    model = ChatterboxTTS.from_pretrained(device="cpu")
 
     def gen(text, take):
-        audio, sample_rate = kok.create(text, voice=style, speed=KOKORO_SPEED - 0.03 * take, lang=KOKORO_LANG)
-        return resample(np.asarray(audio, dtype=np.float32), sample_rate, SR)
-    engine = "Kokoro bm_lewis (voice L: British)"
+        torch.manual_seed(7 + take)
+        w = model.generate(text, audio_prompt_path=str(REF_M), exaggeration=0.75, cfg_weight=0.5, temperature=0.9)
+        return resample(w.squeeze(0).numpy().astype(np.float32), model.sr, SR)
+    engine = "Chatterbox (voice M: michael, slower)"
+    MAX_TAKES = 3  # Chatterbox is slow on the CPU runner
 except Exception as e:  # noqa: BLE001
     gen = None
-    problems.append(f"Kokoro unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
+    problems.append(f"Chatterbox voice M unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
+
+# Fallback 1: Kokoro am_michael (plain, no emotion). Keep the name KOKORO_BLEND: the nightly task checks for it.
+if gen is None:
+    try:
+        import urllib.request
+        from kokoro_onnx import Kokoro
+        KOKORO_BLEND = {"am_michael": 1.0}
+        KOKORO_SPEED = 1.0
+        KOKORO_LANG = "en-us"
+        KDIR = pathlib.Path.home() / ".cache" / "kokoro"
+        KDIR.mkdir(parents=True, exist_ok=True)
+        KURL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+        for fn in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+            if not (KDIR / fn).exists():
+                urllib.request.urlretrieve(KURL + fn, str(KDIR / (fn + ".part")))
+                (KDIR / (fn + ".part")).rename(KDIR / fn)
+        kok = Kokoro(str(KDIR / "kokoro-v1.0.onnx"), str(KDIR / "voices-v1.0.bin"))
+        style = sum(kok.get_voice_style(v) * w for v, w in KOKORO_BLEND.items())
+
+        def gen(text, take):
+            audio, sample_rate = kok.create(text, voice=style, speed=KOKORO_SPEED - 0.03 * take, lang=KOKORO_LANG)
+            return resample(np.asarray(audio, dtype=np.float32), sample_rate, SR)
+        engine = "Kokoro am_michael (fallback)"
+    except Exception as e:  # noqa: BLE001
+        gen = None
+        problems.append(f"Kokoro unavailable ({type(e).__name__}: {str(e)[:120]}); used a fallback voice.")
 
 if gen is None:
     try:
@@ -162,7 +181,7 @@ for part in story["parts"]:
     clips, timing, t = [], [], 0.0
     for i, b in enumerate(beats):
         best = None
-        for take in range(5):
+        for take in range(MAX_TAKES):
             try:
                 a = trim(gen(b["spoken"], take), SR)
             except Exception as e:  # noqa: BLE001
