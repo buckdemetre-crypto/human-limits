@@ -10,7 +10,7 @@ pacing and topics (true stories are public history), never other creators' scrip
 
   python trends.py
 """
-import datetime as dt, json, pathlib, re, sys, urllib.parse, urllib.request
+import datetime as dt, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 YT = pathlib.Path(__file__).resolve().parents[1]
@@ -30,9 +30,15 @@ DEFAULT_WATCH = {
 }
 
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, tries=3):
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or i == tries - 1:
+                raise
+            time.sleep(10 * (i + 1))
 
 
 def load(p, default):
@@ -185,7 +191,8 @@ def main():
     # keep the 25 channels with the most hits
     w["channels"] = dict(sorted(w["channels"].items(), key=lambda kv: -kv[1].get("hits", 0))[:25])
     recent = []
-    for cid, c in w["channels"].items():
+    for cid, c in list(w["channels"].items())[:12]:  # the 12 strongest: many quick feed reads get 503s
+        time.sleep(2)
         try:
             name, vids = feed(cid)
             c["name"] = name or c.get("name", "")
