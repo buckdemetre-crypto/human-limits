@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-24",
+ "story": "Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)",
+ "made": "2026-12-24T06:59:10+00:00",
+ "voice_engine": "Kokoro bm_lewis (voice L: British)",
+ "lessons_applied": [
+  "Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 to 59 seconds at 134 to 146 words.",
+  "Mine disaster after last night's cave dive, so the underground sub-type changes; the story has the lone-survivor twist that made Perseus a top night.",
+  "Part 1 first title copies the Perseus pattern (a hard count of men, then how many came out), the channel's best title shape.",
+  "Few hard names, each spelled for the voice (Say-go, Toe-ler), and only short '...' pauses on reveal lines, to cut words-off and keep the time down."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "13 Men Were Trapped in This Mine. Only One Came Out (Part 1)",
+   "words": 134,
+   "beats": 12,
+   "hook": "Church bells rang for twelve miners found alive.",
+   "last_line": "Then the gas turns them back.",
+   "hook_words": 8,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 0,
+    "words_off": 4,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 57.7
+  },
+  {
+   "part": 2,
+   "title": "Trapped 260 Feet Down, They Wrote Letters Home (Part 2)",
+   "words": 134,
+   "beats": 13,
+   "hook": "Twelve men behind a curtain.",
+   "last_line": "Then a radio message hits the surface. Twelve alive.",
+   "hook_words": 5,
+   "hud_beats": 4,
+   "tags": 4,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 59.0
+  },
+  {
+   "part": 3,
+   "title": "The Town Was Told 12 Miners Lived. Only One Did (Part 3)",
+   "words": 122,
+   "beats": 12,
+   "hook": "Twelve miners alive.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 3,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 0,
+    "words_off": 4,
+    "words_off_with_numbers": 2
+   },
+   "seconds": 54.8
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening)."
+ ],
+ "good": []
+}

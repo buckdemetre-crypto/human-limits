@@ -65,33 +65,38 @@
   {
    "t": 1798008830905,
    "text": "New batch: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798095558546,
+   "text": "New batch: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-23T06:53:50Z",
+ "updatedAt": "2026-12-24T06:59:18Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 23): Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014).",
+  "Latest batch (Dec 24): Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 23",
-  "desc": "Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-23",
+  "status": "Dec 24",
+  "desc": "Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-24",
   "details": [
-   "Part 1: Under the ice of Plura, Huotarinen gets stuck at 110 m and drowns while Grönqvist tries to help; three friends are already on their way down toward his body.",
-   "Part 2: Rantanen squeezes past the body, Uusimäki dies, and Känkänen turns back alone through the deepest section toward a hole that is freezing shut.",
-   "Part 3: Känkänen breaks through the ice after 11.5 hours, British experts call the recovery too dangerous, and seven weeks later the Finns go back in secret and bring both friends home.",
-   "Check: Helsingin Sanomat withheld Jari Uusimäki's surname at his family's request; Wikipedia and Jill Heinerth's article name him. The script uses his full name.",
-   "Check: Recovery timing: BBC says about seven weeks later, Helsingin Sanomat says the bodies came out on 26 March 2014 (seven weeks after 6 February); the five-day operation started a few days before.",
-   "Check: Depth where Huotarinen died: 110 m (BBC) or 111 m (Helsingin Sanomat). Deepest point given as 130 m (HS, Heinerth) or over 130 m (BBC).",
+   "Part 1: The Sago Mine explodes; twelve men survive the blast, at least four air packs fail, they wall themselves in behind a curtain, and the first rescuers turn back 2,000 feet away.",
+   "Part 2: Behind the curtain the men hammer on roof bolts with no answer, pray, and write letters home while carbon monoxide rises; 41 hours in, rescuers reach them and a radio report says twelve alive.",
+   "Part 3: The town celebrates twelve survivors, but the truth is one; for nearly three hours nobody tells the families, Randal McCloy survives a coma and goes home, and Junior Toler's last note is found.",
+   "Check: Explosion time: 6:26 a.m. per the mine-clock correction in the MSHA-based report; MSHA's preliminary bulletin says about 6:30 a.m.",
+   "Check: Curtain size: McCloy's letter says it enclosed about 35 feet; NPR described a fabric barrier about 20 feet wide (neither is in the script).",
+   "Check: McCloy's age is given as 26 (Spokesman-Review) and 27 (NPR); left out of the script.",
    "Voice: Kokoro bm_lewis (voice L: British)",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.76)): \"February sixth, twenty fourteen. Five Finnish divers cut a h\"",
-   "Voice note: Part 1, beat 6 never got a clean take (words off (0.67)): \"Five hours. Down to four hundred twenty-seven feet.\"",
-   "Voice note: Part 1, beat 7 never got a clean take (words off (0.47)): \"Patrik Grönqvist and Jari Huotarinen go first. Three friends\""
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.88)): \"Church bells rang for twelve miners found alive.\"",
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.83)): \"Eleven of them were already dead.\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.48)): \"Sago Mine, West Virginia. January second, two thousand six. \""
   ]
  },
  "story_log": [
+  "Dec 24: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)",
   "Dec 23: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)",
   "Dec 22: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)",
   "Dec 21: Johann Westhauser, trapped 1,000 m down in Germany's Riesending Cave (2014)",
@@ -116,19 +121,19 @@
  ],
  "next": [
   {
-   "t": 1798079400000,
+   "t": 1798165800000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798083000000,
+   "t": 1798169400000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798086600000,
+   "t": 1798173000000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798093020000,
+   "t": 1798179420000,
    "text": "Next nightly batch"
   }
  ]
