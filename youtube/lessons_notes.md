@@ -44,3 +44,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: all three parts cut to about 122 to 134 words in 12 or 13 beats, aiming for 50 to 58 s, because last night's 154-word parts ran 70 to 74 s with the British narrator. Score by Part 1 views vs Dec 21, 22, 23.
 - Also: mine disaster after last night's cave dive (sub-type change); Part 1 first title copies Perseus ("13 Men Were Trapped in This Mine. Only One Came Out"); hook is the false "twelve alive" report with church bells, the lone-survivor twist pattern; only Sago and Toler spelled phonetically.
 - Next night: check every part ran under 60 s at this length and whether Part 3 / Part 1 holds; pick a cave or deep-water story next, not another mine.
+
+## 2026-12-25 (Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave)
+- Experiment: all three first titles use the "The Woman Who..." person pattern ("The Woman Who Broke Her Leg 1,000 Feet Inside a Cave"), copied from the 16M-view "The Teen who Survived a Plane Crash AND 11 Days in the Amazon" on the viral list. Score by Part 1 views vs Dec 22, 23, 24.
+- Also: injured caver deep in a cave after last night's mine (sub-type change); first night on the slower voice M, so parts held at 144 to 147 words; only Lechuguilla and Mobley spelled phonetically.
+- Next night: check voice M run times at about 145 words (trim if over 60 s) and words-off on the phonetic names. Pick deep water, a wreck or a cave dive next, not another injured caver.

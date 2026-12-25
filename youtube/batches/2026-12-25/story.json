@@ -1,0 +1,696 @@
+{
+ "story": "Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)",
+ "summary": "A rock handhold breaks a veteran caver's leg 1,000 feet underground, and more than 170 rescuers spend four days hauling her out over cliffs and a 100-foot chasm.",
+ "date": "2026-12-25",
+ "lessons_applied": [
+  "Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.",
+  "Caver hurt deep in a cave after last night's mine disaster, so the underground sub-type changes; same trapped-deep-underground shape as Bushman's Hole and Riesending.",
+  "Parts kept at about 135 to 145 words in 12 to 14 short beats, because the new slower narrator (voice M) starts tonight and Sago at 122 to 134 words already ran 55 to 59 seconds.",
+  "Only two hard names, each spelled for the voice (Letch-uh-gee-uh, Mobe-lee), since words-off came up on 5 of the last 5 nights."
+ ],
+ "experiment": {
+  "change": "First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline.",
+  "why": "'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' has 16M views on the viral list, and we have never tried a person-first title; the last three experiments (same-number titles, odd-object hook, 'Cave Tragedy' titles) were not person-first."
+ },
+ "sources": [
+  "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1991/rt9104/910403/04030574.htm",
+  "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1991/rt9104/910405/04050127.htm",
+  "https://www.deseret.com/1991/4/4/18913697/yee-haw-spunky-spelunker-leaves-cave/",
+  "https://caves.org/wp-content/uploads/2021/10/December_92_ACA91.pdf",
+  "https://npshistory.com/morningreport/1991/04-04.htm",
+  "https://www.insideedition.com/emily-mobley-who-was-pulled-cave-1991-monitoring-thailand-rescue-effort-44861",
+  "https://karstworlds.com/1991/06"
+ ],
+ "check": [
+  "Exit time: AP/Deseret say just after 1 a.m. Thursday April 4; the NSS accident report says 2:30 a.m. Script says 'early hours of Thursday'.",
+  "Distance in: news says about two miles; NSS report says about 1.5 miles. Script says 'more than a mile'.",
+  "Rescuer count: NSS report says more than 176; Inside Edition says more than 200. Script says more than 170.",
+  "Rock weight: 80 lb (AP), 70 to 80 lb (NSS), 90 lb (El Paso Times). Script uses 80.",
+  "Years caving: 20 (Roanoke Times) vs 22 (Deseret)."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "On a mapping trip deep in Lechuguilla, an 80-pound handhold breaks Emily Mobley's leg 1,000 feet down, and the only way out runs past a chasm.",
+   "titles": [
+    "The Woman Who Broke Her Leg 1,000 Feet Inside a Cave (Part 1)",
+    "One Loose Rock, 1,000 Feet Underground (Part 1)",
+    "She Did Cave Rescues. Then She Needed One (Part 1)"
+   ],
+   "description": "In March 1991, five cavers went deep into Lechuguilla Cave in New Mexico, the deepest cave in the United States and closed to the public, to map new passages. One of them was Emily Davis Mobley, 40, with twenty years of caving behind her. Early on Sunday, March 31, about 1,000 feet below the entrance, a handhold she grabbed turned out to be part of an 80-pound rock. It came loose and broke her left leg. A doctor on the team gave her painkillers while a caver headed for the surface. But how do you carry someone with a broken leg out of a cave full of cliffs and chasms?\n\nPart 1 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "caverescue",
+    "cave",
+    "lechuguilla",
+    "newmexico",
+    "trappedunderground",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "One loose handhold trapped her a thousand feet underground.",
+     "spoken": "One loose handhold trapped her a thousand feet underground.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1000,
+      "unit": "FT",
+      "sub": "about 300 m below the entrance"
+     }
+    },
+    {
+     "text": "Lechuguilla Cave, New Mexico. The deepest cave in America, closed to the public.",
+     "spoken": "Letch-uh-gee-uh Cave, New Mexico. The deepest cave in America, closed to the public.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": "LECHUGUILLA CAVE, NM"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1565,
+      "unit": "FT",
+      "sub": "the cave's deepest point"
+     }
+    },
+    {
+     "text": "March, nineteen ninety-one. Five cavers walk in to map new passages.",
+     "spoken": "March, nineteen ninety-one. Five cavers walk in to map new passages.",
+     "reveal": false,
+     "scene": {
+      "setting": "desert",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "MARCH 30, 1991"
+     }
+    },
+    {
+     "text": "One of them is Emily Davis Mobley. Forty years old, twenty years of caving.",
+     "spoken": "One of them is Emily Davis Mobe-lee. Forty years old, twenty years of caving.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "They work through the night, more than a mile from daylight.",
+     "spoken": "They work through the night, more than a mile from daylight.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1000,
+      "unit": "FT",
+      "sub": "more than a mile from the entrance"
+     }
+    },
+    {
+     "text": "Sunday morning, Emily climbs a ten foot wall of broken rock.",
+     "spoken": "Sunday morning, Emily climbs a ten foot wall of broken rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": "SUNDAY, 6:30 AM"
+     }
+    },
+    {
+     "text": "She grabs a handhold. It's part of an eighty pound rock. And it comes loose.",
+     "spoken": "She grabs a handhold. It's part of an eighty pound rock... And it comes loose.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "80 LB ROCK"
+    },
+    {
+     "text": "She slides down. The rock slams into her left leg.",
+     "spoken": "She slides down. The rock slams into her left leg.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Her shin bone is broken.",
+     "spoken": "Her shin bone... is broken.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 1000,
+      "unit": "FT",
+      "sub": "about 300 m below the entrance"
+     }
+    },
+    {
+     "text": "Luckily, one of the five is a doctor. He gives her painkillers.",
+     "spoken": "Luckily, one of the five is a doctor. He gives her painkillers.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Emily knows what comes next. She has worked cave rescues herself.",
+     "spoken": "Emily knows what comes next. She has worked cave rescues herself.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "SHE'S DONE CAVE RESCUES"
+    },
+    {
+     "text": "A caver heads for the surface to raise the alarm.",
+     "spoken": "A caver heads for the surface to raise the alarm.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "ALARM RAISED"
+    },
+    {
+     "text": "Between her and daylight are cliffs, crawls... and a chasm called Freakout Traverse.",
+     "spoken": "Between her and daylight are cliffs, crawls... and a chasm, called Freakout Traverse.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Rescuers phone her, she asks for pizza and a hairbrush, they haul her up a 250-foot wall and through the Rift to the edge of Freakout Traverse.",
+   "titles": [
+    "The Woman Who Ordered Pizza 1,000 Feet Underground (Part 2)",
+    "Hauled Up a 250-Foot Cave Wall With a Broken Leg (Part 2)",
+    "A Stretcher, a Broken Leg and a 100-Foot Drop (Part 2)"
+   ],
+   "description": "Emily Davis Mobley is lying with a broken leg 1,000 feet down in Lechuguilla Cave. Cave rescuers from across the country pour in, run a phone line down to her, and strap her to a stretcher. Her first requests are a pizza and a hairbrush. On Tuesday they haul her up the Great White Way, a 250-foot wall of rock ledges, and by that night she is nearly halfway out. Then on Wednesday comes Freakout Traverse, a 40-foot-wide chasm with a 100-foot drop. Can they get a stretcher across it?\n\nPart 2 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "caverescue",
+    "cave",
+    "lechuguilla",
+    "newmexico",
+    "trappedunderground",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "A broken leg, a thousand feet down, and a forty foot chasm in the way.",
+     "spoken": "A broken leg, a thousand feet down, and a forty foot chasm in the way.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Rescuers come from across the country. They string a phone line down to her.",
+     "spoken": "Rescuers come from across the country. They string a phone line down to her.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "radio",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "RESCUERS FROM ACROSS THE US"
+    },
+    {
+     "text": "Her first requests? A pizza... and a hairbrush.",
+     "spoken": "Her first requests? A pizza... and a hairbrush.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Her leg goes into a splint. She's strapped onto a stretcher.",
+     "spoken": "Her leg goes into a splint. She's strapped onto a stretcher.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Tuesday. Rescuers haul her up the Great White Way, a two hundred fifty foot wall of rock ledges.",
+     "spoken": "Tuesday. Rescuers haul her up the Great White Way, a two hundred fifty foot wall of rock ledges.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "wide",
+      "stamp": "TUESDAY, APRIL 2"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 3,
+      "unit": "",
+      "sub": "Tuesday, April 2"
+     }
+    },
+    {
+     "text": "Where she can stand, she hobbles. Everywhere else, she's carried, slid, or hauled on ropes.",
+     "spoken": "Where she can stand, she hobbles. Everywhere else, she's carried, slid, or hauled on ropes.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 3,
+      "unit": "",
+      "sub": "Tuesday, April 2"
+     }
+    },
+    {
+     "text": "By Tuesday night, she's nearly halfway to the surface.",
+     "spoken": "By Tuesday night, she's nearly halfway to the surface.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 3,
+      "unit": "",
+      "sub": "Tuesday, April 2"
+     }
+    },
+    {
+     "text": "Wednesday. The Rift, an L shaped crack. Rescuers pass her hand to hand over wedged boulders.",
+     "spoken": "Wednesday. The Rift, an L shaped crack. Rescuers pass her hand to hand over wedged boulders.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "WEDNESDAY, APRIL 3"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 4,
+      "unit": "",
+      "sub": "Wednesday, April 3"
+     }
+    },
+    {
+     "text": "Then comes the worst part.",
+     "spoken": "Then... comes the worst part.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Freakout Traverse. Forty feet across. A hundred foot drop below.",
+     "spoken": "Freakout Traverse. Forty feet across. A hundred foot drop below.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 4,
+      "unit": "",
+      "sub": "Wednesday, April 3"
+     },
+     "tag": "100 FT DROP"
+    },
+    {
+     "text": "The ropes that will carry her are anchored to two boulders.",
+     "spoken": "The ropes that will carry her are anchored to two boulders.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "And Emily is about to cross it, strapped to a stretcher, with a broken leg.",
+     "spoken": "And Emily is about to cross it... strapped to a stretcher, with a broken leg.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "She crosses the chasm, comes out singing under the stars after four days, sends her pizza to the rescuers and plans to go back.",
+   "titles": [
+    "The Woman Who Came Out of the Cave Singing (Part 3)",
+    "4 Days, 170 Rescuers, 9,000 Feet of Rope (Part 3)",
+    "After 4 Days Underground, She Wanted to Go Back In (Part 3)"
+   ],
+   "description": "Strapped to a stretcher, Emily Davis Mobley is carried across Freakout Traverse on ropes anchored to two boulders, then through Glacier Bay, moving faster than officials expected. In the early hours of Thursday, April 4, 1991, after four days, she reached the surface of Lechuguilla Cave and sang that the stars were out. More than 170 people and over 9,000 feet of rope had gone into the rescue. She asked that her pizza go to the rescuers still below. Her leg was set in Carlsbad, she called her husband Bill in New York, and she told reporters she hoped to be back in the cave the next March.\n\nPart 3 of 3. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "caverescue",
+    "cave",
+    "lechuguilla",
+    "newmexico",
+    "trappedunderground",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "A stretcher, two boulders, and a hundred feet of empty air below.",
+     "spoken": "A stretcher, two boulders, and a hundred feet of empty air below.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 4,
+      "unit": "",
+      "sub": "Wednesday, April 3"
+     }
+    },
+    {
+     "text": "On the ropes, foot by foot, the stretcher moves out over the drop.",
+     "spoken": "On the ropes, foot by foot, the stretcher moves out over the drop.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "She makes it across.",
+     "spoken": "She makes it... across.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Then Glacier Bay. They're moving faster than anyone planned.",
+     "spoken": "Then Glacier Bay. They're moving faster than anyone planned.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 4,
+      "unit": "",
+      "sub": "Wednesday, April 3"
+     }
+    },
+    {
+     "text": "Officials expected her out Thursday or Friday.",
+     "spoken": "Officials expected her out Thursday or Friday.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "For the last seventy feet, they lift her straight up.",
+     "spoken": "For the last seventy feet, they lift her straight up.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "In the early hours of Thursday, Emily comes out into the open air.",
+     "spoken": "In the early hours of Thursday, Emily comes out into the open air.",
+     "reveal": false,
+     "scene": {
+      "setting": "desert",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": "THURSDAY, APRIL 4"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 5,
+      "unit": "",
+      "sub": "Thursday, April 4"
+     }
+    },
+    {
+     "text": "Her first words? She sings, “Oh, the stars are out tonight.”",
+     "spoken": "Her first words? She sings... Oh, the stars are out tonight.",
+     "reveal": true,
+     "scene": {
+      "setting": "desert",
+      "time": "night",
+      "weather": "stars",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "The pizza she asked for? She wants it sent to her rescuers, down below.",
+     "spoken": "The pizza she asked for? She wants it sent to her rescuers, down below.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "More than one hundred seventy people. Over nine thousand feet of rope.",
+     "spoken": "More than one hundred seventy people. Over nine thousand feet of rope.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "tag": "9,000 FT OF ROPE"
+    },
+    {
+     "text": "At the hospital in Carlsbad, she calls her husband, Bill.",
+     "spoken": "At the hospital in Carlsbad, she calls her husband, Bill.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 5,
+      "unit": "",
+      "sub": "Thursday, April 4"
+     }
+    },
+    {
+     "text": "She tells reporters this won't slow her down.",
+     "spoken": "She tells reporters this won't slow her down.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Four days to get her out of that cave. And all she wanted was to go back in.",
+     "spoken": "Four days to get her out of that cave... And all she wanted, was to go back in.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}
