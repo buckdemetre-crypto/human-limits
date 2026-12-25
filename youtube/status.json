@@ -69,33 +69,38 @@
   {
    "t": 1798095558546,
    "text": "New batch: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798183145069,
+   "text": "New batch: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-24T06:59:18Z",
+ "updatedAt": "2026-12-25T07:19:05Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 24): Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006).",
+  "Latest batch (Dec 25): Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 24",
-  "desc": "Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-24",
+  "status": "Dec 25",
+  "desc": "Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-25",
   "details": [
-   "Part 1: The Sago Mine explodes; twelve men survive the blast, at least four air packs fail, they wall themselves in behind a curtain, and the first rescuers turn back 2,000 feet away.",
-   "Part 2: Behind the curtain the men hammer on roof bolts with no answer, pray, and write letters home while carbon monoxide rises; 41 hours in, rescuers reach them and a radio report says twelve alive.",
-   "Part 3: The town celebrates twelve survivors, but the truth is one; for nearly three hours nobody tells the families, Randal McCloy survives a coma and goes home, and Junior Toler's last note is found.",
-   "Check: Explosion time: 6:26 a.m. per the mine-clock correction in the MSHA-based report; MSHA's preliminary bulletin says about 6:30 a.m.",
-   "Check: Curtain size: McCloy's letter says it enclosed about 35 feet; NPR described a fabric barrier about 20 feet wide (neither is in the script).",
-   "Check: McCloy's age is given as 26 (Spokesman-Review) and 27 (NPR); left out of the script.",
-   "Voice: Kokoro bm_lewis (voice L: British)",
-   "Voice note: Part 1, beat 1 never got a clean take (words off (0.88)): \"Church bells rang for twelve miners found alive.\"",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.83)): \"Eleven of them were already dead.\"",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.48)): \"Sago Mine, West Virginia. January second, two thousand six. \""
+   "Part 1: On a mapping trip deep in Lechuguilla, an 80-pound handhold breaks Emily Mobley's leg 1,000 feet down, and the only way out runs past a chasm.",
+   "Part 2: Rescuers phone her, she asks for pizza and a hairbrush, they haul her up a 250-foot wall and through the Rift to the edge of Freakout Traverse.",
+   "Part 3: She crosses the chasm, comes out singing under the stars after four days, sends her pizza to the rescuers and plans to go back.",
+   "Check: Exit time: AP/Deseret say just after 1 a.m. Thursday April 4; the NSS accident report says 2:30 a.m. Script says 'early hours of Thursday'.",
+   "Check: Distance in: news says about two miles; NSS report says about 1.5 miles. Script says 'more than a mile'.",
+   "Check: Rescuer count: NSS report says more than 176; Inside Edition says more than 200. Script says more than 170.",
+   "Voice: Chatterbox (voice M: michael, slower)",
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.84)): \"One loose handhold trapped her a thousand feet underground.\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.82)): \"March, nineteen ninety-one. Five cavers walk in to map new p\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.87)): \"One of them is Emily Davis Mobley. Forty years old, twenty y\""
   ]
  },
  "story_log": [
+  "Dec 25: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)",
   "Dec 24: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)",
   "Dec 23: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)",
   "Dec 22: Beaconsfield mine collapse, two miners trapped 925 m down for 14 days in Tasmania (2006)",
@@ -121,19 +126,19 @@
  ],
  "next": [
   {
-   "t": 1798165800000,
+   "t": 1798252200000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798169400000,
+   "t": 1798255800000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798173000000,
+   "t": 1798259400000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798179420000,
+   "t": 1798265820000,
    "text": "Next nightly batch"
   }
  ]

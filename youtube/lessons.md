@@ -1,13 +1,15 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-25 05:39 UTC. Views last fetched: 2026-12-23T06:53+00:00.
+Updated 2026-12-25 07:19 UTC. Views last fetched: 2026-12-23T06:53+00:00.
 
 ## Last night's production check
 
-2026-12-24: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)
-- Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- That night tried: Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 to 59 seconds at 134 to 146 words.; Mine disaster after last night's cave dive, so the underground sub-type changes; the story has the lone-survivor twist that made Perseus a top night.; Part 1 first title copies the Perseus pattern (a hard count of men, then how many came out), the channel's best title shape.; Few hard names, each spelled for the voice (Say-go, Toe-ler), and only short '...' pauses on reveal lines, to cut words-off and keep the time down.
+2026-12-25: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)
+- Part 1: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- Part 2: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- Part 3: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- That night tried: Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.; Caver hurt deep in a cave after last night's mine disaster, so the underground sub-type changes; same trapped-deep-underground shape as Bushman's Hole and Riesending.; Parts kept at about 135 to 145 words in 12 to 14 short beats, because the new slower narrator (voice M) starts tonight and Sago at 122 to 134 words already ran 55 to 59 seconds.; Only two hard names, each spelled for the voice (Letch-uh-gee-uh, Mobe-lee), since words-off came up on 5 of the last 5 nights.
 
 ## How each night did on YouTube
 
@@ -15,6 +17,7 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | – | – | – | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
 | 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | – | – | – | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
 | 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | – | – | – | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 0 (2d) | 0 (2d) | 1 (2d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
@@ -24,7 +27,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (6d) | 107 (6d) | 759 (6d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (7d) | 850 (7d) | 1,053 (7d) | – |
 | 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (8d) | 315 (8d) | 66 (8d) | – |
-| 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,063 (9d) | 264 (9d) | 925 (9d) | – |
 
 ## What worked and what didn't
 
@@ -54,6 +56,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 222 | waiting |
 | 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
 | 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | – | 222 | waiting |
+| 2026-12-25 | First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline. | – | 222 | waiting |
 
 ## Going viral in this niche right now
 
@@ -81,7 +84,7 @@ Biggest long videos (good for story ideas and title patterns):
 ## Problems that keep coming back
 
 - Rushed voice: 1 of the last 5 nights
-- Voice words off on lines without numbers: 5 of the last 5 nights
+- Voice words off on lines without numbers: 4 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
 
