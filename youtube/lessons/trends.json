@@ -1,31 +1,30 @@
 {
- "fetched": "2026-12-24T05:36+00:00",
+ "fetched": "2026-12-25T05:38+00:00",
  "errors": [
   "feed Atlas One: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Scary Interesting: HTTPError: HTTP Error 503: Service Unavailable",
   "feed I Shouldn't Be Alive: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed How to Survive Show: HTTPError: HTTP Error 503: Service Unavailable",
   "feed On The Verge: HTTPError: HTTP Error 503: Service Unavailable",
+  "feed How to Survive Show: HTTPError: HTTP Error 503: Service Unavailable",
   "feed True Survival Stories: HTTPError: HTTP Error 503: Service Unavailable",
   "feed eXtreme: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Be The Captain: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Max Edge: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Yesterday: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Uncovering: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Back 2 Basics Adventures: HTTPError: HTTP Error 503: Service Unavailable",
   "feed DocuReal: HTTPError: HTTP Error 503: Service Unavailable",
   "feed MasterofRoflness: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Landfall: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Extreme Survival Stories: HTTPError: HTTP Error 503: Service Unavailable",
+  "feed Back 2 Basics Adventures: HTTPError: HTTP Error 503: Service Unavailable",
+  "feed Simple Paint: HTTPError: HTTP Error 503: Service Unavailable",
+  "feed poi: HTTPError: HTTP Error 503: Service Unavailable",
   "feed SmartHER News: HTTPError: HTTP Error 503: Service Unavailable",
   "feed fern: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Simple Paint: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Fatally Curious: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed poi: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Gapa Vision: HTTPError: HTTP Error 503: Service Unavailable",
   "feed The Fool: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Netflix: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed What If Survival: HTTPError: HTTP Error 503: Service Unavailable"
+  "feed Headlamp Guy: HTTPError: HTTP Error 503: Service Unavailable"
  ],
  "search_top": [
   {
@@ -42,17 +41,30 @@
    "per_day": 150684
   },
   {
-   "id": "xSXEEwDdH9k",
-   "title": "The Nutty Putty Cave Tragedy...",
+   "id": "i3NERzbozYA",
+   "title": "7 Days Lost At Sea",
    "views": 23000000,
    "length": null,
-   "age": "7mo ago",
+   "age": "1y ago",
+   "channel": "",
+   "channel_id": "",
+   "short": true,
+   "query": "lost at sea survival story",
+   "days": 365,
+   "per_day": 63013
+  },
+  {
+   "id": "Qku-7s7jS-4",
+   "title": "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts",
+   "views": 16000000,
+   "length": null,
+   "age": "2mo ago",
    "channel": "",
    "channel_id": "",
    "short": true,
    "query": "cave diving gone wrong",
    "days": 0.25,
-   "per_day": 92000000
+   "per_day": 64000000
   },
   {
    "id": "bQKgjcNLubE",
@@ -66,19 +78,6 @@
    "query": "plane crash survivor story",
    "days": 0.25,
    "per_day": 64000000
-  },
-  {
-   "id": "Qku-7s7jS-4",
-   "title": "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts",
-   "views": 15000000,
-   "length": null,
-   "age": "2mo ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "cave diving gone wrong",
-   "days": 0.25,
-   "per_day": 60000000
   },
   {
    "id": "O_yB2fZyeWs",
@@ -109,7 +108,7 @@
   {
    "id": "XVItUTI0OvA",
    "title": "How to Survive a Zombie Apocalypse",
-   "views": 7500000,
+   "views": 7600000,
    "length": null,
    "age": "3w ago",
    "channel": "",
@@ -117,12 +116,12 @@
    "short": true,
    "query": "true survival story",
    "days": 21,
-   "per_day": 357142
+   "per_day": 361904
   },
   {
    "id": "KNmGeqvNoqQ",
    "title": "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing",
-   "views": 6600000,
+   "views": 6700000,
    "length": null,
    "age": "2mo ago",
    "channel": "",
@@ -130,25 +129,12 @@
    "short": true,
    "query": "mountain climbing disaster story",
    "days": 0.25,
-   "per_day": 26400000
-  },
-  {
-   "id": "C17uszaP5Yw",
-   "title": "I Survived a Plane Crash",
-   "views": 6487017,
-   "length": 1658,
-   "age": "9mo ago",
-   "channel": "Mack",
-   "channel_id": "UCHtxSHalLbyjDgUsl2nIbIQ",
-   "query": "plane crash survivor story",
-   "days": 0.25,
-   "per_day": 25948068,
-   "short": false
+   "per_day": 26800000
   },
   {
    "id": "D7RkUQ9LoXw",
    "title": "Five Divers Swam Into This Cave. None of Them Came Back 🦈",
-   "views": 6200000,
+   "views": 6300000,
    "length": null,
    "age": "1mo ago",
    "channel": "",
@@ -156,7 +142,7 @@
    "short": true,
    "query": "cave diving gone wrong",
    "days": 0.25,
-   "per_day": 24800000
+   "per_day": 25200000
   },
   {
    "id": "oTuFwPkFFXs",
@@ -172,6 +158,19 @@
    "per_day": 24000000
   },
   {
+   "id": "-hkSbxpqDv4",
+   "title": "Teenager Survived Without Her Forearms and Fought for Justice #crimenews #survivalstory #hitchhiking",
+   "views": 5700000,
+   "length": null,
+   "age": "2mo ago",
+   "channel": "",
+   "channel_id": "",
+   "short": true,
+   "query": "true survival story",
+   "days": 0.25,
+   "per_day": 22800000
+  },
+  {
    "id": "vvBB_a4yVOI",
    "title": "5 Day Island Survival",
    "views": 5600000,
@@ -183,19 +182,6 @@
    "query": "stranded alone survival story",
    "days": 0.25,
    "per_day": 22400000
-  },
-  {
-   "id": "-hkSbxpqDv4",
-   "title": "Teenager Survived Without Her Forearms and Fought for Justice #crimenews #survivalstory #hitchhiking",
-   "views": 5500000,
-   "length": null,
-   "age": "2mo ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "true survival story",
-   "days": 0.25,
-   "per_day": 22000000
   },
   {
    "id": "WjnF8yu_S2U",
@@ -211,17 +197,17 @@
    "per_day": 12328
   },
   {
-   "id": "mRif8JplJLw",
-   "title": "Cave Diving Turned Into a Nightmare...",
-   "views": 3900000,
+   "id": "k3HqMZXt5ko",
+   "title": "The Chilling Story of the Titan OceanGate Implosion 😨",
+   "views": 4099999,
    "length": null,
-   "age": "11mo ago",
+   "age": "1y ago",
    "channel": "",
    "channel_id": "",
    "short": true,
-   "query": "cave diving gone wrong",
-   "days": 0.25,
-   "per_day": 15600000
+   "query": "submarine disaster story",
+   "days": 365,
+   "per_day": 11232
   },
   {
    "id": "nsTEw7Rc7Pg",
@@ -245,21 +231,34 @@
    "channel": "",
    "channel_id": "",
    "short": true,
-   "query": "true survival story",
+   "query": "stranded alone survival story",
    "days": 365,
    "per_day": 10136
   },
   {
    "id": "1mK3B2HLLg0",
    "title": "They Were Left On An Island For 15 Years: True Survival Story",
-   "views": 3497236,
+   "views": 3499773,
    "length": 1299,
    "age": "3mo ago",
    "channel": "Atlas One",
    "channel_id": "UCFGbFxED1ZssIePFzToxRxA",
    "query": "true survival story",
    "days": 0.25,
-   "per_day": 13988944,
+   "per_day": 13999092,
+   "short": false
+  },
+  {
+   "id": "yKmK0ZnrW3M",
+   "title": "OceanGate Is Worse Than You Thought",
+   "views": 3338169,
+   "length": 1607,
+   "age": "7mo ago",
+   "channel": "The Fool",
+   "channel_id": "UCBmhDcQmctiuAwyqOuX7cag",
+   "query": "submarine disaster story",
+   "days": 0.25,
+   "per_day": 13352676,
    "short": false
   },
   {
@@ -291,14 +290,27 @@
   {
    "id": "3Qz0VTowHVs",
    "title": "Stranded After a Plane Crash — Alone on a Remote Island",
-   "views": 2863748,
+   "views": 2875834,
    "length": 1329,
    "age": "6mo ago",
    "channel": "Max Edge",
    "channel_id": "UCxcRUaURwolndbnyExToyhw",
    "query": "stranded alone survival story",
    "days": 0.25,
-   "per_day": 11454992,
+   "per_day": 11503336,
+   "short": false
+  },
+  {
+   "id": "oxj91T7Li34",
+   "title": "Absolute Zero: 100 Hours Survival in a Frozen City",
+   "views": 2760740,
+   "length": 1011,
+   "age": "1mo ago",
+   "channel": "Headlamp Guy",
+   "channel_id": "UCEwbkI91uCLJnbf9Wf67X9w",
+   "query": "survival story shorts",
+   "days": 0.25,
+   "per_day": 11042960,
    "short": false
   },
   {
@@ -356,14 +368,14 @@
   {
    "id": "TM4LteCLS_I",
    "title": "They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her",
-   "views": 2361756,
+   "views": 2375614,
    "length": 1259,
    "age": "3w ago",
    "channel": "True Survival Stories",
    "channel_id": "UCAZUJvLJRgGPcTflQNQOkvQ",
-   "query": "stranded alone survival story",
+   "query": "true survival story",
    "days": 21,
-   "per_day": 112464,
+   "per_day": 113124,
    "short": false
   },
   {
@@ -393,120 +405,133 @@
    "per_day": 6301
   },
   {
-   "id": "4HL28zAK0Xc",
-   "title": "The 119-Day Survival Story That NOBODY Believed!! | SV Rose-Noëlle",
-   "views": 1647119,
-   "length": 2267,
-   "age": "4mo ago",
-   "channel": "Be The Captain",
-   "channel_id": "UCwVBc3YzxbJjTJVrlL77MrQ",
-   "query": "lost at sea survival story",
+   "id": "CplcmrxZMyo",
+   "title": "TITAN: The OceanGate Submersible Disaster | Official Trailer | Netflix",
+   "views": 2192316,
+   "length": 91,
+   "age": "1y ago",
+   "channel": "Netflix",
+   "channel_id": "UCWOA1ZGywLbqmigxE4Qlvuw",
+   "query": "submarine disaster story",
+   "days": 365,
+   "per_day": 6006,
+   "short": true
+  },
+  {
+   "id": "xdj5PL0t61k",
+   "title": "I Survived 100 Days On A Zombie Cruise Ship. The Final Day Changes Everything. (Full Movie)",
+   "views": 1752195,
+   "length": 4382,
+   "age": "2mo ago",
+   "channel": "Kit vs The End",
+   "channel_id": "UCND-rtZrbxwcyz4qA5Bppkg",
+   "query": "survival story shorts",
    "days": 0.25,
-   "per_day": 6588476,
+   "per_day": 7008780,
    "short": false
   },
   {
    "id": "hBg_KWScamc",
    "title": "Flight 571: The Most Terrifying Survival Story Ever",
-   "views": 1599068,
+   "views": 1664873,
    "length": 1981,
    "age": "5mo ago",
    "channel": "Yesterday",
    "channel_id": "UCE08yuKd8vfMhtC0YoUYBSw",
    "query": "plane crash survivor story",
    "days": 0.25,
-   "per_day": 6396272,
+   "per_day": 6659492,
+   "short": false
+  },
+  {
+   "id": "4HL28zAK0Xc",
+   "title": "The 119-Day Survival Story That NOBODY Believed!! | SV Rose-Noëlle",
+   "views": 1649261,
+   "length": 2267,
+   "age": "4mo ago",
+   "channel": "Be The Captain",
+   "channel_id": "UCwVBc3YzxbJjTJVrlL77MrQ",
+   "query": "lost at sea survival story",
+   "days": 0.25,
+   "per_day": 6597044,
    "short": false
   },
   {
    "id": "HgzYcmuZWDo",
    "title": "Horrors of Mount Everest",
-   "views": 1568215,
+   "views": 1569436,
    "length": 3948,
    "age": "8mo ago",
    "channel": "poi",
    "channel_id": "UCRVXfhLRsLWi3_IKnMDiI1Q",
    "query": "mountain climbing disaster story",
    "days": 0.25,
-   "per_day": 6272860,
+   "per_day": 6277744,
    "short": false
   },
   {
    "id": "dYOEfnfYahk",
    "title": "2026’s First Everest Deaths are Nearly Unbelievable",
-   "views": 1483627,
+   "views": 1489687,
    "length": 2788,
    "age": "6mo ago",
    "channel": "eXtreme",
    "channel_id": "UCr17eO9Sbr1Jh1jcGexcXQA",
    "query": "mountain climbing disaster story",
    "days": 0.25,
-   "per_day": 5934508,
+   "per_day": 5958748,
    "short": false
   },
   {
    "id": "qXE4fzDk6MQ",
    "title": "How To Survive A Plane Crash...",
-   "views": 1414265,
+   "views": 1419805,
    "length": 1083,
    "age": "1mo ago",
    "channel": "His Story",
    "channel_id": "UCrwSMlDM6FGLwHOtZ5JZpVA",
    "query": "plane crash survivor story",
    "days": 0.25,
-   "per_day": 5657060,
+   "per_day": 5679220,
    "short": false
   },
   {
    "id": "nBefglZCSLI",
    "title": "The Horrifying End of the World’s Deepest Diving Submarine",
-   "views": 1383237,
+   "views": 1387539,
    "length": 1294,
    "age": "1mo ago",
    "channel": "Scary Interesting",
    "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
    "query": "submarine disaster story",
    "days": 0.25,
-   "per_day": 5532948,
-   "short": false
-  },
-  {
-   "id": "HHyWyPx00Ys",
-   "title": "48 Hours Solo SUrvival CHallenge (Shipwreck on Desert Island)",
-   "views": 1340060,
-   "length": 3841,
-   "age": "1mo ago",
-   "channel": "Back 2 Basics Adventures",
-   "channel_id": "UCEpl_q2OEDwUllLKhkjV9Zw",
-   "query": "stranded alone survival story",
-   "days": 0.25,
-   "per_day": 5360240,
+   "per_day": 5550156,
    "short": false
   },
   {
    "id": "zqWWyMqLZEU",
    "title": "The Impossible Laos Cave Rescue",
-   "views": 1331778,
+   "views": 1332790,
    "length": 1266,
    "age": "6mo ago",
    "channel": "Uncovering",
    "channel_id": "UCrsm1dqSALPG5BCCiI0Ebug",
    "query": "miners trapped rescue story",
    "days": 0.25,
-   "per_day": 5327112,
+   "per_day": 5331160,
    "short": false
   },
   {
    "id": "aKlZBY35cyQ",
    "title": "OceanGate Disaster: Minute by Minute | Full Film",
-   "views": 1308249,
+   "views": 1310265,
    "length": 3289,
    "age": "7mo ago",
    "channel": "DocuReal",
    "channel_id": "UCmWP4f7x5sO4EaJvmCAi0vw",
    "query": "submarine disaster story",
    "days": 0.25,
-   "per_day": 5232996,
+   "per_day": 5241060,
    "short": false
   },
   {
@@ -521,33 +546,17 @@
    "query": "miners trapped rescue story",
    "days": 0.25,
    "per_day": 5200000
-  },
-  {
-   "id": "NRWPzfUP_wg",
-   "title": "The Most Agonizing Submarine Disaster in History",
-   "views": 1266005,
-   "length": 1144,
-   "age": "9mo ago",
-   "channel": "Scary Interesting",
-   "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
-   "query": "submarine disaster story",
-   "days": 0.25,
-   "per_day": 5064020,
-   "short": false
-  },
-  {
-   "id": "KC1AzL6qS58",
-   "title": "Every Cave Diving video be like",
-   "views": 1254312,
-   "length": 123,
-   "age": "1y ago",
-   "channel": "MasterofRoflness",
-   "channel_id": "UCFPeP6HuRmAr_Q2Vfbxnlww",
-   "query": "cave diving gone wrong",
-   "days": 365,
-   "per_day": 3436,
-   "short": true
   }
  ],
- "rising": []
+ "rising": [
+  {
+   "id": "IZHLu0R8Ugo",
+   "title": "Greta Gerwig’s Handcrafted Artistic Approach | NARNIA: THE MAGICIAN’S NEPHEW | Only in Theaters",
+   "views": 118283,
+   "days": 9.5,
+   "per_day": 12470,
+   "short": false,
+   "channel": "Netflix"
+  }
+ ]
 }
