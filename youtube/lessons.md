@@ -1,15 +1,17 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-26 05:27 UTC. Views last fetched: 2026-12-26T05:27+00:00.
+Updated 2026-12-26 07:57 UTC. Views last fetched: 2026-12-26T05:27+00:00.
 
 ## Last night's production check
 
-2026-12-25: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)
-- Part 1: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 2: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 3: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- That night tried: Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.; Caver hurt deep in a cave after last night's mine disaster, so the underground sub-type changes; same trapped-deep-underground shape as Bushman's Hole and Riesending.; Parts kept at about 135 to 145 words in 12 to 14 short beats, because the new slower narrator (voice M) starts tonight and Sago at 122 to 134 words already ran 55 to 59 seconds.; Only two hard names, each spelled for the voice (Letch-uh-gee-uh, Mobe-lee), since words-off came up on 5 of the last 5 nights.
+2026-12-26: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)
+- Part 1 ran 63 seconds (aim for 55 to 60).
+- Part 2 ran 64 seconds (aim for 55 to 60).
+- Part 3: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 3 ran 62 seconds (aim for 55 to 60).
+- That night tried: Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Shorts are the fastest growing in the niche right now.; Tonight's experiment: every first title names the Kursk, riding the Kursk Shorts that are growing fastest on the viral list (Be The Captain, 4,000 to 5,000 views a day).; Rushed lines on voice M (2 per part last night) were mostly single mid-length sentences, so every beat over about ten words now has a comma or '...' in spoken, and parts stay near 145 to 155 words.; Part 1 first title keeps the count-plus-stakes Perseus pattern (a number of men and a depth), the shape of the channel's top three videos.
 
 ## How each night did on YouTube
 
@@ -17,8 +19,9 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
-| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (3h) | 3 (2h) | 3 (1h) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
-| 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 7 (27h) | 2 (26h) | 7 (25h) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
+| 2026-12-26 | AS-28 Priz, seven Russian sailors trapped 625 ft down off Ka | – | – | – | Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Sho |
+| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (5h) | 3 (4h) | 3 (3h) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
+| 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 7 (29h) | 2 (28h) | 7 (27h) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
 | 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (2d) | 25 (2d) | 13 (2d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (3d) | 2 (3d) | 18 (3d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
 | 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (4d) | 53 (4d) | 40 (4d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
@@ -26,7 +29,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (6d) | 695 (6d) | 310 (6d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
 | 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (7d) | 107 (7d) | 759 (7d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 | 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (8d) | 850 (8d) | 1,053 (8d) | – |
-| 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (9d) | 315 (9d) | 66 (9d) | – |
 
 ## What worked and what didn't
 
@@ -57,6 +59,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
 | 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | 7 | 222 | worse |
 | 2026-12-25 | First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline. | – | 87 | waiting |
+| 2026-12-26 | Every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"). | – | 87 | waiting |
 
 ## Going viral in this niche right now
 
@@ -86,7 +89,7 @@ Biggest long videos (good for story ideas and title patterns):
 
 ## Problems that keep coming back
 
-- Rushed voice: 1 of the last 5 nights
+- Rushed voice: 2 of the last 5 nights
 - Voice words off on lines without numbers: 4 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.

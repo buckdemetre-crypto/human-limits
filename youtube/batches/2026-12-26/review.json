@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-26",
+ "story": "AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)",
+ "made": "2026-12-26T07:57:44+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Shorts are the fastest growing in the niche right now.",
+  "Tonight's experiment: every first title names the Kursk, riding the Kursk Shorts that are growing fastest on the viral list (Be The Captain, 4,000 to 5,000 views a day).",
+  "Rushed lines on voice M (2 per part last night) were mostly single mid-length sentences, so every beat over about ten words now has a comma or '...' in spoken, and parts stay near 145 to 155 words.",
+  "Part 1 first title keeps the count-plus-stakes Perseus pattern (a number of men and a depth), the shape of the channel's top three videos."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "Five Years After Kursk, 7 Men Were Trapped 625 Feet Down (Part 1)",
+   "words": 155,
+   "beats": 14,
+   "hook": "Their own navy's secret antenna pinned seven men to the seafloor.",
+   "last_line": "This time, Russia asks for help. But the help is half a world away.",
+   "hook_words": 11,
+   "hud_beats": 5,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 63.0
+  },
+  {
+   "part": 2,
+   "title": "After Kursk, Russia Called Britain. Then the Robot Broke (Part 2)",
+   "words": 156,
+   "beats": 13,
+   "hook": "Seven men, running out of air.",
+   "last_line": "Then, with one cable left, the shears hit the hull and stop working.",
+   "hook_words": 6,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 2,
+    "rushed": 0,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 63.9
+  },
+  {
+   "part": 3,
+   "title": "7 Men, One Cable Left, Five Years After Kursk (Part 3)",
+   "words": 153,
+   "beats": 15,
+   "hook": "One cable left, and the robot cutting them free just broke.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 11,
+   "hud_beats": 5,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 1,
+    "words_off": 3,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 62.1
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1 ran 63 seconds (aim for 55 to 60).",
+  "Part 2 ran 64 seconds (aim for 55 to 60).",
+  "Part 3: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 62 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}

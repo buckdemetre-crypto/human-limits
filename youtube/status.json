@@ -73,33 +73,38 @@
   {
    "t": 1798183145069,
    "text": "New batch: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798271874380,
+   "text": "New batch: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-25T07:19:05Z",
+ "updatedAt": "2026-12-26T07:57:54Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 25): Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991).",
+  "Latest batch (Dec 26): AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 25",
-  "desc": "Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-25",
+  "status": "Dec 26",
+  "desc": "AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-26",
   "details": [
-   "Part 1: On a mapping trip deep in Lechuguilla, an 80-pound handhold breaks Emily Mobley's leg 1,000 feet down, and the only way out runs past a chasm.",
-   "Part 2: Rescuers phone her, she asks for pizza and a hairbrush, they haul her up a 250-foot wall and through the Rift to the edge of Freakout Traverse.",
-   "Part 3: She crosses the chasm, comes out singing under the stars after four days, sends her pizza to the rescuers and plans to go back.",
-   "Check: Exit time: AP/Deseret say just after 1 a.m. Thursday April 4; the NSS accident report says 2:30 a.m. Script says 'early hours of Thursday'.",
-   "Check: Distance in: news says about two miles; NSS report says about 1.5 miles. Script says 'more than a mile'.",
-   "Check: Rescuer count: NSS report says more than 176; Inside Edition says more than 200. Script says more than 170.",
+   "Part 1: A rescue mini-sub snags a secret antenna cable 625 feet down off Kamchatka; towing fails, and Russia, five years after Kursk, has to ask the world for help.",
+   "Part 2: A British team flies the Scorpio robot across the world, fixes its dead screens with hours to spare and starts cutting, until the shears jam with one cable left.",
+   "Part 3: Scorpio is fixed and cuts the last cable; Priz surfaces three minutes later and all seven men climb out alive after about 76 hours.",
+   "Check: Start date: officially Thursday, August 4, 2005 (mayday about 1 p.m.); the commander's wife said he told her it began Wednesday. Wikipedia gives August 5.",
+   "Check: Air left at rescue: Wikipedia says four to six hours, the Christian Science Monitor about a day, the Guardian (via Dawn) about 36 hours per the captain. The script avoids a number.",
+   "Check: What snagged it: officials first said fishing nets, then a coastal antenna's cable; the script says a cable from an underwater listening antenna, and fishing net on the hull.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 1 never got a clean take (words off (0.84)): \"One loose handhold trapped her a thousand feet underground.\"",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.82)): \"March, nineteen ninety-one. Five cavers walk in to map new p\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.87)): \"One of them is Emily Davis Mobley. Forty years old, twenty y\""
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.35)): \"August fourth, two thousand five. Off Kamchatka, Russia.\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.74)): \"Six hundred twenty-five feet down, the propeller snags a cab\"",
+   "Voice note: Part 1, beat 8 never got a clean take (words off (0.89)): \"Too deep to swim up. Too deep for divers.\""
   ]
  },
  "story_log": [
+  "Dec 26: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)",
   "Dec 25: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)",
   "Dec 24: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)",
   "Dec 23: Plura cave, two Finnish divers lost 360 ft under the ice in Norway and recovered in secret by their friends (2014)",
@@ -126,19 +131,19 @@
  ],
  "next": [
   {
-   "t": 1798252200000,
+   "t": 1798338600000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798255800000,
+   "t": 1798342200000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798259400000,
+   "t": 1798345800000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798265820000,
+   "t": 1798352220000,
    "text": "Next nightly batch"
   }
  ]
