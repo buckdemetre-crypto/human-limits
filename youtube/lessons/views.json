@@ -646,7 +646,7 @@
   "OYxly927XQo": {
    "title": "700 People Carried Him 3,000 Feet Out of a Cave (Part 3)",
    "published": "2026-12-22T04:30:39+00:00",
-   "views": 30,
+   "views": 40,
    "history": [
     [
      "2026-12-22T05:34+00:00",
@@ -659,6 +659,10 @@
     [
      "2026-12-23T06:53+00:00",
      30
+    ],
+    [
+     "2026-12-26T05:27+00:00",
+     40
     ]
    ],
    "likes": 0,
@@ -668,7 +672,7 @@
   "wpcNyFnrgso": {
    "title": "3,000 Feet Down With a Brain Injury. The Only Way Out Is Up (Part 2)",
    "published": "2026-12-22T03:30:11+00:00",
-   "views": 40,
+   "views": 53,
    "history": [
     [
      "2026-12-22T05:34+00:00",
@@ -681,6 +685,10 @@
     [
      "2026-12-23T06:53+00:00",
      40
+    ],
+    [
+     "2026-12-26T05:27+00:00",
+     53
     ]
    ],
    "likes": 0,
@@ -690,7 +698,7 @@
   "RX3YmT3dqZo": {
    "title": "He Was Trapped 3,000 Feet Inside a Mountain (Part 1)",
    "published": "2026-12-22T02:30:01+00:00",
-   "views": 127,
+   "views": 136,
    "history": [
     [
      "2026-12-22T05:34+00:00",
@@ -703,6 +711,10 @@
     [
      "2026-12-23T06:53+00:00",
      127
+    ],
+    [
+     "2026-12-26T05:27+00:00",
+     136
     ]
    ],
    "likes": 2,
@@ -712,25 +724,33 @@
   "GdzBNiKbg60": {
    "title": "14 Days Buried Alive, Then They Clocked Off (Part 3)",
    "published": "2026-12-23T04:30:29+00:00",
-   "views": 1,
+   "views": 18,
    "history": [
     [
      "2026-12-23T06:53+00:00",
      1
+    ],
+    [
+     "2026-12-26T05:27+00:00",
+     18
     ]
    ],
-   "likes": 0,
+   "likes": 1,
    "date": "2026-12-22",
    "part": 3
   },
   "MDd3cmkl9y0": {
    "title": "They Heard Voices Coming From Inside the Rock (Part 2)",
    "published": "2026-12-23T03:30:16+00:00",
-   "views": 0,
+   "views": 2,
    "history": [
     [
      "2026-12-23T06:53+00:00",
      0
+    ],
+    [
+     "2026-12-26T05:27+00:00",
+     2
     ]
    ],
    "likes": 0,
@@ -740,17 +760,147 @@
   "BUmjLn0cSdg": {
    "title": "17 Men Went Underground. 3 Didn't Come Up (Part 1)",
    "published": "2026-12-23T02:30:22+00:00",
-   "views": 0,
+   "views": 3,
    "history": [
     [
      "2026-12-23T06:53+00:00",
      0
+    ],
+    [
+     "2026-12-26T05:27+00:00",
+     3
+    ]
+   ],
+   "likes": 1,
+   "date": "2026-12-22",
+   "part": 1
+  },
+  "vVpMB2hl_a0": {
+   "title": "The Woman Who Came Out of the Cave Singing (Part 3)",
+   "published": "2026-12-26T04:30:20+00:00",
+   "views": 3,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     3
     ]
    ],
    "likes": 0,
-   "date": "2026-12-22",
+   "date": "2026-12-25",
+   "part": 3
+  },
+  "5bqzHBh4ohY": {
+   "title": "The Woman Who Ordered Pizza 1,000 Feet Underground (Part 2)",
+   "published": "2026-12-26T03:30:28+00:00",
+   "views": 3,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     3
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-25",
+   "part": 2
+  },
+  "07gmXS-AEiI": {
+   "title": "The Woman Who Broke Her Leg 1,000 Feet Inside a Cave (Part 1)",
+   "published": "2026-12-26T02:30:03+00:00",
+   "views": 3,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     3
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-25",
+   "part": 1
+  },
+  "BvylKc75pn4": {
+   "title": "The Town Was Told 12 Miners Lived. Only One Did (Part 3)",
+   "published": "2026-12-25T04:30:26+00:00",
+   "views": 7,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     7
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-24",
+   "part": 3
+  },
+  "_qbcvgGprUQ": {
+   "title": "Trapped 260 Feet Down, They Wrote Letters Home (Part 2)",
+   "published": "2026-12-25T03:30:39+00:00",
+   "views": 2,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     2
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-24",
+   "part": 2
+  },
+  "XBlAQPcbKdM": {
+   "title": "13 Men Were Trapped in This Mine. Only One Came Out (Part 1)",
+   "published": "2026-12-25T02:30:30+00:00",
+   "views": 7,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     7
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-24",
+   "part": 1
+  },
+  "1rRm8Z_Pbgs": {
+   "title": "The Plura Cave Tragedy: The Friends Who Went Back (Part 3)",
+   "published": "2026-12-24T04:30:12+00:00",
+   "views": 13,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     13
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-23",
+   "part": 3
+  },
+  "onN3kG_AJpY": {
+   "title": "The Plura Cave Tragedy: The Body in the Tunnel (Part 2)",
+   "published": "2026-12-24T03:30:01+00:00",
+   "views": 25,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     25
+    ]
+   ],
+   "likes": 0,
+   "date": "2026-12-23",
+   "part": 2
+  },
+  "BESt2mT67xU": {
+   "title": "The Plura Cave Tragedy, 360 Feet Under the Ice (Part 1)",
+   "published": "2026-12-24T02:30:12+00:00",
+   "views": 73,
+   "history": [
+    [
+     "2026-12-26T05:27+00:00",
+     73
+    ]
+   ],
+   "likes": 1,
+   "date": "2026-12-23",
    "part": 1
   }
  },
- "fetched": "2026-12-23T06:53+00:00"
+ "fetched": "2026-12-26T05:27+00:00"
 }
