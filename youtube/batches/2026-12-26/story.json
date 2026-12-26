@@ -1,0 +1,747 @@
+{
+ "story": "AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)",
+ "summary": "Five years after Kursk, a Russian rescue mini-sub snags a secret antenna 625 feet down, and a British robot sub races across the world to cut seven men free before their air runs out.",
+ "date": "2026-12-26",
+ "lessons_applied": [
+  "Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Shorts are the fastest growing in the niche right now.",
+  "Tonight's experiment: every first title names the Kursk, riding the Kursk Shorts that are growing fastest on the viral list (Be The Captain, 4,000 to 5,000 views a day).",
+  "Rushed lines on voice M (2 per part last night) were mostly single mid-length sentences, so every beat over about ten words now has a comma or '...' in spoken, and parts stay near 145 to 155 words.",
+  "Part 1 first title keeps the count-plus-stakes Perseus pattern (a number of men and a depth), the shape of the channel's top three videos."
+ ],
+ "experiment": {
+  "change": "Every first title names the Kursk (\"Five Years After Kursk, 7 Men Were Trapped 625 Feet Down\").",
+  "why": "Kursk Shorts are the fastest growing in the niche this month, and our own title tests (twist tease, spoiled survival, repeated number) all lost; borrowing a name people are searching right now is a fresh change."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Russian_deep_submergence_rescue_vehicle_AS-28",
+  "https://www.history.com/this-day-in-history/august-7/trapped-russian-sub-rescued",
+  "https://www.nbcnews.com/id/wbna8833336",
+  "https://csmonitor.com/2005/0808/p06s02-woeu.html",
+  "https://www.dawn.com/news/151590",
+  "https://www.washingtontimes.com/news/2005/aug/7/20050807-122958-3443r/",
+  "https://www.aljazeera.com/news/2005/8/7/all-seven-on-board-russian-sub-saved",
+  "https://mg.co.za/article/2005-08-07-russian-sub-surfaces-after-being-trapped-for-three-days/",
+  "https://www.kongsberg.com/maritime/news-and-events/news-archive/2005/the-priz-as-28-russian-submarine-crew-safely-rescued",
+  "https://ukmamsoba.org/submarine.html"
+ ],
+ "check": [
+  "Start date: officially Thursday, August 4, 2005 (mayday about 1 p.m.); the commander's wife said he told her it began Wednesday. Wikipedia gives August 5.",
+  "Air left at rescue: Wikipedia says four to six hours, the Christian Science Monitor about a day, the Guardian (via Dawn) about 36 hours per the captain. The script avoids a number.",
+  "What snagged it: officials first said fishing nets, then a coastal antenna's cable; the script says a cable from an underwater listening antenna, and fishing net on the hull.",
+  "Inside temperature 41 to 45 degrees (Washington Times, no unit given; AP gives about 40). Script says about forty-one degrees.",
+  "Blank screens, the shears jamming on the hull with one cable left, the goodbye letter written in the sub and foul air come from Frank Pope's account (ukmamsoba.org) and the Guardian; the Washington Times confirms a mechanical problem forced Scorpio up mid-job. That it was fixed and sent back down is inferred from the final cut being made by Scorpio.",
+  "Hours on the Part 2 HUD (30, 60, 65, 70) are approximate: 60 and 70 from Pope; 30 is worked out from the RAF log (landed 0525Z, about 20 hours after the UK call) and a 1 p.m. Thursday local mayday; 65 is an estimate between the two. 76 hours total is the Guardian headline.",
+  "Commander's name is spelled Milashevsky, Milashevskiy or Miloshevsky in different sources."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A rescue mini-sub snags a secret antenna cable 625 feet down off Kamchatka; towing fails, and Russia, five years after Kursk, has to ask the world for help.",
+   "titles": [
+    "Five Years After Kursk, 7 Men Were Trapped 625 Feet Down (Part 1)",
+    "7 Men Trapped Under the Pacific by Their Own Navy's Antenna (Part 1)",
+    "The Rescue Sub That Needed Rescuing (Part 1)"
+   ],
+   "description": "On August 4, 2005, the Russian rescue mini-sub AS-28 Priz was on a training dive in Beryozovaya Bay off Kamchatka with six sailors and an engineer aboard. About 625 feet down, its propeller caught on the cable of an underwater antenna held down by 60 tons of anchors. It was too deep to swim up and too deep for divers. The crew shut off the heat and lights, pulled on thermal suits and lay still to save air, while ships failed to drag the sub into shallow water. Five years after the Kursk, would Russia ask for help in time?\n\nPart 1 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "kursk",
+    "submarinerescue",
+    "trappedunderwater",
+    "deepsea",
+    "russia",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Their own navy's secret antenna pinned seven men to the seafloor.",
+     "spoken": "Their own navy's secret antenna pinned seven men to the seafloor.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 1,
+      "unit": "",
+      "sub": "Thursday, 625 ft down"
+     }
+    },
+    {
+     "text": "August fourth, two thousand five. Off Kamchatka, Russia.",
+     "spoken": "August fourth, two thousand five. Off Kam-chat-kuh, Russia.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "KAMCHATKA, RUSSIA"
+     }
+    },
+    {
+     "text": "A rescue mini-sub called Priz is on a training dive.",
+     "spoken": "A rescue mini-sub called Preez is on a training dive.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": "AS-28 PRIZ"
+     }
+    },
+    {
+     "text": "Six sailors on board, and one civilian engineer.",
+     "spoken": "Six sailors on board, and one civilian engineer.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Six hundred twenty-five feet down, the propeller snags a cable.",
+     "spoken": "Six hundred twenty-five feet down, the propeller snags a cable.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 1,
+      "unit": "",
+      "sub": "190 m down, Beryozovaya Bay"
+     },
+     "tag": "PROPELLER SNAGGED"
+    },
+    {
+     "text": "And it won't let go.",
+     "spoken": "And it... won't let go.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "It's a secret listening antenna, held down by sixty tons of anchor.",
+     "spoken": "It's a secret listening antenna, held down, by sixty tons of anchor.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Too deep to swim up. Too deep for divers.",
+     "spoken": "Too deep to swim up... Too deep for divers.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "The crew shuts off the heater, and the lights. Everyone pulls on thermal suits.",
+     "spoken": "The crew shuts off the heater, and the lights. Everyone pulls on thermal suits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 2,
+      "unit": "",
+      "sub": "Friday"
+     }
+    },
+    {
+     "text": "They lie flat, and breathe slowly. Inside, it's about forty-one degrees.",
+     "spoken": "They lie flat, and breathe slowly. Inside, it's about forty-one degrees.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "LIE STILL. BREATHE SLOW."
+    },
+    {
+     "text": "Ships hook the antenna, and try to drag it all into shallower water.",
+     "spoken": "Ships hook the antenna, and try to drag it all into shallower water.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 3,
+      "unit": "",
+      "sub": "Saturday"
+     }
+    },
+    {
+     "text": "They move it about sixty yards. Then the cables slip loose.",
+     "spoken": "They move it, about sixty yards. Then the cables slip loose.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Five years earlier, the Kursk sank. All one hundred eighteen men died, while Russia waited days to accept help.",
+     "spoken": "Five years earlier, the Koorsk sank. All one hundred eighteen men died, while Russia waited days, to accept help.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": "KURSK, AUGUST 2000"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 3,
+      "unit": "",
+      "sub": "Saturday"
+     }
+    },
+    {
+     "text": "This time, Russia asks for help. But the help is half a world away.",
+     "spoken": "This time, Russia asks for help. But the help... is half a world away.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "A British team flies the Scorpio robot across the world, fixes its dead screens with hours to spare and starts cutting, until the shears jam with one cable left.",
+   "titles": [
+    "After Kursk, Russia Called Britain. Then the Robot Broke (Part 2)",
+    "7 Men Rationing Water 625 Feet Under the Pacific (Part 2)",
+    "Every Screen Went Blank on the Robot Sent to Save Them (Part 2)"
+   ],
+   "description": "Seven men were stuck in the AS-28 Priz, 625 feet down off Kamchatka, with their air running down. A British team loaded the Scorpio robot sub onto a C-17 and landed in Kamchatka about 20 hours after the call. Below, the crew lived on three or four gulps of water a day, and the commander wrote a goodbye letter to his wife. When the team powered Scorpio up on a Russian ship, every screen was blank, and an engineer fixed it with hours to spare. Then the cutting began. Could one robot cut seven men free in time?\n\nPart 2 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "kursk",
+    "submarinerescue",
+    "rov",
+    "deepsea",
+    "trappedunderwater",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Seven men, running out of air. Their rescue is half a world away.",
+     "spoken": "Seven men, running out of air. Their rescue... is half a world away.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "In Britain, a team loads a robot sub, Scorpio, onto a C-17.",
+     "spoken": "In Britain, a team loads a robot sub, Scorpio, onto a C-seventeen.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "day",
+      "weather": "rain",
+      "subject": "plane",
+      "shot": "medium",
+      "stamp": "BRITAIN"
+     }
+    },
+    {
+     "text": "They land in Kamchatka about twenty hours after the call. Two hours ahead of the Americans.",
+     "spoken": "They land in Kam-chat-kuh about twenty hours after the call. Two hours ahead of the Americans.",
+     "reveal": false,
+     "scene": {
+      "setting": "sky",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 30,
+      "unit": "HRS",
+      "sub": "about, when the team lands"
+     }
+    },
+    {
+     "text": "Down below, the men are rationing water. Three or four gulps a day.",
+     "spoken": "Down below, the men are rationing water. Three, or four gulps, a day.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "3 OR 4 GULPS A DAY"
+    },
+    {
+     "text": "The commander writes a goodbye letter to his wife, Yelena.",
+     "spoken": "The commander writes a goodbye letter, to his wife, Yeh-lay-nuh.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Customs holds them up. Then Scorpio is craned onto a rusting Russian ship.",
+     "spoken": "Customs holds them up. Then Scorpio is craned onto a rusting Russian ship.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 60,
+      "unit": "HRS",
+      "sub": "almost, by the time Scorpio is on deck"
+     }
+    },
+    {
+     "text": "They power it up. Every screen is blank.",
+     "spoken": "They power it up... Every screen, is blank.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Engineer Stuart Gold strips it down, and fixes loose connections. He finishes five hours before they reach the spot.",
+     "spoken": "Engineer Stuart Gold strips it down, and fixes loose connections. He finishes five hours before they reach the spot.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "5 HOURS TO SPARE"
+    },
+    {
+     "text": "Pilot Peter Nuttall flies Scorpio down, into the dark.",
+     "spoken": "Pilot Peter Nuttall flies Scorpio down, into the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Its camera finds the sub, wrapped in cables and fishing net.",
+     "spoken": "Its camera finds the sub, wrapped in cables and fishing net.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 65,
+      "unit": "HRS",
+      "sub": "about"
+     },
+     "tag": "FOUND"
+    },
+    {
+     "text": "Remote shears start cutting, one line at a time.",
+     "spoken": "Remote shears start cutting, one line at a time.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Inside, the air is foul. The men can hardly move.",
+     "spoken": "Inside, the air is foul. The men, can hardly move.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 70,
+      "unit": "HRS",
+      "sub": "about, as the cutting goes on"
+     }
+    },
+    {
+     "text": "Then, with one cable left, the shears hit the hull and stop working.",
+     "spoken": "Then, with one cable left... the shears hit the hull, and stop working.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Scorpio is fixed and cuts the last cable; Priz surfaces three minutes later and all seven men climb out alive after about 76 hours.",
+   "titles": [
+    "7 Men, One Cable Left, Five Years After Kursk (Part 3)",
+    "The Last Cable Between 7 Men and the Surface (Part 3)",
+    "He Wrote His Wife Goodbye 625 Feet Down. Then This Happened (Part 3)"
+   ],
+   "description": "With one cable left, the British Scorpio robot broke and had to be hauled up. The team got it working again, and after about six hours of cutting in all, the last cable parted. The AS-28 Priz blew its tanks and reached the surface three minutes later, at 4:26 p.m. on Sunday, August 7, 2005, after about 76 hours trapped. All seven men opened the hatch and climbed out on their own. Russia's defence minister thanked the British team, and Putin phoned Tony Blair to thank Britain. Months later the rescuers went back to Kamchatka to meet the men they saved.\n\nPart 3 of the story. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "kursk",
+    "submarinerescue",
+    "rescue",
+    "deepsea",
+    "russia",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "One cable left, and the robot cutting them free just broke.",
+     "spoken": "One cable left... and the robot cutting them free, just broke.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 625,
+      "unit": "FT",
+      "sub": "190 m, seven men still below"
+     }
+    },
+    {
+     "text": "Scorpio is hauled back up. The men below have been trapped about seventy hours.",
+     "spoken": "Scorpio is hauled back up. The men below have been trapped about seventy hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "Scorpio back on deck"
+     }
+    },
+    {
+     "text": "The team gets it working, and sends it back down.",
+     "spoken": "The team gets it working, and sends it back down.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "capsule",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 625,
+      "unit": "FT",
+      "sub": "190 m, back to the sub"
+     }
+    },
+    {
+     "text": "In all, Scorpio cuts for about six hours.",
+     "spoken": "In all, Scorpio cuts for about six hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close",
+      "stamp": ""
+     },
+     "tag": "ABOUT 6 HOURS OF CUTTING"
+    },
+    {
+     "text": "Then the last cable parts. The robot pulls clear.",
+     "spoken": "Then... the last cable parts. The robot pulls clear.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Inside, the crew blows the ballast tanks.",
+     "spoken": "Inside, the crew blows the ballast tanks.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 625,
+      "unit": "FT",
+      "sub": "free, and still on the bottom"
+     }
+    },
+    {
+     "text": "Three minutes later, Priz breaks the surface.",
+     "spoken": "Three minutes later... Preez breaks the surface.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "on the surface"
+     }
+    },
+    {
+     "text": "Sunday, August seventh. Four twenty-six in the afternoon.",
+     "spoken": "Sunday, August seventh. Four, twenty-six, in the afternoon.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "wide",
+      "stamp": "AUGUST 7, 2005, 4:26 PM"
+     }
+    },
+    {
+     "text": "The hatch opens from the inside. All seven men climb out on their own.",
+     "spoken": "The hatch opens from the inside. All seven men climb out on their own.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": ""
+     },
+     "tag": "ALL 7 ALIVE"
+    },
+    {
+     "text": "Three days lying still, in the cold and the dark.",
+     "spoken": "Three days, lying still, in the cold and the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "In hospital, the commander sees Yelena, the wife he had written goodbye to.",
+     "spoken": "In hospital, the commander sees Yeh-lay-nuh, the wife he had written goodbye to.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "He tells her, \"Don't cry, or I'll cry too.\"",
+     "spoken": "He tells her, \"Don't cry... or I'll cry too.\"",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Russia's defence minister thanks the British. Putin phones Tony Blair to say thank you.",
+     "spoken": "Russia's defence minister thanks the British. Putin phones Tony Blair, to say thank you.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "medium",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Five years after the Kursk, Russia asked for help in time. And all seven came home.",
+     "spoken": "Five years after the Koorsk, Russia asked for help, in time. And all seven... came home.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": ""
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "stars",
+      "subject": "capsule",
+      "shot": "wide",
+      "stamp": ""
+     }
+    }
+   ]
+  }
+ ]
+}

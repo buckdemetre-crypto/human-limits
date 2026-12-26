@@ -49,3 +49,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: all three first titles use the "The Woman Who..." person pattern ("The Woman Who Broke Her Leg 1,000 Feet Inside a Cave"), copied from the 16M-view "The Teen who Survived a Plane Crash AND 11 Days in the Amazon" on the viral list. Score by Part 1 views vs Dec 22, 23, 24.
 - Also: injured caver deep in a cave after last night's mine (sub-type change); first night on the slower voice M, so parts held at 144 to 147 words; only Lechuguilla and Mobley spelled phonetically.
 - Next night: check voice M run times at about 145 words (trim if over 60 s) and words-off on the phonetic names. Pick deep water, a wreck or a cave dive next, not another injured caver.
+
+## 2026-12-26 (AS-28 Priz, seven men trapped 625 ft down off Kamchatka, cut free by Britain's Scorpio)
+- Experiment: every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"), borrowed from the fastest-growing Kursk Shorts on the viral list (Be The Captain, 4,000 to 5,000 views a day). Score by Part 1 views vs Dec 23, 24, 25; note the last four nights are all under 10 views, so the baseline may be broken rather than the content.
+- Also: back to a sunken-sub story after five underground nights (Pisces III / Perseus are still the top nights); every beat over about ten words has a comma or "..." in spoken to fight the 2-per-part rushed lines; parts 155/156/153 words.
+- Next night: check voice M run times at about 155 words (trim to 145 if over 60 s) and whether Part 1 views recover; go back to a cave or mine story, not another sub.
