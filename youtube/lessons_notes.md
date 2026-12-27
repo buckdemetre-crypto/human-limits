@@ -54,3 +54,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"), borrowed from the fastest-growing Kursk Shorts on the viral list (Be The Captain, 4,000 to 5,000 views a day). Score by Part 1 views vs Dec 23, 24, 25; note the last four nights are all under 10 views, so the baseline may be broken rather than the content.
 - Also: back to a sunken-sub story after five underground nights (Pisces III / Perseus are still the top nights); every beat over about ten words has a comma or "..." in spoken to fight the 2-per-part rushed lines; parts 155/156/153 words.
 - Next night: check voice M run times at about 155 words (trim to 145 if over 60 s) and whether Part 1 views recover; go back to a cave or mine story, not another sub.
+
+## 2026-12-27 (Floyd Collins, pinned by a 27-pound rock in Sand Cave, 1925)
+- Experiment: every first title leads with the day count ("17 Days Pinned by a 27-Pound Rock, 55 Feet Underground"), borrowed from the 16M-view "The Teen who Survived a Plane Crash AND 11 Days in the Amazon". Score by Part 1 views vs Dec 24, 25, 26.
+- Also: back to caving after last night's sub, new sub-type (a man pinned in a tight crawl); parts trimmed to 140/143/155 words because 153-156 ran 62-64 s; commas or "..." in every longer spoken line; only plain English names. Hook is the crowd ("Ten thousand people partied above a man trapped in a cave"); the glass-coffin twist is saved for Part 3.
+- Next night: check Part 3 run time at 155 words and whether rushed/words-off drop to zero; pick deep water, a wreck, or a different underground type (not another trapped caver).
