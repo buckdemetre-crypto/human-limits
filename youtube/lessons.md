@@ -1,17 +1,14 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-27 05:29 UTC. Views last fetched: 2026-12-26T05:27+00:00.
+Updated 2026-12-27 07:25 UTC. Views last fetched: 2026-12-26T05:27+00:00.
 
 ## Last night's production check
 
-2026-12-26: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)
-- Part 1 ran 63 seconds (aim for 55 to 60).
-- Part 2 ran 64 seconds (aim for 55 to 60).
-- Part 3: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3 ran 62 seconds (aim for 55 to 60).
-- That night tried: Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Shorts are the fastest growing in the niche right now.; Tonight's experiment: every first title names the Kursk, riding the Kursk Shorts that are growing fastest on the viral list (Be The Captain, 4,000 to 5,000 views a day).; Rushed lines on voice M (2 per part last night) were mostly single mid-length sentences, so every beat over about ten words now has a comma or '...' in spoken, and parts stay near 145 to 155 words.; Part 1 first title keeps the count-plus-stakes Perseus pattern (a number of men and a depth), the shape of the channel's top three videos.
+2026-12-27: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)
+- Part 2: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- Part 3 ran 67 seconds (aim for 55 to 60).
+- That night tried: Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine or injured caver.; Tonight's experiment: every first title leads with the day count ('17 Days...'), borrowed from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.; Parts cut to about 140 to 155 words, because last night's 153 to 156-word parts ran 62 to 64 seconds on voice M.; Every beat over about eight words has a comma or '...' in spoken, since 'rushed' lines keep coming back (2 of the last 5 nights), and only plain English names (Collins, Homer, Skeets Miller, Ed Brenner) so words-off should drop.
 
 ## How each night did on YouTube
 
@@ -19,8 +16,9 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2026-12-27 | Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand  | – | – | – | Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine o |
 | 2026-12-26 | AS-28 Priz, seven Russian sailors trapped 625 ft down off Ka | – | – | – | Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Sho |
-| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (27h) | 3 (26h) | 3 (25h) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
+| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (29h) | 3 (28h) | 3 (27h) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
 | 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 7 (2d) | 2 (2d) | 7 (2d) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
 | 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (3d) | 25 (3d) | 13 (3d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (4d) | 2 (4d) | 18 (4d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
@@ -28,7 +26,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (6d) | 53 (6d) | 251 (6d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
 | 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (7d) | 695 (7d) | 310 (7d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
 | 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (8d) | 107 (8d) | 759 (8d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
-| 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (9d) | 850 (9d) | 1,053 (9d) | – |
 
 ## What worked and what didn't
 
@@ -60,6 +57,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | 7 | 222 | worse |
 | 2026-12-25 | First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline. | – | 87 | waiting |
 | 2026-12-26 | Every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"). | – | 87 | waiting |
+| 2026-12-27 | Every first title leads with the day count ('17 Days...') instead of a person pattern, a place name or a borrowed name l | – | 87 | waiting |
 
 ## Going viral in this niche right now
 

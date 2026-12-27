@@ -77,33 +77,38 @@
   {
    "t": 1798271874380,
    "text": "New batch: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798356357050,
+   "text": "New batch: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-26T07:57:54Z",
+ "updatedAt": "2026-12-27T07:25:57Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 26): AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005).",
+  "Latest batch (Dec 27): Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 26",
-  "desc": "AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-26",
+  "status": "Dec 27",
+  "desc": "Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-27",
   "details": [
-   "Part 1: A rescue mini-sub snags a secret antenna cable 625 feet down off Kamchatka; towing fails, and Russia, five years after Kursk, has to ask the world for help.",
-   "Part 2: A British team flies the Scorpio robot across the world, fixes its dead screens with hours to spare and starts cutting, until the shears jam with one cable left.",
-   "Part 3: Scorpio is fixed and cuts the last cable; Priz surfaces three minutes later and all seven men climb out alive after about 76 hours.",
-   "Check: Start date: officially Thursday, August 4, 2005 (mayday about 1 p.m.); the commander's wife said he told her it began Wednesday. Wikipedia gives August 5.",
-   "Check: Air left at rescue: Wikipedia says four to six hours, the Christian Science Monitor about a day, the Guardian (via Dawn) about 36 hours per the captain. The script avoids a number.",
-   "Check: What snagged it: officials first said fishing nets, then a coastal antenna's cable; the script says a cable from an underwater listening antenna, and fishing net on the hull.",
+   "Part 1: Floyd Collins goes into Sand Cave alone, a falling rock pins his leg 55 feet down, and a harness pull fails as the cave begins to thaw.",
+   "Part 2: A 117-pound reporter feeds Floyd and tries a jack on the rock, crowds and vendors arrive, and at 4 a.m. on February 4 the passage collapses.",
+   "Part 3: Miners dig a new 55-foot shaft while 10,000 people gather, break through on February 16 too late, and Floyd's body goes on to a strange afterlife.",
+   "Check: Rock weight: NPS says 27 pounds, Wikipedia 26.5 pounds. Script says twenty-seven.",
+   "Check: Depth: Wikipedia says about 55 feet below ground, NPS 60 feet. Script uses 55 (also the final shaft depth).",
+   "Check: Date he was reached: NPS, Wikipedia and Mental Floss say February 16, 1925 at about 1:30 p.m.; NPR says February 17. Script uses February 16.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.35)): \"August fourth, two thousand five. Off Kamchatka, Russia.\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.74)): \"Six hundred twenty-five feet down, the propeller snags a cab\"",
-   "Voice note: Part 1, beat 8 never got a clean take (words off (0.89)): \"Too deep to swim up. Too deep for divers.\""
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.40)): \"January thirtieth, nineteen twenty-five. Kentucky.\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.89)): \"Floyd Collins, thirty-seven, is hunting for a cave tourists \"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.71)): \"A narrow crawl, a hundred and fifty feet from daylight.\""
   ]
  },
  "story_log": [
+  "Dec 27: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)",
   "Dec 26: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)",
   "Dec 25: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)",
   "Dec 24: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)",
@@ -131,19 +136,19 @@
  ],
  "next": [
   {
-   "t": 1798338600000,
+   "t": 1798425000000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798342200000,
+   "t": 1798428600000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798345800000,
+   "t": 1798432200000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798352220000,
+   "t": 1798438620000,
    "text": "Next nightly batch"
   }
  ]
