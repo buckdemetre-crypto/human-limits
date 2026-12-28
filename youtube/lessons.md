@@ -1,7 +1,7 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-27 07:25 UTC. Views last fetched: 2026-12-26T05:27+00:00.
+Updated 2026-12-28 05:45 UTC. Views last fetched: 2026-12-26T05:27+00:00.
 
 ## Last night's production check
 
@@ -18,14 +18,14 @@ Views are public counts from the channel feed. Young videos have had less time, 
 |---|---|---|---|---|---|
 | 2026-12-27 | Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand  | – | – | – | Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine o |
 | 2026-12-26 | AS-28 Priz, seven Russian sailors trapped 625 ft down off Ka | – | – | – | Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Sho |
-| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (29h) | 3 (28h) | 3 (27h) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
-| 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 7 (2d) | 2 (2d) | 7 (2d) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
-| 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (3d) | 25 (3d) | 13 (3d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
-| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (4d) | 2 (4d) | 18 (4d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
-| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (5d) | 53 (5d) | 40 (5d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (6d) | 53 (6d) | 251 (6d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
-| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (7d) | 695 (7d) | 310 (7d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
-| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (8d) | 107 (8d) | 759 (8d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
+| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (2d) | 3 (2d) | 3 (2d) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
+| 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 7 (3d) | 2 (3d) | 7 (3d) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
+| 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (4d) | 25 (4d) | 13 (4d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
+| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (5d) | 2 (5d) | 18 (5d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
+| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (6d) | 53 (6d) | 40 (6d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (7d) | 53 (7d) | 251 (7d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
+| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (8d) | 695 (8d) | 310 (8d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
+| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (9d) | 107 (9d) | 759 (9d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 
 ## What worked and what didn't
 
@@ -35,11 +35,11 @@ Most watched (at least 1.5 days old):
 - 1,033 views, 2026-12-17 part 1: title "61 Men Sank in This Submarine. Only One Came Up (Part 1)". Opens: "Sixty-one men sank in this submarine. Only one came up."
 
 Least watched:
-- 3 views, 2026-12-22 part 1: title "17 Men Went Underground. 3 Didn't Come Up (Part 1)". Opens: "Buried three thousand feet down, two miners shared one muesli bar."
+- 3 views, 2026-12-25 part 1: title "The Woman Who Broke Her Leg 1,000 Feet Inside a Cave (Part 1)". Opens: "One loose handhold trapped her a thousand feet underground."
 - 2 views, 2026-12-22 part 2: title "They Heard Voices Coming From Inside the Rock (Part 2)". Opens: "Two miners, buried alive, and the world thinks they're dead."
 - 2 views, 2026-12-24 part 2: title "Trapped 260 Feet Down, They Wrote Letters Home (Part 2)". Opens: "Twelve men behind a curtain. Help came within two thousand feet, then left."
 
-Part 3 gets on average 127% of part 1's views (13 nights). Higher means the cliffhangers keep people coming back.
+Part 3 gets on average 125% of part 1's views (14 nights). Higher means the cliffhangers keep people coming back.
 
 Under about 200 views the differences are mostly noise. Trust patterns that hold over 3 or more nights.
 
@@ -61,32 +61,26 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 
 ## Going viral in this niche right now
 
-From public YouTube search and channel feeds, fetched 2026-12-27T05:29+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
-
-Fastest growing Shorts from channels in this niche (last 30 days):
-- 3,307 views a day (14,815 in 4.5d), Be The Captain: "The Secret Submarine "Knock Code" for SOS"
-- 3,274 views a day (8,116 in 2.5d), Be The Captain: "The One Open Valve That Doomed the Kursk Submarine"
-- 2,036 views a day (11,158 in 5.5d), Be The Captain: "How a Rescue Sub Seals Onto a Sunken Submarine"
-- 2,011 views a day (4,986 in 2.5d), Be The Captain: "23 Men Survived the Kursk Blast. Then Came This Note"
+From public YouTube search and channel feeds, fetched 2026-12-28T05:45+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
 
 Biggest Shorts for niche searches (last 12 months):
 - 55,000,000 views in 1y, Short: "✅ SURVIVAL SKILLS: She Kicked the Cup…Then THIS Happened!😱#camping #bushcraft #outdoors #lifehacks"
-- 16,000,000 views in 2mo, Short: "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts"
 - 16,000,000 views in 8mo, Short: "The Teen who Survived a Plane Crash AND 11 Days in the Amazon"
+- 16,000,000 views in 2mo, Short: "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts"
 - 12,000,000 views in 8mo, Short: "This Cave Diver Almost Drowned In Cave...😨"
-- 8,500,000 views in 1y, Short: "Cave Divers When They Miss The Elevator"
-- 7,700,000 views in 1y, Short: "This woman was falling off a mountain 😳"
-- 7,600,000 views in 3w, Short: "How to Survive a Zombie Apocalypse"
-- 6,700,000 views in 2mo, Short: "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing"
+- 6,800,000 views in 2mo, Short: "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing"
+- 6,600,000 views in 1mo, Short: "Five Divers Swam Into This Cave. None of Them Came Back 🦈"
+- 6,100,000 views in 2mo, Short: "Teenager Survived Without Her Forearms and Fought for Justice #crimenews #survivalstory #hitchhiking"
+- 5,700,000 views in 5mo, Short: "5 Day Island Survival"
 
 Biggest long videos (good for story ideas and title patterns):
-- 3,504,745 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
-- 2,915,427 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
-- 2,412,253 views in 3w, long video, True Survival Stories: "They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her"
-- 2,350,960 views in 8mo, long video, Survival Tales: "Plane Crash Survivor Alone on a Remote Island | Solo Survival Skills & Rescue"
-- 1,820,842 views in 5mo, long video, Yesterday: "Flight 571: The Most Terrifying Survival Story Ever"
+- 13,565,898 views in 3mo, long video, SmartHER News: "A 9/11 Survivor Finally Shares the Story She Kept Private for 25 Years"
+- 3,507,662 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
+- 2,938,455 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
+- 2,902,266 views in 8mo, long video, fern: "How One Man Survived Air India 171"
+- 2,557,030 views in 6mo, long video, How to Survive Show: "She Fell 10,000 ft And Survived The Jungle: The Juliane Koepcke Story"
 
-(5 searches or feeds failed last time.)
+(24 searches or feeds failed last time.)
 
 ## Problems that keep coming back
 
