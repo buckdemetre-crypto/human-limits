@@ -12,7 +12,7 @@ private uploader repo, so they are not here.
   python lessons.py            # fetch views (skipped quietly if YouTube can't be reached) and rewrite lessons.md
   python lessons.py --offline  # don't fetch
 """
-import datetime as dt, difflib, json, os, pathlib, re, sys, urllib.request
+import datetime as dt, difflib, json, os, pathlib, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 
 YT = pathlib.Path(__file__).resolve().parents[1]
@@ -24,9 +24,16 @@ NOW = dt.datetime.now(dt.timezone.utc)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; human-limits-lessons)", "Accept-Language": "en-US,en"}
 
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, tries=3):
+    """YouTube sometimes answers 503/429 to many quick feed reads from one machine: wait and try again"""
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or i == tries - 1:
+                raise
+            time.sleep(10 * (i + 1))
 
 
 def load(p, default):
@@ -58,42 +65,69 @@ def fetch_views(db, stories):
         if not m:
             raise RuntimeError("could not find the channel id on the channel page")
         cid = db["channel_id"] = m.group(1)
-    root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
     titles = {}  # uploaded title -> (date, part)
     for date, s, _ in stories:
         for p in s.get("parts", []):
             if p.get("titles"):
                 titles[norm(p["titles"][0][:100])] = (date, p.get("part"))
     vids = db.setdefault("videos", {})
-    n = 0
-    for e in root.findall("a:entry", NS):
-        vid = e.findtext("yt:videoId", "", NS)
-        title = e.findtext("a:title", "", NS)
-        st = e.find("m:group/m:community/m:statistics", NS)
-        star = e.find("m:group/m:community/m:starRating", NS)
+
+    def record(vid, title, views, published=None, likes=None):
         v = vids.setdefault(vid, {})
-        v.update(title=title, published=e.findtext("a:published", "", NS))
-        if st is not None:
-            v["views"] = int(st.get("views", 0))
-            v.setdefault("history", []).append([NOW.isoformat(timespec="minutes"), v["views"]])
+        v["title"] = title or v.get("title", "")
+        if published: v["published"] = published
+        if views is not None:
+            v["views"] = views
+            v.setdefault("history", []).append([NOW.isoformat(timespec="minutes"), views])
             v["history"] = v["history"][-60:]
-        if star is not None:
-            v["likes"] = int(star.get("count", 0))
-        key = norm(title)
+        if likes is not None: v["likes"] = likes
+        key = norm(v["title"])
         hit = titles.get(key)
         if not hit:  # the title was edited by hand: take the closest one, if it's close
             best = difflib.get_close_matches(key, list(titles), n=1, cutoff=0.75)
             hit = titles.get(best[0]) if best else None
         if hit:
             v["date"], v["part"] = hit
-        n += 1
-    db["fetched"] = NOW.isoformat(timespec="minutes")
+            if not v.get("published"):  # posts go up at 9:30, 10:30, 11:30 PM ET the day after the batch date
+                d = dt.datetime.fromisoformat(hit[0]).replace(tzinfo=dt.timezone.utc) + dt.timedelta(days=1, hours=1 + (hit[1] or 1) + 0.5)
+                v["published"] = d.isoformat()
+
+    n, how = 0, "feed"
+    try:
+        root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
+        for e in root.findall("a:entry", NS):
+            st = e.find("m:group/m:community/m:statistics", NS)
+            star = e.find("m:group/m:community/m:starRating", NS)
+            record(e.findtext("yt:videoId", "", NS), e.findtext("a:title", "", NS),
+                   int(st.get("views", 0)) if st is not None else None, e.findtext("a:published", "", NS),
+                   int(star.get("count", 0)) if star is not None else None)
+            n += 1
+    except Exception as e:  # noqa: BLE001  the feed is down: read the channel's Shorts tab instead
+        print(f"feed failed ({type(e).__name__}: {e}); reading the Shorts tab")
+        sys.path.insert(0, str(pathlib.Path(__file__).parent))
+        import trends
+        page = get(f"https://www.youtube.com/channel/{cid}/shorts")
+        m = re.search(r"var ytInitialData = (\{.*?\});</script>", page, re.S)
+        if not m:
+            raise RuntimeError("feed down and no data on the Shorts tab")
+        for o in trends.walk(json.loads(m.group(1))):
+            if "shortsLockupViewModel" in o:
+                x = trends.lockup(o["shortsLockupViewModel"])
+                if x["id"]:
+                    record(x["id"], x["title"], x["views"] if x["views"] or "views" in json.dumps(o) else None)
+                    n += 1
+        how = "shorts tab"
+    if not n:
+        raise RuntimeError("no videos found")
+    db["fetched"] = NOW.isoformat(timespec="minutes") + f" ({how})"
     return n
 
 
 def age_days(v):
+    """how old the video was when its view count was last read"""
     try:
-        return (NOW - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 86400
+        seen = dt.datetime.fromisoformat(v["history"][-1][0]) if v.get("history") else NOW
+        return (seen - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 86400
     except Exception:  # noqa: BLE001
         return None
 
@@ -148,7 +182,8 @@ def build(db, stories):
 
     # 2. scoreboard
     L += ["## How each night did on YouTube", "",
-          "Views are public counts from the channel feed. Young videos have had less time, so compare videos of a similar age.", "",
+          "Views are public counts from the channel feed. The age in brackets is how old the video was when its count was read. "
+          "Compare videos of a similar age.", "",
           "| Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |", "|---|---|---|---|---|---|"]
     for d, s, r in reversed(stories[-10:]):
         cells = []
