@@ -44,3 +44,23 @@ crossed out with a short reason, never silently deleted.
 - Experiment: all three parts cut to about 122 to 134 words in 12 or 13 beats, aiming for 50 to 58 s, because last night's 154-word parts ran 70 to 74 s with the British narrator. Score by Part 1 views vs Dec 21, 22, 23.
 - Also: mine disaster after last night's cave dive (sub-type change); Part 1 first title copies Perseus ("13 Men Were Trapped in This Mine. Only One Came Out"); hook is the false "twelve alive" report with church bells, the lone-survivor twist pattern; only Sago and Toler spelled phonetically.
 - Next night: check every part ran under 60 s at this length and whether Part 3 / Part 1 holds; pick a cave or deep-water story next, not another mine.
+
+## 2026-12-25 (Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave)
+- Experiment: all three first titles use the "The Woman Who..." person pattern ("The Woman Who Broke Her Leg 1,000 Feet Inside a Cave"), copied from the 16M-view "The Teen who Survived a Plane Crash AND 11 Days in the Amazon" on the viral list. Score by Part 1 views vs Dec 22, 23, 24.
+- Also: injured caver deep in a cave after last night's mine (sub-type change); first night on the slower voice M, so parts held at 144 to 147 words; only Lechuguilla and Mobley spelled phonetically.
+- Next night: check voice M run times at about 145 words (trim if over 60 s) and words-off on the phonetic names. Pick deep water, a wreck or a cave dive next, not another injured caver.
+
+## 2026-12-26 (AS-28 Priz, seven men trapped 625 ft down off Kamchatka, cut free by Britain's Scorpio)
+- Experiment: every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"), borrowed from the fastest-growing Kursk Shorts on the viral list (Be The Captain, 4,000 to 5,000 views a day). Score by Part 1 views vs Dec 23, 24, 25; note the last four nights are all under 10 views, so the baseline may be broken rather than the content.
+- Also: back to a sunken-sub story after five underground nights (Pisces III / Perseus are still the top nights); every beat over about ten words has a comma or "..." in spoken to fight the 2-per-part rushed lines; parts 155/156/153 words.
+- Next night: check voice M run times at about 155 words (trim to 145 if over 60 s) and whether Part 1 views recover; go back to a cave or mine story, not another sub.
+
+## 2026-12-27 (Floyd Collins, pinned by a 27-pound rock in Sand Cave, 1925)
+- Experiment: every first title leads with the day count ("17 Days Pinned by a 27-Pound Rock, 55 Feet Underground"), borrowed from the 16M-view "The Teen who Survived a Plane Crash AND 11 Days in the Amazon". Score by Part 1 views vs Dec 24, 25, 26.
+- Also: back to caving after last night's sub, new sub-type (a man pinned in a tight crawl); parts trimmed to 140/143/155 words because 153-156 ran 62-64 s; commas or "..." in every longer spoken line; only plain English names. Hook is the crowd ("Ten thousand people partied above a man trapped in a cave"); the glass-coffin twist is saved for Part 3.
+- Next night: check Part 3 run time at 155 words and whether rushed/words-off drop to zero; pick deep water, a wreck, or a different underground type (not another trapped caver).
+
+## 2026-12-28 (Lassing mine disaster, Georg Hainzl buried nine days while the ten men who went down after him vanished, 1998)
+- Experiment: Part 1's first title is the same sentence as its opening line ("10 Men Went Down to Save Him. None Came Back"), borrowed from the 6.6M-view "Five Divers Swam Into This Cave. None of Them Came Back" and our Perseus night. Score by Part 1 views vs Dec 25, 26, 27.
+- Also: mine collapse after last night's pinned caver (sub-type change), lone-survivor twist held for Part 3's last line; parts 140/141/147 words because 154 words ran 67 s; only Hainzl, Lassing and Georg spelled phonetically ("Hine-tsel", "Lahssing", "Gay-org").
+- Next night: check the phonetic German names didn't come out as words off, and Part 3 runs under 60 s at 147 words; pick a cave dive, deep water or a wreck next, not another mine.

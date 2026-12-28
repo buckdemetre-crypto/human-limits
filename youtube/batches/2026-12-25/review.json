@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-25",
+ "story": "Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)",
+ "made": "2026-12-25T07:18:42+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.",
+  "Caver hurt deep in a cave after last night's mine disaster, so the underground sub-type changes; same trapped-deep-underground shape as Bushman's Hole and Riesending.",
+  "Parts kept at about 135 to 145 words in 12 to 14 short beats, because the new slower narrator (voice M) starts tonight and Sago at 122 to 134 words already ran 55 to 59 seconds.",
+  "Only two hard names, each spelled for the voice (Letch-uh-gee-uh, Mobe-lee), since words-off came up on 5 of the last 5 nights."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "The Woman Who Broke Her Leg 1,000 Feet Inside a Cave (Part 1)",
+   "words": 145,
+   "beats": 13,
+   "hook": "One loose handhold trapped her a thousand feet underground.",
+   "last_line": "Between her and daylight are cliffs, crawls... and a chasm called Freakout Traverse.",
+   "hook_words": 9,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 2,
+    "words_off": 4,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 59.1
+  },
+  {
+   "part": 2,
+   "title": "The Woman Who Ordered Pizza 1,000 Feet Underground (Part 2)",
+   "words": 147,
+   "beats": 12,
+   "hook": "A broken leg, a thousand feet down, and a forty foot chasm in the way.",
+   "last_line": "And Emily is about to cross it, strapped to a stretcher, with a broken leg.",
+   "hook_words": 15,
+   "hud_beats": 5,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 2,
+    "words_off": 2,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 55.4
+  },
+  {
+   "part": 3,
+   "title": "The Woman Who Came Out of the Cave Singing (Part 3)",
+   "words": 144,
+   "beats": 14,
+   "hook": "A stretcher, two boulders, and a hundred feet of empty air below.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 12,
+   "hud_beats": 4,
+   "tags": 1,
+   "art": {},
+   "voice": {
+    "problems": 3,
+    "rushed": 2,
+    "words_off": 1,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 52.2
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}

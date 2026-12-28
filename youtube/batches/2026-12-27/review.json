@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-27",
+ "story": "Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)",
+ "made": "2026-12-27T07:25:36+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine or injured caver.",
+  "Tonight's experiment: every first title leads with the day count ('17 Days...'), borrowed from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.",
+  "Parts cut to about 140 to 155 words, because last night's 153 to 156-word parts ran 62 to 64 seconds on voice M.",
+  "Every beat over about eight words has a comma or '...' in spoken, since 'rushed' lines keep coming back (2 of the last 5 nights), and only plain English names (Collins, Homer, Skeets Miller, Ed Brenner) so words-off should drop."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "17 Days Pinned by a 27-Pound Rock, 55 Feet Underground (Part 1)",
+   "words": 140,
+   "beats": 14,
+   "hook": "Ten thousand people partied above a man trapped in a cave.",
+   "last_line": "The rock hasn't moved. And above him, the cave is starting to thaw.",
+   "hook_words": 11,
+   "hud_beats": 7,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 0,
+    "words_off": 4,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 56.6
+  },
+  {
+   "part": 2,
+   "title": "17 Days in Sand Cave: Then the Passage Collapsed (Part 2)",
+   "words": 143,
+   "beats": 13,
+   "hook": "Pinned fifty-five feet down, and only the smallest men can reach him.",
+   "last_line": "Floyd is still down there. And the only way to him is gone.",
+   "hook_words": 12,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 3,
+    "rushed": 0,
+    "words_off": 3,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 57.9
+  },
+  {
+   "part": 3,
+   "title": "17 Days Trapped. Then His Body Went on Display (Part 3)",
+   "words": 155,
+   "beats": 15,
+   "hook": "The only way in is buried.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 6,
+   "hud_beats": 7,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 0,
+    "words_off": 6,
+    "words_off_with_numbers": 6
+   },
+   "seconds": 66.6
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 2: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 67 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}

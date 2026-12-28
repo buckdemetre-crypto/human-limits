@@ -1,0 +1,749 @@
+{
+ "story": "Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)",
+ "summary": "A Kentucky caver is pinned by one rock 55 feet underground, a 117-pound reporter crawls in to feed him, the passage collapses, and 10,000 people gather while miners race a shaft down to him.",
+ "date": "2026-12-27",
+ "lessons_applied": [
+  "Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine or injured caver.",
+  "Tonight's experiment: every first title leads with the day count ('17 Days...'), borrowed from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.",
+  "Parts cut to about 140 to 155 words, because last night's 153 to 156-word parts ran 62 to 64 seconds on voice M.",
+  "Every beat over about eight words has a comma or '...' in spoken, since 'rushed' lines keep coming back (2 of the last 5 nights), and only plain English names (Collins, Homer, Skeets Miller, Ed Brenner) so words-off should drop."
+ ],
+ "experiment": {
+  "change": "Every first title leads with the day count ('17 Days...') instead of a person pattern, a place name or a borrowed name like Kursk.",
+  "why": "Day counts drive the 16M-view '11 Days in the Amazon' Short on the viral list, and our recent title tests (Kursk, 'The Woman Who', Cave Tragedy) changed a different part of the title; this one hasn't been tried."
+ },
+ "sources": [
+  "https://www.nps.gov/articles/000/tragedy-at-sand-cave.htm",
+  "https://www.nps.gov/people/floyd-collins.htm",
+  "https://en.wikipedia.org/wiki/Floyd_Collins",
+  "https://www.mentalfloss.com/history/1925-cave-rescue-that-captivated-the-united-states-floyd-collins",
+  "https://blog.newspapers.com/the-near-rescue-of-floyd-collins/",
+  "https://www.npr.org/transcripts/nx-s1-5293207"
+ ],
+ "check": [
+  "Rock weight: NPS says 27 pounds, Wikipedia 26.5 pounds. Script says twenty-seven.",
+  "Depth: Wikipedia says about 55 feet below ground, NPS 60 feet. Script uses 55 (also the final shaft depth).",
+  "Date he was reached: NPS, Wikipedia and Mental Floss say February 16, 1925 at about 1:30 p.m.; NPR says February 17. Script uses February 16.",
+  "Time dead when found: 'about three days' (coroner via Mental Floss; NPS says over 24 hours; Wikipedia three to five days, February 13 most likely).",
+  "Crowd: about 10,000 on 'Carnival Sunday' February 8 (NPS); Wikipedia says tens of thousands at one point. The hook's 'partied' sums up the vendors, moonshine and carnival crowd described by Mental Floss and Wikipedia.",
+  "'Congress pauses to hear radio updates' is from NPR ('Congress took hourly breaks').",
+  "Body theft: March 19, 1929 (Wikipedia); found nearby (Wikipedia: a field; Mental Floss: caught in a bush by the Green River), left leg missing (Wikipedia).",
+  "Day counts on the HUD are days since January 30 (Feb 2 = 3, Feb 16 = 17).",
+  "'Helps create Mammoth Cave National Park': NPR says Congress authorized the park a year later, partly because of his death."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Floyd Collins goes into Sand Cave alone, a falling rock pins his leg 55 feet down, and a harness pull fails as the cave begins to thaw.",
+   "titles": [
+    "17 Days Pinned by a 27-Pound Rock, 55 Feet Underground (Part 1)",
+    "He Went Into the Cave Alone With One Lantern (Part 1)",
+    "The Cave Rescue That Turned Into a Carnival (Part 1)"
+   ],
+   "description": "On January 30, 1925, Floyd Collins, a 37-year-old Kentucky caver, crawled alone into Sand Cave with one kerosene lantern, hoping to find a cave tourists would pay to see. About 150 feet from the entrance and 55 feet down, his lantern failed, and on the way out his foot knocked loose a 27-pound rock that pinned his left leg. Neighbors found him the next day, but only his brother Homer could squeeze through to him. A rescue with a harness and rope failed. With the cave starting to thaw around him, could anyone get him out?\n\nPart 1 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "trappedinacave",
+    "floydcollins",
+    "sandcave",
+    "kentucky",
+    "mammothcave",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Ten thousand people partied above a man trapped in a cave.",
+     "spoken": "Ten thousand people partied above a man trapped in a cave.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "January thirtieth, nineteen twenty-five. Kentucky.",
+     "spoken": "January thirtieth... nineteen twenty-five. Kentucky.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "KENTUCKY, 1925"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "Friday, January 30, 1925"
+     }
+    },
+    {
+     "text": "Floyd Collins, thirty-seven, is hunting for a cave tourists will pay to see.",
+     "spoken": "Floyd Collins, thirty-seven, is hunting for a cave... tourists will pay to see.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "Friday, January 30, 1925"
+     }
+    },
+    {
+     "text": "He goes into Sand Cave alone, with one kerosene lantern.",
+     "spoken": "He goes into Sand Cave alone... with one kerosene lantern.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close",
+      "stamp": "SAND CAVE"
+     },
+     "tag": "ALONE"
+    },
+    {
+     "text": "A narrow crawl, a hundred and fifty feet from daylight.",
+     "spoken": "A narrow crawl... a hundred and fifty feet from daylight.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "His lantern starts to flicker. He turns back.",
+     "spoken": "His lantern starts to flicker. He turns back.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "In the dark, he knocks the lantern over.",
+     "spoken": "In the dark... he knocks the lantern over.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then his foot kicks loose a rock, and it drops onto his ankle.",
+     "spoken": "Then... his foot kicks loose a rock, and it drops onto his ankle.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "55 feet below the surface"
+     }
+    },
+    {
+     "text": "Twenty-seven pounds. His left leg is pinned. He can't pull free.",
+     "spoken": "Twenty-seven pounds. His left leg is pinned. He can't, pull free.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "tag": "LEFT LEG PINNED"
+    },
+    {
+     "text": "The next day, neighbors come looking.",
+     "spoken": "The next day, neighbors come looking.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "Saturday, January 31"
+     }
+    },
+    {
+     "text": "Only his younger brother Homer can squeeze through to him.",
+     "spoken": "Only his younger brother, Homer, can squeeze through to him.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "Saturday, January 31"
+     }
+    },
+    {
+     "text": "February second. They strap a harness on Floyd, and pull.",
+     "spoken": "February second. They strap a harness on Floyd... and pull.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "Monday, February 2"
+     }
+    },
+    {
+     "text": "His body bends. He screams. Homer grabs the rope to stop them.",
+     "spoken": "His body bends. He screams. Homer grabs the rope, to stop them.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "Monday, February 2"
+     }
+    },
+    {
+     "text": "The rock hasn't moved. And above him, the cave is starting to thaw.",
+     "spoken": "The rock hasn't moved. And above him... the cave is starting to thaw.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "A 117-pound reporter feeds Floyd and tries a jack on the rock, crowds and vendors arrive, and at 4 a.m. on February 4 the passage collapses.",
+   "titles": [
+    "17 Days in Sand Cave: Then the Passage Collapsed (Part 2)",
+    "The 117-Pound Reporter Who Crawled In to Feed Him (Part 2)",
+    "Trapped 55 Feet Down While Vendors Sold Hot Dogs (Part 2)"
+   ],
+   "description": "Floyd Collins is still pinned by a rock 55 feet under Kentucky, and only the smallest men can reach him. Skeets Miller, a 117-pound reporter for the Courier-Journal, crawled down to feed him milk and whiskey and tried to lift the rock with a jack and a crowbar. Rescuers ran an electric light to him, the story went national, and vendors sold hot dogs and moonshine near the cave. Then, at 4 a.m. on February 4, the passage caved in. With the only way in buried, how would they reach him now?\n\nPart 2 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "trappedinacave",
+    "floydcollins",
+    "sandcave",
+    "kentucky",
+    "mammothcave",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Pinned fifty-five feet down, and only the smallest men can reach him.",
+     "spoken": "Pinned fifty-five feet down... and only the smallest men can reach him.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "55 feet below the surface"
+     }
+    },
+    {
+     "text": "One is Skeets Miller, a newspaper reporter who weighs a hundred and seventeen pounds.",
+     "spoken": "One is Skeets Miller... a newspaper reporter, who weighs a hundred and seventeen pounds.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": "COURIER-JOURNAL"
+     },
+     "tag": "117 POUNDS"
+    },
+    {
+     "text": "He crawls down to Floyd and feeds him milk and whiskey.",
+     "spoken": "He crawls down to Floyd, and feeds him milk and whiskey.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "Tuesday, February 3"
+     }
+    },
+    {
+     "text": "He brings a jack and a crowbar to lift the rock.",
+     "spoken": "He brings a jack, and a crowbar, to lift the rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "Tuesday, February 3"
+     }
+    },
+    {
+     "text": "It won't budge.",
+     "spoken": "It... won't budge.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Rescuers run an electric light down to him. They keep bringing food and water.",
+     "spoken": "Rescuers run an electric light down to him. They keep bringing, food and water.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "Tuesday, February 3"
+     }
+    },
+    {
+     "text": "Up top, the story goes national. Congress pauses to hear radio updates.",
+     "spoken": "Up top, the story goes national. Congress pauses, to hear radio updates.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "medium",
+      "stamp": "WASHINGTON"
+     }
+    },
+    {
+     "text": "Strangers pour in. Vendors sell hot dogs and moonshine near the cave.",
+     "spoken": "Strangers pour in. Vendors sell hot dogs, and moonshine, near the cave.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Outside, campfires burn. Inside, the ice in the rock begins to melt.",
+     "spoken": "Outside, campfires burn. Inside... the ice in the rock begins to melt.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "February fourth. Four in the morning.",
+     "spoken": "February fourth. Four... in the morning.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 5,
+      "unit": "DAYS",
+      "sub": "Wednesday, February 4, 4 a.m."
+     }
+    },
+    {
+     "text": "The passage caves in, in two places.",
+     "spoken": "The passage caves in... in two places.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 5,
+      "unit": "DAYS",
+      "sub": "Wednesday, February 4"
+     },
+     "tag": "CAVE-IN"
+    },
+    {
+     "text": "A rescuer calls Floyd's name through the rubble. A falling rock hits him in the back.",
+     "spoken": "A rescuer calls Floyd's name, through the rubble. A falling rock, hits him in the back.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Floyd is still down there. And the only way to him is gone.",
+     "spoken": "Floyd is still down there. And the only way to him... is gone.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Miners dig a new 55-foot shaft while 10,000 people gather, break through on February 16 too late, and Floyd's body goes on to a strange afterlife.",
+   "titles": [
+    "17 Days Trapped. Then His Body Went on Display (Part 3)",
+    "They Dug 55 Feet by Hand to Reach Him (Part 3)",
+    "The Caver Whose Body Was Stolen From a Glass Coffin (Part 3)"
+   ],
+   "description": "With the passage collapsed, rescuers dug a new shaft by hand through boulders and floodwater. An engineer said it would take 30 hours. It took eleven days, while about 10,000 people crowded the hillside on Carnival Sunday. On February 16, 1925, miner Ed Brenner broke through and found Floyd Collins dead, about three days gone. Two years later his body was shown in a glass-topped coffin in Crystal Cave, the cave he discovered, and in 1929 it was stolen. Skeets Miller won a Pulitzer, Mammoth Cave became a national park, and in 1989 Floyd was finally reburied.\n\nPart 3 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "trappedinacave",
+    "floydcollins",
+    "sandcave",
+    "kentucky",
+    "mammothcave",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "The only way in is buried. So they dig a new one.",
+     "spoken": "The only way in is buried. So... they dig a new one.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "Thursday, February 5"
+     }
+    },
+    {
+     "text": "A shaft, straight down. An engineer says thirty hours.",
+     "spoken": "A shaft, straight down. An engineer says... thirty hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "Thursday, February 5"
+     }
+    },
+    {
+     "text": "Through boulders and floodwater, they dig by hand.",
+     "spoken": "Through boulders and floodwater... they dig by hand.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "day",
+      "weather": "rain",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 8,
+      "unit": "DAYS",
+      "sub": "Saturday, February 7"
+     }
+    },
+    {
+     "text": "February eighth, ten thousand people show up to watch.",
+     "spoken": "February eighth... ten thousand people show up, to watch.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "wide",
+      "stamp": "CARNIVAL SUNDAY"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 9,
+      "unit": "DAYS",
+      "sub": "Sunday, February 8"
+     },
+     "tag": "10,000 PEOPLE"
+    },
+    {
+     "text": "February eleventh. The light bulb left with Floyd goes out.",
+     "spoken": "February eleventh. The light bulb left with Floyd... goes out.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 12,
+      "unit": "DAYS",
+      "sub": "Wednesday, February 11"
+     }
+    },
+    {
+     "text": "Now nobody can tell if he's alive.",
+     "spoken": "Now nobody can tell if he's alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "tag": "NO LIGHT"
+    },
+    {
+     "text": "February fourteenth. Fifty-five feet. Then they tunnel sideways.",
+     "spoken": "February fourteenth. Fifty-five feet. Then, they tunnel sideways.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 15,
+      "unit": "DAYS",
+      "sub": "Saturday, February 14"
+     }
+    },
+    {
+     "text": "February sixteenth, one thirty p.m. Miner Ed Brenner breaks through.",
+     "spoken": "February sixteenth, one thirty P M. Miner Ed Brenner... breaks through.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 17,
+      "unit": "DAYS",
+      "sub": "Monday, February 16, 1:30 p.m."
+     }
+    },
+    {
+     "text": "Floyd is dead. He's been dead about three days.",
+     "spoken": "Floyd is dead. He's been dead... about three days.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "His leg is still pinned, so they leave him until spring.",
+     "spoken": "His leg is still pinned... so they leave him, until spring.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Two years later, his body goes on display in a glass-topped coffin, in the cave he discovered.",
+     "spoken": "Two years later... his body goes on display, in a glass-topped coffin, in the cave he discovered.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "medium",
+      "stamp": "CRYSTAL CAVE"
+     },
+     "tag": "ON DISPLAY"
+    },
+    {
+     "text": "In nineteen twenty-nine, thieves steal the body. It turns up nearby, missing the injured leg.",
+     "spoken": "In nineteen twenty-nine, thieves steal the body. It turns up nearby... missing the injured leg.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "medium",
+      "stamp": "1929"
+     }
+    },
+    {
+     "text": "Skeets Miller wins a Pulitzer. Floyd's death helps create Mammoth Cave National Park.",
+     "spoken": "Skeets Miller wins a Pulitzer. Floyd's death helps create, Mammoth Cave National Park.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "In nineteen eighty-nine, he's reburied. His stone reads: Greatest Cave Explorer Ever Known.",
+     "spoken": "In nineteen eighty-nine, he's reburied. His stone reads... Greatest Cave Explorer, Ever Known.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}

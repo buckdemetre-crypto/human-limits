@@ -1,13 +1,14 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-24 06:59 UTC. Views last fetched: 2026-12-23T06:53+00:00.
+Updated 2026-12-28 07:34 UTC. Views last fetched: 2026-12-26T05:27+00:00.
 
 ## Last night's production check
 
-2026-12-24: Sago Mine disaster, twelve miners announced alive when only one survived, West Virginia (2006)
+2026-12-28: Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)
+- Part 3: 3 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
 - Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- That night tried: Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 to 59 seconds at 134 to 146 words.; Mine disaster after last night's cave dive, so the underground sub-type changes; the story has the lone-survivor twist that made Perseus a top night.; Part 1 first title copies the Perseus pattern (a hard count of men, then how many came out), the channel's best title shape.; Few hard names, each spelled for the voice (Say-go, Toe-ler), and only short '...' pauses on reveal lines, to cut words-off and keep the time down.
+- That night tried: Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 Men Went Down to Save Him. None Came Back'), borrowed from the 6.6M-view 'Five Divers Swam Into This Cave. None of Them Came Back' on the viral list and our own Perseus night ('61 Men Sank... Only One Came Up').; Mine collapse after last night's pinned caver (topic mix, new sub-type), with a lone-survivor twist: the rescuers die and the man they went for lives, held back until Part 3's last line.; Parts held at about 140 to 146 words, because Floyd Collins Part 3 ran 67 seconds at 154 words while 140 to 143 words landed at 57 to 58 seconds.; Every longer spoken line has a comma or '...', and the only hard names (Hainzl, Lassing, Georg) are spelled phonetically in spoken, since words-off came back 4 of the last 5 nights.
 
 ## How each night did on YouTube
 
@@ -15,16 +16,16 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
-| 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | – | – | – | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
-| 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | – | – | – | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
-| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 0 (28h) | 0 (27h) | 1 (26h) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
-| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 127 (2d) | 40 (2d) | 30 (2d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (3d) | 53 (3d) | 251 (3d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
-| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (4d) | 695 (4d) | 310 (4d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
-| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (5d) | 107 (5d) | 759 (5d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
-| 2026-12-17 | John Capes, sole escape from the submarine HMS Perseus, 171  | 1,033 (6d) | 850 (6d) | 1,053 (6d) | – |
-| 2026-12-16 | Guðlaugur Friðþórsson, six-hour swim through freezing seas o | 467 (7d) | 315 (7d) | 66 (7d) | – |
-| 2026-12-15 | Pisces III, two men trapped 1,575 feet down in a tiny sub (1 | 1,063 (8d) | 264 (8d) | 925 (8d) | – |
+| 2026-12-28 | Lassing mine disaster, Georg Hainzl buried nine days 200 ft  | – | – | – | Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 M |
+| 2026-12-27 | Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand  | – | – | – | Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine o |
+| 2026-12-26 | AS-28 Priz, seven Russian sailors trapped 625 ft down off Ka | – | – | – | Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Sho |
+| 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (2d) | 3 (2d) | 3 (2d) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
+| 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 7 (3d) | 2 (3d) | 7 (3d) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
+| 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (4d) | 25 (4d) | 13 (4d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
+| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (5d) | 2 (5d) | 18 (5d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
+| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (6d) | 53 (6d) | 40 (6d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
+| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (7d) | 53 (7d) | 251 (7d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
+| 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (8d) | 695 (8d) | 310 (8d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
 
 ## What worked and what didn't
 
@@ -34,11 +35,11 @@ Most watched (at least 1.5 days old):
 - 1,033 views, 2026-12-17 part 1: title "61 Men Sank in This Submarine. Only One Came Up (Part 1)". Opens: "Sixty-one men sank in this submarine. Only one came up."
 
 Least watched:
-- 43 views, 2026-12-14 part 1: title "A Storm Carried Her Higher Than Everest (Part 1)". Opens: "A thunderstorm carried her higher than Mount Everest."
-- 40 views, 2026-12-21 part 2: title "3,000 Feet Down With a Brain Injury. The Only Way Out Is Up (Part 2)". Opens: "Three thousand feet down, with a head injury, and the only way out is up."
-- 30 views, 2026-12-21 part 3: title "700 People Carried Him 3,000 Feet Out of a Cave (Part 3)". Opens: "One injured man, three thousand feet down, and a week of climbing to bring him home."
+- 3 views, 2026-12-25 part 1: title "The Woman Who Broke Her Leg 1,000 Feet Inside a Cave (Part 1)". Opens: "One loose handhold trapped her a thousand feet underground."
+- 2 views, 2026-12-22 part 2: title "They Heard Voices Coming From Inside the Rock (Part 2)". Opens: "Two miners, buried alive, and the world thinks they're dead."
+- 2 views, 2026-12-24 part 2: title "Trapped 260 Feet Down, They Wrote Letters Home (Part 2)". Opens: "Twelve men behind a curtain. Help came within two thousand feet, then left."
 
-Part 3 gets on average 93% of part 1's views (10 nights). Higher means the cliffhangers keep people coming back.
+Part 3 gets on average 125% of part 1's views (14 nights). Higher means the cliffhangers keep people coming back.
 
 Under about 200 views the differences are mostly noise. Trust patterns that hold over 3 or more nights.
 
@@ -53,35 +54,39 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-21 | Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels | 127 | 519 | worse |
 | 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 222 | waiting |
 | 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
-| 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | – | 222 | waiting |
+| 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | 7 | 222 | worse |
+| 2026-12-25 | First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline. | – | 87 | waiting |
+| 2026-12-26 | Every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"). | – | 87 | waiting |
+| 2026-12-27 | Every first title leads with the day count ('17 Days...') instead of a person pattern, a place name or a borrowed name l | – | 87 | waiting |
+| 2026-12-28 | Part 1's first title is the same sentence as its opening line, in the 'Ten men went down... None came back' pattern from | – | 87 | waiting |
 
 ## Going viral in this niche right now
 
-From public YouTube search and channel feeds, fetched 2026-12-24T05:36+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
+From public YouTube search and channel feeds, fetched 2026-12-28T05:45+00:00. Borrow the format, the hook and title pattern, the pacing and the topic. Never copy their script, footage, art or audio.
 
 Biggest Shorts for niche searches (last 12 months):
 - 55,000,000 views in 1y, Short: "✅ SURVIVAL SKILLS: She Kicked the Cup…Then THIS Happened!😱#camping #bushcraft #outdoors #lifehacks"
-- 23,000,000 views in 7mo, Short: "The Nutty Putty Cave Tragedy..."
 - 16,000,000 views in 8mo, Short: "The Teen who Survived a Plane Crash AND 11 Days in the Amazon"
-- 15,000,000 views in 2mo, Short: "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts"
+- 16,000,000 views in 2mo, Short: "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts"
 - 12,000,000 views in 8mo, Short: "This Cave Diver Almost Drowned In Cave...😨"
-- 7,700,000 views in 1y, Short: "This woman was falling off a mountain 😳"
-- 7,500,000 views in 3w, Short: "How to Survive a Zombie Apocalypse"
-- 6,600,000 views in 2mo, Short: "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing"
+- 6,800,000 views in 2mo, Short: "Climbers Fall Down Tatra Mountains In Poland 🇵🇱 and Survive #climbing"
+- 6,600,000 views in 1mo, Short: "Five Divers Swam Into This Cave. None of Them Came Back 🦈"
+- 6,100,000 views in 2mo, Short: "Teenager Survived Without Her Forearms and Fought for Justice #crimenews #survivalstory #hitchhiking"
+- 5,700,000 views in 5mo, Short: "5 Day Island Survival"
 
 Biggest long videos (good for story ideas and title patterns):
-- 6,487,017 views in 9mo, long video, Mack: "I Survived a Plane Crash"
-- 3,497,236 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
-- 2,863,748 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
-- 2,361,756 views in 3w, long video, True Survival Stories: "They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her"
-- 1,647,119 views in 4mo, long video, Be The Captain: "The 119-Day Survival Story That NOBODY Believed!! | SV Rose-Noëlle"
+- 13,565,898 views in 3mo, long video, SmartHER News: "A 9/11 Survivor Finally Shares the Story She Kept Private for 25 Years"
+- 3,507,662 views in 3mo, long video, Atlas One: "They Were Left On An Island For 15 Years: True Survival Story"
+- 2,938,455 views in 6mo, long video, Max Edge: "Stranded After a Plane Crash — Alone on a Remote Island"
+- 2,902,266 views in 8mo, long video, fern: "How One Man Survived Air India 171"
+- 2,557,030 views in 6mo, long video, How to Survive Show: "She Fell 10,000 ft And Survived The Jungle: The Juliane Koepcke Story"
 
-(25 searches or feeds failed last time.)
+(24 searches or feeds failed last time.)
 
 ## Problems that keep coming back
 
-- Rushed voice: 1 of the last 5 nights
-- Voice words off on lines without numbers: 5 of the last 5 nights
+- Rushed voice: 3 of the last 5 nights
+- Voice words off on lines without numbers: 4 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
 
