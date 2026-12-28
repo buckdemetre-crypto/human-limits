@@ -1,0 +1,743 @@
+{
+ "story": "Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)",
+ "summary": "A mud inrush traps a 24-year-old miner 60 m under an Austrian village; the ten men sent down after him are buried by a second collapse, air tests say he can't be alive, and on day nine the drill finds him.",
+ "date": "2026-12-28",
+ "lessons_applied": [
+  "Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 Men Went Down to Save Him. None Came Back'), borrowed from the 6.6M-view 'Five Divers Swam Into This Cave. None of Them Came Back' on the viral list and our own Perseus night ('61 Men Sank... Only One Came Up').",
+  "Mine collapse after last night's pinned caver (topic mix, new sub-type), with a lone-survivor twist: the rescuers die and the man they went for lives, held back until Part 3's last line.",
+  "Parts held at about 140 to 146 words, because Floyd Collins Part 3 ran 67 seconds at 154 words while 140 to 143 words landed at 57 to 58 seconds.",
+  "Every longer spoken line has a comma or '...', and the only hard names (Hainzl, Lassing, Georg) are spelled phonetically in spoken, since words-off came back 4 of the last 5 nights."
+ ],
+ "experiment": {
+  "change": "Part 1's first title is the same sentence as its opening line, in the 'Ten men went down... None came back' pattern from the 6.6M-view 'Five Divers Swam Into This Cave. None of Them Came Back'.",
+  "why": "The last four experiments tested title wording on its own (Cave Tragedy, The Woman Who, Kursk, day count); this tests whether a title that matches the first spoken line, as on Perseus (one of our top three parts), holds viewers past the first second."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lassing_mining_disaster",
+  "https://orf.at/stories/3325175/",
+  "https://www.tt.com/artikel/14468924/20-jahre-lassing-chronologie-des-bergwerkungluecks",
+  "https://www.irishtimes.com/news/man-buried-in-mine-found-alive-1.177278",
+  "https://www.irishtimes.com/news/people-1.178254",
+  "https://jungle.world/print/pdf/node/34767",
+  "https://support.minerescue.org/conferences/2015_Hanover/1_01_maier.pdf",
+  "https://www.profil.at/oesterreich/grubenunglueck-lassing-1998-10214407",
+  "https://www.vienna.at/25-jahre-grubenunglueck-lassing-privates-gedenken-an-die-opfer/8187298"
+ ],
+ "check": [
+  "Days trapped: Tiroler Tageszeitung and ORF say nine days (July 17 to the evening of July 26); Wikipedia and the Irish Times say ten. Script uses nine.",
+  "Depth: 'a little over 60 m' (ORF, TT), 60 m (Irish Times). Script says 'two hundred feet' (60 m = 197 ft).",
+  "Why the ten went down: Wikipedia, ORF and the Irish Times call them a rescue party that went down after Hainzl; jungle.world says they were sent to secure other tunnels. Script says 'went down to help' / 'after him'.",
+  "Second inrush: about 70,000 cubic meters (Maier, mine rescue conference 2015); time about 10 p.m. (Wikipedia, TT, jungle.world).",
+  "Houses: ORF says a house sank into the crater; jungle.world says three houses were swept away; Wikipedia says two destroyed and 18 damaged. Script says 'a house slides into the crater'.",
+  "Quote 'Yes, it's me, Georg Hainzl' is translated from ORF's dialect quote 'Ja, i bin's, da Georg Hainzl'. The rescuer's question is paraphrased, not quoted.",
+  "'No food, no water', cigarettes, prayer and visions of his girlfriend bringing glasses of water are from the Irish Times (July 1998); lying on a table because the floor was wet and lights dimmed for his eyes are from the Irish Times citing APA.",
+  "Search for the ten: rescue ended August 17, 1998; recovery officially cancelled April 10, 2000 (TT).",
+  "Illegal mining confirmed publicly by economy minister Farnleitner on September 16, 1998 (TT); mine manager and the former chief mining inspector convicted on June 28, 2000 (TT, ORF). Script mentions only the manager."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A mud inrush cuts off Georg Hainzl 200 feet down, the phone goes dead, and a second collapse at 10 p.m. buries the ten men who went down to help.",
+   "titles": [
+    "10 Men Went Down to Save Him. None Came Back (Part 1)",
+    "Trapped 200 Feet Under a Village When the Phone Went Dead (Part 1)",
+    "The Lassing Mine Disaster: One Miner, Ten Rescuers (Part 1)"
+   ],
+   "description": "On July 17, 1998, at about 11:45 a.m., mud and water burst into a talc mine under the village of Lassing in Styria, Austria. Everyone got out except Georg Hainzl, a 24-year-old miner cut off in the mine's snack room about 60 meters (200 feet) underground. After one phone call, the line went dead. That afternoon nine miners and a geologist went down to help. Around 10 p.m. a second mud flow of about 70,000 cubic meters collapsed the mine and opened a crater in the village. Was anyone still alive down there?\n\nPart 1 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minedisaster",
+    "trappedunderground",
+    "minecollapse",
+    "lassing",
+    "austria",
+    "rescue",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Ten men went down to save him. None came back.",
+     "spoken": "Ten men went down to save him... None came back.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "July seventeenth, nineteen ninety-eight. Lassing, Austria.",
+     "spoken": "July seventeenth, nineteen ninety-eight. Lahssing, Austria.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "LASSING, AUSTRIA, 1998"
+     }
+    },
+    {
+     "text": "Georg Hainzl, twenty-four, works in a talc mine under a quiet village.",
+     "spoken": "Gay-org Hine-tsel, twenty-four, works in a talc mine, under a quiet village.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "Friday, July 17, 1998"
+     }
+    },
+    {
+     "text": "At eleven forty-five in the morning, mud and water burst into the tunnels.",
+     "spoken": "At eleven forty-five in the morning, mud and water, burst into the tunnels.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "11:45 a.m."
+     },
+     "tag": "MUD INRUSH"
+    },
+    {
+     "text": "Everyone else gets out. Georg is cut off, two hundred feet down, in the snack room.",
+     "spoken": "Everyone else gets out. Gay-org is cut off, two hundred feet down, in the snack room.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 0,
+      "unit": "HRS",
+      "sub": "about 60 m underground"
+     }
+    },
+    {
+     "text": "He gets through on the phone.",
+     "spoken": "He gets through, on the phone.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "radio",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then the line goes dead.",
+     "spoken": "Then... the line goes dead.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "tag": "NO CONTACT"
+    },
+    {
+     "text": "That afternoon, nine miners and a geologist head down after him.",
+     "spoken": "That afternoon, nine miners and a geologist, head down after him.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 4,
+      "unit": "HRS",
+      "sub": "afternoon, July 17"
+     }
+    },
+    {
+     "text": "Up top, the ground over the mine starts to sink.",
+     "spoken": "Up top, the ground over the mine, starts to sink.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Around ten p.m., a second wave hits. Seventy thousand cubic meters of mud.",
+     "spoken": "Around ten p.m., a second wave hits. Seventy thousand cubic meters, of mud.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "gauge",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 10,
+      "unit": "HRS",
+      "sub": "about 10 p.m."
+     }
+    },
+    {
+     "text": "The mine caves in on itself. A house slides into the crater.",
+     "spoken": "The mine caves in on itself. A house, slides into the crater.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "The ten men who went down to help are gone.",
+     "spoken": "The ten men who went down to help... are gone.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS TRAPPED",
+      "value": 10,
+      "unit": "HRS",
+      "sub": "10 men missing"
+     },
+     "tag": "10 MISSING"
+    },
+    {
+     "text": "And Georg is still down there, alone, in the dark.",
+     "spoken": "And Gay-org is still down there... alone, in the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Nobody knows if he's still breathing.",
+     "spoken": "Nobody knows... if he's still breathing.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Nine days of drilling and crowds; on day eight the air in his chamber tests unbreathable, but they keep drilling until the bit breaks through.",
+   "titles": [
+    "The Air Test Said He Was Dead. They Kept Drilling (Part 2)",
+    "Day 9, 200 Feet Down: The Drill Breaks Through (Part 2)",
+    "Thousands Came to Watch the Lassing Rescue (Part 2)"
+   ],
+   "description": "Georg Hainzl is buried about 200 feet under Lassing, Austria, and the ten men who went down to help him have vanished. The day after the collapse, a drill started boring toward the snack room where he was last heard from. About 700 people gathered at the site, then thousands of onlookers, while pumps drained the crater and nearby houses were evacuated. On day eight, air readings showed carbon dioxide too high to breathe. Rescuers kept drilling anyway. On the evening of day nine, the drill broke through. Who, or what, was waiting at the bottom?\n\nPart 2 of the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minedisaster",
+    "trappedunderground",
+    "minecollapse",
+    "lassing",
+    "austria",
+    "rescue",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "One miner buried two hundred feet down. Ten rescuers vanished.",
+     "spoken": "One miner, buried two hundred feet down. Ten rescuers, vanished.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "The next morning, a drill starts boring toward Georg's snack room.",
+     "spoken": "The next morning, a drill starts boring, toward Gay-org's snack room.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "JULY 18, 1998"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "Saturday, July 18"
+     }
+    },
+    {
+     "text": "Seven hundred people crowd the site. Soon, thousands of strangers come just to watch.",
+     "spoken": "Seven hundred people crowd the site. Soon, thousands of strangers, come just to watch.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "The crater above him is about a hundred and fifty meters wide.",
+     "spoken": "The crater above him, is about a hundred and fifty meters wide.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Pumps pull water out of the crater. Houses nearby are emptied.",
+     "spoken": "Pumps pull water out of the crater. Houses nearby, are emptied.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "rain",
+      "subject": "map",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 5,
+      "unit": "DAYS",
+      "sub": "houses within 300 m evacuated"
+     }
+    },
+    {
+     "text": "A German company brings in a drill rig built for the job.",
+     "spoken": "A German company brings in a drill rig, built for the job.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Days pass with no sign of him.",
+     "spoken": "Days pass... with no sign of him.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "On day eight, rescuers test the air inside his chamber.",
+     "spoken": "On day eight, rescuers test the air, inside his chamber.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 8,
+      "unit": "DAYS",
+      "sub": "Saturday, July 25"
+     }
+    },
+    {
+     "text": "The carbon dioxide is too high to breathe.",
+     "spoken": "The carbon dioxide... is too high to breathe.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "tag": "UNBREATHABLE AIR"
+    },
+    {
+     "text": "On paper, he has no chance.",
+     "spoken": "On paper... he has no chance.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "They keep drilling anyway.",
+     "spoken": "They keep drilling, anyway.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "July twenty-sixth. Day nine. Evening.",
+     "spoken": "July twenty-sixth. Day nine... Evening.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "medium",
+      "stamp": "JULY 26, 1998"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 9,
+      "unit": "DAYS",
+      "sub": "Sunday evening, July 26"
+     }
+    },
+    {
+     "text": "The drill punches through into a small room beside the snack room.",
+     "spoken": "The drill punches through, into a small room, beside the snack room.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 9,
+      "unit": "DAYS",
+      "sub": "about 60 m down"
+     }
+    },
+    {
+     "text": "A rescuer shouts down the hole, asking if anyone is there.",
+     "spoken": "A rescuer shouts down the hole... asking if anyone is there.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "And from two hundred feet below, something answers.",
+     "spoken": "And from two hundred feet below... something answers.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Hainzl answers, is hauled up alive in the dark with cold feet, and is not told the ten men who went down for him were never found.",
+   "titles": [
+    "Only He Came Back Up. The 10 Rescuers Were Never Found (Part 3)",
+    "9 Days in the Dark With No Food or Water (Part 3)",
+    "The Miracle of Lassing and the Price Paid for It (Part 3)"
+   ],
+   "description": "After nine days buried about 60 meters under Lassing, Austria, Georg Hainzl answered the rescuers' call and was pulled up a narrow drill shaft on July 26, 1998. He had spent the time in darkness on a table above a wet floor, with no food or water, and said he got through on prayer and cigarettes. He was taken to hospital in Graz in remarkably good health. The nine miners and the geologist buried in the second collapse were never recovered, and the search was cancelled in 2000. Illegal mining was confirmed, and the mine manager was convicted. Hainzl was the only survivor.\n\nPart 3 of the story. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "minedisaster",
+    "trappedunderground",
+    "minecollapse",
+    "lassing",
+    "austria",
+    "rescue",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Nine days buried. Air too foul to breathe. And a voice answers the drill.",
+     "spoken": "Nine days buried. Air too foul to breathe. And a voice, answers the drill.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 9,
+      "unit": "DAYS",
+      "sub": "Sunday evening, July 26"
+     }
+    },
+    {
+     "text": "\"Yes, it's me, Georg Hainzl.\"",
+     "spoken": "Yes... it's me. Gay-org Hine-tsel.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The man everyone had given up on is alive.",
+     "spoken": "The man everyone had given up on... is alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium"
+     },
+     "tag": "ALIVE"
+    },
+    {
+     "text": "He'd lain in total darkness on a table, because the floor was soaked.",
+     "spoken": "He'd lain in total darkness on a table... because the floor was soaked.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 9,
+      "unit": "DAYS",
+      "sub": "in total darkness"
+     }
+    },
+    {
+     "text": "No food. No water. Just cigarettes and prayer.",
+     "spoken": "No food. No water. Just cigarettes... and prayer.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He kept seeing his girlfriend, bringing him glasses of water.",
+     "spoken": "He kept seeing his girlfriend... bringing him glasses of water.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "About two hours later, they haul him up the narrow drill shaft.",
+     "spoken": "About two hours later, they haul him up, the narrow drill shaft.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 9,
+      "unit": "DAYS",
+      "sub": "about 60 m to the surface"
+     }
+    },
+    {
+     "text": "Up top, every light is dimmed to protect his eyes.",
+     "spoken": "Up top, every light is dimmed... to protect his eyes.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "His only complaint? Cold feet.",
+     "spoken": "His only complaint? ... Cold feet.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "But nobody tells him yet about the ten men who went down for him.",
+     "spoken": "But nobody tells him yet... about the ten men, who went down for him.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAYS TRAPPED",
+      "value": 10,
+      "unit": "DAYS",
+      "sub": "10 men still missing"
+     },
+     "tag": "10 STILL MISSING"
+    },
+    {
+     "text": "They are never found. In two thousand, the search is called off.",
+     "spoken": "They are never found. In two thousand... the search is called off.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "medium",
+      "stamp": "APRIL 2000"
+     }
+    },
+    {
+     "text": "Austria confirms illegal digging in the mine. The manager is convicted.",
+     "spoken": "Austria confirms illegal digging in the mine. The manager, is convicted.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "map",
+      "shot": "wide"
+     },
+     "tag": "ILLEGAL DIGGING"
+    },
+    {
+     "text": "Today, Georg lives quietly, far from cameras.",
+     "spoken": "Today, Gay-org lives quietly, far from cameras.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Ten men went down to bring one man home. Only he came back up.",
+     "spoken": "Ten men went down to bring one man home... Only he came back up.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "map",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}

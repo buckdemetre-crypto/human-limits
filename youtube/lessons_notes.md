@@ -59,3 +59,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: every first title leads with the day count ("17 Days Pinned by a 27-Pound Rock, 55 Feet Underground"), borrowed from the 16M-view "The Teen who Survived a Plane Crash AND 11 Days in the Amazon". Score by Part 1 views vs Dec 24, 25, 26.
 - Also: back to caving after last night's sub, new sub-type (a man pinned in a tight crawl); parts trimmed to 140/143/155 words because 153-156 ran 62-64 s; commas or "..." in every longer spoken line; only plain English names. Hook is the crowd ("Ten thousand people partied above a man trapped in a cave"); the glass-coffin twist is saved for Part 3.
 - Next night: check Part 3 run time at 155 words and whether rushed/words-off drop to zero; pick deep water, a wreck, or a different underground type (not another trapped caver).
+
+## 2026-12-28 (Lassing mine disaster, Georg Hainzl buried nine days while the ten men who went down after him vanished, 1998)
+- Experiment: Part 1's first title is the same sentence as its opening line ("10 Men Went Down to Save Him. None Came Back"), borrowed from the 6.6M-view "Five Divers Swam Into This Cave. None of Them Came Back" and our Perseus night. Score by Part 1 views vs Dec 25, 26, 27.
+- Also: mine collapse after last night's pinned caver (sub-type change), lone-survivor twist held for Part 3's last line; parts 140/141/147 words because 154 words ran 67 s; only Hainzl, Lassing and Georg spelled phonetically ("Hine-tsel", "Lahssing", "Gay-org").
+- Next night: check the phonetic German names didn't come out as words off, and Part 3 runs under 60 s at 147 words; pick a cave dive, deep water or a wreck next, not another mine.
