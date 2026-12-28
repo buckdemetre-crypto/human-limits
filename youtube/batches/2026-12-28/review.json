@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-28",
+ "story": "Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)",
+ "made": "2026-12-28T07:34:07+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 Men Went Down to Save Him. None Came Back'), borrowed from the 6.6M-view 'Five Divers Swam Into This Cave. None of Them Came Back' on the viral list and our own Perseus night ('61 Men Sank... Only One Came Up').",
+  "Mine collapse after last night's pinned caver (topic mix, new sub-type), with a lone-survivor twist: the rescuers die and the man they went for lives, held back until Part 3's last line.",
+  "Parts held at about 140 to 146 words, because Floyd Collins Part 3 ran 67 seconds at 154 words while 140 to 143 words landed at 57 to 58 seconds.",
+  "Every longer spoken line has a comma or '...', and the only hard names (Hainzl, Lassing, Georg) are spelled phonetically in spoken, since words-off came back 4 of the last 5 nights."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "10 Men Went Down to Save Him. None Came Back (Part 1)",
+   "words": 141,
+   "beats": 14,
+   "hook": "Ten men went down to save him.",
+   "last_line": "Nobody knows if he's still breathing.",
+   "hook_words": 7,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 4
+   },
+   "seconds": 57.5
+  },
+  {
+   "part": 2,
+   "title": "The Air Test Said He Was Dead. They Kept Drilling (Part 2)",
+   "words": 141,
+   "beats": 15,
+   "hook": "One miner buried two hundred feet down.",
+   "last_line": "And from two hundred feet below, something answers.",
+   "hook_words": 7,
+   "hud_beats": 5,
+   "tags": 1,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 5
+   },
+   "seconds": 58.7
+  },
+  {
+   "part": 3,
+   "title": "Only He Came Back Up. The 10 Rescuers Were Never Found (Part 3)",
+   "words": 147,
+   "beats": 15,
+   "hook": "Nine days buried.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 3,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 3,
+    "words_off": 3,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 59.9
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 3: 3 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening)."
+ ],
+ "good": []
+}

@@ -81,33 +81,38 @@
   {
    "t": 1798356357050,
    "text": "New batch: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798443265894,
+   "text": "New batch: Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-27T07:25:57Z",
+ "updatedAt": "2026-12-28T07:34:25Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 27): Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925).",
+  "Latest batch (Dec 28): Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 27",
-  "desc": "Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-27",
+  "status": "Dec 28",
+  "desc": "Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-28",
   "details": [
-   "Part 1: Floyd Collins goes into Sand Cave alone, a falling rock pins his leg 55 feet down, and a harness pull fails as the cave begins to thaw.",
-   "Part 2: A 117-pound reporter feeds Floyd and tries a jack on the rock, crowds and vendors arrive, and at 4 a.m. on February 4 the passage collapses.",
-   "Part 3: Miners dig a new 55-foot shaft while 10,000 people gather, break through on February 16 too late, and Floyd's body goes on to a strange afterlife.",
-   "Check: Rock weight: NPS says 27 pounds, Wikipedia 26.5 pounds. Script says twenty-seven.",
-   "Check: Depth: Wikipedia says about 55 feet below ground, NPS 60 feet. Script uses 55 (also the final shaft depth).",
-   "Check: Date he was reached: NPS, Wikipedia and Mental Floss say February 16, 1925 at about 1:30 p.m.; NPR says February 17. Script uses February 16.",
+   "Part 1: A mud inrush cuts off Georg Hainzl 200 feet down, the phone goes dead, and a second collapse at 10 p.m. buries the ten men who went down to help.",
+   "Part 2: Nine days of drilling and crowds; on day eight the air in his chamber tests unbreathable, but they keep drilling until the bit breaks through.",
+   "Part 3: Hainzl answers, is hauled up alive in the dark with cold feet, and is not told the ten men who went down for him were never found.",
+   "Check: Days trapped: Tiroler Tageszeitung and ORF say nine days (July 17 to the evening of July 26); Wikipedia and the Irish Times say ten. Script uses nine.",
+   "Check: Depth: 'a little over 60 m' (ORF, TT), 60 m (Irish Times). Script says 'two hundred feet' (60 m = 197 ft).",
+   "Check: Why the ten went down: Wikipedia, ORF and the Irish Times call them a rescue party that went down after Hainzl; jungle.world says they were sent to secure other tunnels. Script says 'went down to help' / 'after him'.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 2 never got a clean take (words off (0.40)): \"January thirtieth, nineteen twenty-five. Kentucky.\"",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.89)): \"Floyd Collins, thirty-seven, is hunting for a cave tourists \"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.71)): \"A narrow crawl, a hundred and fifty feet from daylight.\""
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.33)): \"July seventeenth, nineteen ninety-eight. Lassing, Austria.\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.67)): \"Georg Hainzl, twenty-four, works in a talc mine under a quie\"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.81)): \"At eleven forty-five in the morning, mud and water burst int\""
   ]
  },
  "story_log": [
+  "Dec 28: Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)",
   "Dec 27: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)",
   "Dec 26: AS-28 Priz, seven Russian sailors trapped 625 ft down off Kamchatka and cut free by a British robot (2005)",
   "Dec 25: Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla Cave, carried out over four days (1991)",
@@ -136,19 +141,19 @@
  ],
  "next": [
   {
-   "t": 1798425000000,
+   "t": 1798511400000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798428600000,
+   "t": 1798515000000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798432200000,
+   "t": 1798518600000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798438620000,
+   "t": 1798525020000,
    "text": "Next nightly batch"
   }
  ]

@@ -1,14 +1,14 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-28 05:45 UTC. Views last fetched: 2026-12-26T05:27+00:00.
+Updated 2026-12-28 07:34 UTC. Views last fetched: 2026-12-26T05:27+00:00.
 
 ## Last night's production check
 
-2026-12-27: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)
-- Part 2: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3 ran 67 seconds (aim for 55 to 60).
-- That night tried: Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine or injured caver.; Tonight's experiment: every first title leads with the day count ('17 Days...'), borrowed from the 16M-view 'The Teen who Survived a Plane Crash AND 11 Days in the Amazon' on the viral list.; Parts cut to about 140 to 155 words, because last night's 153 to 156-word parts ran 62 to 64 seconds on voice M.; Every beat over about eight words has a comma or '...' in spoken, since 'rushed' lines keep coming back (2 of the last 5 nights), and only plain English names (Collins, Homer, Skeets Miller, Ed Brenner) so words-off should drop.
+2026-12-28: Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)
+- Part 3: 3 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- Part 3: 2 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+- That night tried: Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 Men Went Down to Save Him. None Came Back'), borrowed from the 6.6M-view 'Five Divers Swam Into This Cave. None of Them Came Back' on the viral list and our own Perseus night ('61 Men Sank... Only One Came Up').; Mine collapse after last night's pinned caver (topic mix, new sub-type), with a lone-survivor twist: the rescuers die and the man they went for lives, held back until Part 3's last line.; Parts held at about 140 to 146 words, because Floyd Collins Part 3 ran 67 seconds at 154 words while 140 to 143 words landed at 57 to 58 seconds.; Every longer spoken line has a comma or '...', and the only hard names (Hainzl, Lassing, Georg) are spelled phonetically in spoken, since words-off came back 4 of the last 5 nights.
 
 ## How each night did on YouTube
 
@@ -16,6 +16,7 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2026-12-28 | Lassing mine disaster, Georg Hainzl buried nine days 200 ft  | – | – | – | Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 M |
 | 2026-12-27 | Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand  | – | – | – | Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine o |
 | 2026-12-26 | AS-28 Priz, seven Russian sailors trapped 625 ft down off Ka | – | – | – | Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Sho |
 | 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 3 (2d) | 3 (2d) | 3 (2d) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
@@ -25,7 +26,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (6d) | 53 (6d) | 40 (6d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
 | 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (7d) | 53 (7d) | 251 (7d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
 | 2026-12-19 | USS Squalus, the sunken sub that later torpedoed her rescuer | 439 (8d) | 695 (8d) | 310 (8d) | Back to a submarine story, because Pisces III and HMS Perseus are the channel's two most watched nights (about 1,000 views each).; Part 1 cu |
-| 2026-12-18 | Ada Blackjack, sole human survivor of the Wrangel Island exp | 1,014 (9d) | 107 (9d) | 759 (9d) | Rushed voice on 5 of 5 nights: beats kept to 1 or 2 short sentences, and every short reveal line has commas or '...' in spoken to slow it do |
 
 ## What worked and what didn't
 
@@ -58,6 +58,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-25 | First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline. | – | 87 | waiting |
 | 2026-12-26 | Every first title names the Kursk ("Five Years After Kursk, 7 Men Were Trapped 625 Feet Down"). | – | 87 | waiting |
 | 2026-12-27 | Every first title leads with the day count ('17 Days...') instead of a person pattern, a place name or a borrowed name l | – | 87 | waiting |
+| 2026-12-28 | Part 1's first title is the same sentence as its opening line, in the 'Ten men went down... None came back' pattern from | – | 87 | waiting |
 
 ## Going viral in this niche right now
 
@@ -84,7 +85,7 @@ Biggest long videos (good for story ideas and title patterns):
 
 ## Problems that keep coming back
 
-- Rushed voice: 2 of the last 5 nights
+- Rushed voice: 3 of the last 5 nights
 - Voice words off on lines without numbers: 4 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
