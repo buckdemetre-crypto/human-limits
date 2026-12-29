@@ -1,0 +1,766 @@
+{
+ "story": "Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017)",
+ "summary": "A cave diver's guide line breaks half a mile into a flooded maze; with air for only one, his partner swims for help while he waits in a dark air pocket for nearly 60 hours, sure nobody is coming.",
+ "date": "2026-12-29",
+ "pick_scores": [
+  {
+   "story": "Xisco Gràcia, 60 hours in an air pocket in Sa Piqueta cave, Mallorca (2017)",
+   "scores": [
+    5,
+    4,
+    5,
+    4,
+    5
+   ],
+   "total": 23
+  },
+  {
+   "story": "Alpazat cave, six British soldiers trapped eight days by floodwater in Mexico (2004)",
+   "scores": [
+    2,
+    4,
+    4,
+    3,
+    4
+   ],
+   "total": 17
+  },
+  {
+   "story": "John Jones, stuck head-down in Nutty Putty Cave, Utah (2009)",
+   "scores": [
+    5,
+    3,
+    4,
+    3,
+    2
+   ],
+   "total": 17
+  },
+  {
+   "story": "Sheck Exley's last dive into Zacatón, Mexico (1994)",
+   "scores": [
+    4,
+    3,
+    4,
+    2,
+    2
+   ],
+   "total": 15
+  }
+ ],
+ "lessons_applied": [
+  "Tonight's experiment: every first title leads with the hour count ('60 Hours...'), retesting the one change that has won so far (Dec 27's day-count titles, 116 views at a day against an 87 average).",
+  "Back to a cave dive after last night's mine collapse (topic mix, new sub-type), borrowing the trapped-cave-diver topic from the 12M-view 'This Cave Diver Almost Drowned In Cave' and the 6.7M-view 'Five Divers Swam Into This Cave' on the viral list, but with a survival arc like our best nights.",
+  "One hero, at most two names per part, a personal stake (his son and daughter) by beat 3 and the air-for-one clock by beat 2, per the gripping-story rules; parts held at about 145 to 150 words since 154 ran 67 s and 140 to 147 landed at 57 to 58 s.",
+  "Commas or '...' in every longer spoken line and phonetic Catalan names (Cheesko, Ghee-yem, Sah Pee-keh-tah), since rushed lines and words-off came back on 3 and 4 of the last 5 nights."
+ ],
+ "experiment": {
+  "change": "Every first title leads with the hour count ('60 Hours Alone in an Air Pocket Inside a Flooded Cave').",
+  "why": "Day-count titles (Dec 27, Floyd Collins) are the only experiment that scored better so far; a second win makes the time-count title the new normal. It was not tested last night, so this is not a back-to-back retest."
+ },
+ "sources": [
+  "https://www.scubadiving.com/cave-diver-rescued-after-60-hours-underground",
+  "https://divernet.com/scuba-diving/cave-diver-survives-being-trapped-underground-for-60-hours/",
+  "https://nzherald.co.nz/sport/i-was-buried-alive-diver-xisco-gracia-survives-60-hours-trapped-in-an-underwater-cave/QMDYGQHCWA76SVBLTOZJPXF5MQ",
+  "https://www.mallorcadiario.com/rescatan-con-vida-al-espeleologo-xisco-gracia-desaparecido-en-mallorca",
+  "https://www.periodicodeibiza.es/noticias/baleares/2017/04/17/261740/xisco-gracia-esta-vivo.html",
+  "https://www.periodicodeibiza.es/noticias/baleares/2017/04/18/261862/gracia-llegue-pensar-guillem-habia-conseguido-rescate-llegaria/relacionadas.html",
+  "https://culturacolectiva.com/noticias/buzo-sobrevivio-en-una-cueva-atrapado-subterranea-mallorca/"
+ ],
+ "check": [
+  "Age: 54 (mallorcadiario, NZ Herald, Cultura Colectiva) or 55 (Scuba Diving, Periódico de Ibiza). Script leaves his age out.",
+  "Distance from the exit: about 800 m (Periódico de Ibiza) or 2,952 ft / 900 m (Scuba Diving, Divernet). Script says 'half a mile'.",
+  "Chamber size: 80 x 20 m with 12 m of air (NZ Herald, Cultura Colectiva) versus 'about 330 by 130 feet' (Scuba Diving). Script leaves the size out; the Part 2 description uses 260 feet (80 m).",
+  "Hours: widely reported as 'about 60' or 'more than 60'; he went in about 3 p.m. Saturday and came out about 11 to 11:30 p.m. Monday (mallorcadiario, Scuba Diving), which is about 56 to 57 hours. Script says 'almost sixty' and the HUD ends at 57.",
+  "Why the line failed: broke (Scuba Diving), severed perhaps by fallen rocks (NZ Herald), came loose (Cultura Colectiva). Script says it was 'gone' and the tag says 'broken'.",
+  "Guillem chosen because he was smaller and used less air: Cultura Colectiva only.",
+  "Alarm: emergency call logged at 11:18 p.m. Saturday (mallorcadiario); that it came after Guillem got out is from Divernet and NZ Herald (his buddy exited and got help).",
+  "Drilling: crews drilled through Sunday night and Monday (Periódico de Ibiza, mallorcadiario) and failed to reach him (Scuba Diving).",
+  "Found around 5:30 p.m. (Periódico de Ibiza) or about 6 p.m. (Scuba Diving) Monday by friends from his own caving group (Bernat Clamor and John Freddy, Grup Nord de Mallorca); GEAS police divers then led him out.",
+  "Quote 'I bear no grudge against the cave' is Cultura Colectiva's Spanish quote, translated. 'CO2 up to 5%' is his own suspicion, reported by NZ Herald and Cultura Colectiva.",
+  "Returned to Sa Piqueta about a month later (Cultura Colectiva); other sources say only that he went back into the water."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "Half a mile into a flooded maze off Mallorca, the guide line is gone, the gas is low, and only one diver can swim out.",
+   "titles": [
+    "60 Hours Alone in an Air Pocket Inside a Flooded Cave (Part 1)",
+    "His Partner Swam Away and Left Him in the Dark. On Purpose (Part 1)",
+    "The Guide Line Was Gone, and There Was Air for Only One (Part 1)"
+   ],
+   "description": "On April 15, 2017, geology teacher and cave diver Xisco Gràcia swam into Sa Piqueta, a maze of flooded tunnels near Manacor on Mallorca, with his partner Guillem Mascaró. He had spent 24 years mapping the island's underwater caves. On the way back, the thin guide line that was their only way out was gone. After an hour searching in silt, they had gas for only one diver to leave. Guillem swam for help, and Xisco climbed into a dark air pocket to wait. Would anyone ever find him?\n\nPart 1 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "cavediving",
+    "caving",
+    "trapped",
+    "mallorca",
+    "underwatercave",
+    "rescue",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "His partner swam away, leaving him alone in a flooded cave.",
+     "spoken": "His partner swam away... leaving him alone, in a flooded cave.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "CAN SWIM OUT",
+      "value": 1,
+      "unit": "DIVERS",
+      "sub": "enough air for one diver"
+     }
+    },
+    {
+     "text": "There was only enough air left for one of them to get out.",
+     "spoken": "There was only enough air left, for one of them, to get out.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "CAN SWIM OUT",
+      "value": 1,
+      "unit": "DIVERS",
+      "sub": "two divers, one way out"
+     },
+     "tag": "AIR FOR ONE"
+    },
+    {
+     "text": "Xisco Gràcia taught geology on Mallorca, with a son and a daughter at home.",
+     "spoken": "Cheesko Grah-see-ah taught geology on My-yor-ka... with a son and a daughter, at home.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "For twenty-four years, he had mapped the island's flooded caves.",
+     "spoken": "For twenty-four years, he had mapped the island's flooded caves.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "map",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "April, two thousand seventeen. He and Guillem Mascaró swim into Sa Piqueta.",
+     "spoken": "April, two thousand seventeen. He and Ghee-yem Mahs-kah-roh, swim into Sah Pee-keh-tah.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "wide",
+      "stamp": "SA PIQUETA, MALLORCA, 2017"
+     },
+     "hud": {
+      "label": "CAN SWIM OUT",
+      "value": 2,
+      "unit": "DIVERS",
+      "sub": "3 p.m., Saturday"
+     }
+    },
+    {
+     "text": "It's a maze. The only way out is the thin line they laid going in.",
+     "spoken": "It's a maze. The only way out, is the thin line, they laid going in.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "CAN SWIM OUT",
+      "value": 2,
+      "unit": "DIVERS",
+      "sub": "following the guide line"
+     }
+    },
+    {
+     "text": "On the way back, they reach for the line.",
+     "spoken": "On the way back, they reach for the line.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "It's gone.",
+     "spoken": "It's... gone.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "tag": "GUIDE LINE BROKEN"
+    },
+    {
+     "text": "For an hour they search, stirring up silt until the water looks like cocoa.",
+     "spoken": "For an hour, they search... stirring up silt, until the water looks like cocoa.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "CAN SWIM OUT",
+      "value": 2,
+      "unit": "DIVERS",
+      "sub": "one hour searching"
+     }
+    },
+    {
+     "text": "Their tanks are running low.",
+     "spoken": "Their tanks... are running low.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "tag": "GAS RUNNING OUT"
+    },
+    {
+     "text": "Xisco remembers a pocket of air nearby, above the water.",
+     "spoken": "Cheesko remembers a pocket of air nearby... above the water.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Guillem is smaller and uses less air. He takes the gas and swims for help.",
+     "spoken": "Ghee-yem is smaller, and uses less air. He takes the gas... and swims for help.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "CAN SWIM OUT",
+      "value": 1,
+      "unit": "DIVERS",
+      "sub": "Guillem takes the gas"
+     }
+    },
+    {
+     "text": "Xisco climbs onto a rock, alone in the dark.",
+     "spoken": "Cheesko climbs onto a rock... alone, in the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "If Guillem doesn't make it, nobody will ever know where he is.",
+     "spoken": "If Ghee-yem doesn't make it... nobody will ever know, where he is.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "Alone in the dark as the air turns bad, he hears nothing while silt blocks the divers and the drill fails, and he decides his partner must be dead.",
+   "titles": [
+    "60 Hours in the Dark: The Rescuers Couldn't Reach Him (Part 2)",
+    "Alone in an Air Pocket, He Started Seeing Lights (Part 2)",
+    "The Drill Never Broke Through to the Trapped Diver (Part 2)"
+   ],
+   "description": "Xisco Gràcia is alone in a sealed chamber about 260 feet long, half a mile inside Sa Piqueta cave. To save his failing light he sits in total darkness, switching it on only to drink from the lake. He believes the carbon dioxide in the air rose to about 5 percent, over a hundred times normal, and it gives him headaches and visions. Outside, his partner made it out and more than 60 people join the rescue, but silt turns the divers back and a drill fails to reach him. Inside, he starts to believe nobody is coming.\n\nPart 2 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "cavediving",
+    "caving",
+    "trapped",
+    "airpocket",
+    "mallorca",
+    "caverescue",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Alone in a bubble of air, half a mile inside a flooded cave.",
+     "spoken": "Alone in a bubble of air... half a mile inside, a flooded cave.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Xisco's dive light is running low. So he turns it off.",
+     "spoken": "Cheesko's dive light is running low. So... he turns it off.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He switches it on only to drink from the lake, and to pee.",
+     "spoken": "He switches it on, only to drink from the lake... and to pee.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "The chamber is sealed in rock. The air is going bad.",
+     "spoken": "The chamber is sealed in rock. The air... is going bad.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "He believes carbon dioxide climbs to about five percent, over a hundred times normal.",
+     "spoken": "He believes carbon dioxide climbs, to about five percent... over a hundred times normal.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "tag": "CO2 UP TO 5%"
+    },
+    {
+     "text": "His head pounds. He can't sleep. He thinks about his kids.",
+     "spoken": "His head pounds. He can't sleep. He thinks, about his kids.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Guillem made it out. At eleven that night, the alarm goes up.",
+     "spoken": "Ghee-yem made it out. At eleven that night, the alarm goes up.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 8,
+      "unit": "HRS",
+      "sub": "alert at 11:18 p.m. Saturday"
+     }
+    },
+    {
+     "text": "But Xisco can't know that.",
+     "spoken": "But Cheesko... can't know that.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "On Sunday, rescue divers go in. The silt turns them back.",
+     "spoken": "On Sunday, rescue divers go in. The silt... turns them back.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 24,
+      "unit": "HRS",
+      "sub": "Sunday"
+     },
+     "tag": "ZERO VISIBILITY"
+    },
+    {
+     "text": "So crews drill down through the rock, to bring him air and food.",
+     "spoken": "So crews drill down, through the rock... to bring him air and food.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 36,
+      "unit": "HRS",
+      "sub": "drilling through Sunday night"
+     }
+    },
+    {
+     "text": "The drill never breaks through.",
+     "spoken": "The drill... never breaks through.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 40,
+      "unit": "HRS",
+      "sub": "Monday morning"
+     }
+    },
+    {
+     "text": "In the dark, Xisco sees lights under the water. Bubbles. A diver, coming.",
+     "spoken": "In the dark, Cheesko sees lights, under the water. Bubbles... A diver, coming.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Then nothing. The lights were never there.",
+     "spoken": "Then... nothing. The lights, were never there.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "And he starts to believe Guillem never made it out.",
+     "spoken": "And he starts to believe... Ghee-yem never made it out.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "tag": "NOBODY IS COMING"
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "A helmet breaks the surface, friends bring food, and nearly sixty hours after he went in he swims out on his own, then goes back a month later.",
+   "titles": [
+    "After 60 Hours in an Air Pocket, a Helmet Broke the Surface (Part 3)",
+    "He Thought It Was Another Hallucination. It Wasn't (Part 3)",
+    "He Swam Out After 60 Hours, Then Went Back In (Part 3)"
+   ],
+   "description": "After two days alone in the dark, Xisco Gràcia saw another light under the water and was sure it was a hallucination. This time it was real: friends from his own caving group had reached the chamber once the silt settled, about 5:30 p.m. Monday, April 17, 2017. They gave him food and drink, then police divers led him out. Near midnight he swam out of Sa Piqueta on his own, almost 60 hours after going in, and found that his partner Guillem had made it out too. After one night in hospital on oxygen, he went home, and about a month later he dove back into the same cave.\n\nPart 3 of 3. Follow Human Limits for more true survival stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "cavediving",
+    "caving",
+    "rescue",
+    "survivalstory",
+    "mallorca",
+    "airpocket",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Two days in the dark, and he thinks nobody is coming.",
+     "spoken": "Two days in the dark... and he thinks, nobody is coming.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 48,
+      "unit": "HRS",
+      "sub": "Monday afternoon"
+     }
+    },
+    {
+     "text": "Monday evening, Xisco sees a light under the water again.",
+     "spoken": "Monday evening, Cheesko sees a light, under the water... again.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 50,
+      "unit": "HRS",
+      "sub": "about 5:30 p.m. Monday"
+     }
+    },
+    {
+     "text": "He's sure it's another trick of his mind.",
+     "spoken": "He's sure, it's another trick of his mind.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Then a helmet breaks the surface.",
+     "spoken": "Then... a helmet breaks the surface.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "It's a friend, a cave diver from his own club. The silt had finally settled.",
+     "spoken": "It's a friend... a cave diver, from his own club. The silt, had finally settled.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 50,
+      "unit": "HRS",
+      "sub": "found, half a mile from the exit"
+     },
+     "tag": "FOUND ALIVE"
+    },
+    {
+     "text": "They give him food and drink, and stay with him for half an hour.",
+     "spoken": "They give him food and drink, and stay with him, for half an hour.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Then they swim back for gear. Every trip to him takes over an hour.",
+     "spoken": "Then they swim back for gear. Every trip to him, takes over an hour.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 53,
+      "unit": "HRS",
+      "sub": "bringing in tanks"
+     }
+    },
+    {
+     "text": "Near midnight, police divers lead him through the flooded tunnels.",
+     "spoken": "Near midnight, police divers lead him, through the flooded tunnels.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Xisco swims out of Sa Piqueta on his own, almost sixty hours after he went in.",
+     "spoken": "Cheesko swims out of Sah Pee-keh-tah, on his own... almost sixty hours, after he went in.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 57,
+      "unit": "HRS",
+      "sub": "out near midnight Monday"
+     },
+     "tag": "SWAM OUT HIMSELF"
+    },
+    {
+     "text": "Then he sees Guillem. His partner made it out after all.",
+     "spoken": "Then he sees Ghee-yem. His partner, made it out after all.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "One night in hospital, on oxygen. The next morning, he goes home.",
+     "spoken": "One night in hospital, on oxygen. The next morning... he goes home.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "HOURS UNDERGROUND",
+      "value": 57,
+      "unit": "HRS",
+      "sub": "released the next morning"
+     }
+    },
+    {
+     "text": "About a month later, he dives back into Sa Piqueta.",
+     "spoken": "About a month later... he dives back into Sah Pee-keh-tah.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "\"I bear no grudge against the cave,\" he said.",
+     "spoken": "I bear no grudge, against the cave... he said.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "map",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
