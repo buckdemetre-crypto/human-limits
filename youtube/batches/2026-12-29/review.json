@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-29",
+ "story": "Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017)",
+ "made": "2026-12-29T07:56:00+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Tonight's experiment: every first title leads with the hour count ('60 Hours...'), retesting the one change that has won so far (Dec 27's day-count titles, 116 views at a day against an 87 average).",
+  "Back to a cave dive after last night's mine collapse (topic mix, new sub-type), borrowing the trapped-cave-diver topic from the 12M-view 'This Cave Diver Almost Drowned In Cave' and the 6.7M-view 'Five Divers Swam Into This Cave' on the viral list, but with a survival arc like our best nights.",
+  "One hero, at most two names per part, a personal stake (his son and daughter) by beat 3 and the air-for-one clock by beat 2, per the gripping-story rules; parts held at about 145 to 150 words since 154 ran 67 s and 140 to 147 landed at 57 to 58 s.",
+  "Commas or '...' in every longer spoken line and phonetic Catalan names (Cheesko, Ghee-yem, Sah Pee-keh-tah), since rushed lines and words-off came back on 3 and 4 of the last 5 nights."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "60 Hours Alone in an Air Pocket Inside a Flooded Cave (Part 1)",
+   "words": 152,
+   "beats": 14,
+   "hook": "His partner swam away, leaving him alone in a flooded cave.",
+   "last_line": "If Guillem doesn't make it, nobody will ever know where he is.",
+   "hook_words": 11,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 8,
+    "rushed": 2,
+    "words_off": 6,
+    "words_off_with_numbers": 2
+   },
+   "seconds": 58.4
+  },
+  {
+   "part": 2,
+   "title": "60 Hours in the Dark: The Rescuers Couldn't Reach Him (Part 2)",
+   "words": 149,
+   "beats": 14,
+   "hook": "Alone in a bubble of air, half a mile inside a flooded cave.",
+   "last_line": "And he starts to believe Guillem never made it out.",
+   "hook_words": 13,
+   "hud_beats": 4,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 1,
+    "words_off": 4,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 58.9
+  },
+  {
+   "part": 3,
+   "title": "After 60 Hours in an Air Pocket, a Helmet Broke the Surface (Part 3)",
+   "words": 149,
+   "beats": 14,
+   "hook": "Two days in the dark, and he thinks nobody is coming.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 11,
+   "hud_beats": 6,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 2,
+    "words_off": 4,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 55.7
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 1: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3: 2 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening)."
+ ],
+ "good": []
+}
