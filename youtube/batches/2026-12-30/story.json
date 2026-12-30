@@ -1,0 +1,798 @@
+{
+ "story": "Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)",
+ "summary": "After an underground earthquake seals eight men deep in Springhill's No. 2 mine with no water, a hymn-singing father of twelve keeps them going for eight and a half days, then faces a different wall above ground.",
+ "date": "2026-12-30",
+ "pick_scores": [
+  {
+   "story": "Maurice Ruddick, the Singing Miner, Springhill bump (1958)",
+   "scores": [
+    5,
+    5,
+    4,
+    4,
+    5
+   ],
+   "total": 23
+  },
+  {
+   "story": "Sheppton mine, David Fellin and Henry Throne, 14 days 300 ft down and the visions (1963)",
+   "scores": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "total": 20
+  },
+  {
+   "story": "Wangjialing mine flood, 115 miners pulled out after 8 days (2010)",
+   "scores": [
+    2,
+    3,
+    4,
+    3,
+    4
+   ],
+   "total": 16
+  },
+  {
+   "story": "John Jones, Nutty Putty Cave (2009), on the viral list but no survival arc",
+   "scores": [
+    5,
+    3,
+    4,
+    2,
+    1
+   ],
+   "total": 15
+  }
+ ],
+ "lessons_applied": [
+  "Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.",
+  "Mine collapse after last night's cave dive (topic mix, new sub-type), with one hero and a lone-group survival arc like Ada Blackjack and Perseus, avoiding the big roll-call casts that made Beaconsfield and Sago our weakest nights.",
+  "Commas or '...' in every longer spoken line and plain English names only (no phonetic spellings needed), since rushed lines and words-off came back on 4 of the last 5 nights; parts held at about 145 to 150 words."
+ ],
+ "experiment": {
+  "change": "Every first title leads with the hero's odd trait ('Buried Alive With No Water, He Kept Singing') instead of a number.",
+  "why": "Day-count titles won once (Dec 27) and hour-count titles were tested last night, so retesting a time count two nights running is not allowed; the ironic-hero hook is what our best nights (Perseus' stoker, Ada Blackjack) had in common, so tonight scores it in the title."
+ },
+ "sources": [
+  "https://thecanadianencyclopedia.ca/en/article/maurice-ruddick",
+  "https://en.wikipedia.org/wiki/Maurice_Ruddick",
+  "https://museumofindustry.novascotia.ca/nova-scotia-industry/nova-scotia-coal-mining-tragedies/cumberland-county-coal-mines/no-2-mine-bump",
+  "https://www.canadianminingjournal.com/featured-article/the-springhill-bump/",
+  "https://cumberlandcounty.ns.ca/african-heritage-month-ruddicks-music-and-leadership-saved-the-lives-of-his-fellow-miners.html",
+  "https://www.cbc.ca/lite/story/1.4816384",
+  "https://historicacanada.ca/productions/minutes/maurice-ruddick"
+ ],
+ "check": [
+  "Group size: Wikipedia says Ruddick and six others (seven); the Canadian Mining Journal counts Percy Rector as an eighth man in the same pocket. The script says eight sealed in, seven came out.",
+  "Depth: sources give 4,000 ft vertical, the 13,000-ft level on the slope, 3 km, and 'over 4 km'. The script only says 'more than two miles down a sloping tunnel' (the 13,000-ft level is about 2.5 miles).",
+  "Time trapped: 'nine days' (Wikipedia, Canadian Encyclopedia) vs 'eight and a half days' (Cumberland County, CBC). The script uses eight and a half.",
+  "Georgia trip: Canadian Encyclopedia says colleagues refused to go without him; Wikipedia says Ruddick agreed so the others could go. The script says 'some of the miners' and that he said yes for their sake.",
+  "Citizen of the Year: a Toronto Telegram reader poll (51% of 21 nominees, February 1959). Script says 'newspaper readers'.",
+  "Men underground: 174 (Canadian Encyclopedia) vs 175 (CBC)."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "An underground earthquake seals a hymn-singing father of twelve and seven other men two miles down, one of them pinned, and the water runs out.",
+   "titles": [
+    "Buried Alive With No Water, He Kept Singing (Part 1)",
+    "The Miner Who Sang Two Miles Underground (Part 1)",
+    "75 Men Died in This Mine. He Started Singing (Part 1)"
+   ],
+   "description": "On the evening of October 23, 1958, an underground earthquake miners call a bump tore through No. 2 mine in Springhill, Nova Scotia, one of the deepest coal mines in the world. 174 men were underground, and 75 died. Maurice Ruddick, a father of twelve who sang hymns on the job, was sealed in a pocket of rock with seven other men, more than two miles down the slope. One of them, Percy Rector, was pinned by his arm. They lived on what was left in the dead men's lunch cans. Then the water ran out. How long could they last?\n\nPart 1 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mining",
+    "minedisaster",
+    "trapped",
+    "springhill",
+    "novascotia",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Buried alive with no water, one miner kept on singing.",
+     "spoken": "Buried alive, with no water... one miner, kept on singing.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Maurice Ruddick sang on the job. Hymns, mostly, to keep the shift going.",
+     "spoken": "Maurice Ruddick sang on the job. Hymns, mostly... to keep the shift going.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Back home in Springhill, Nova Scotia, he had a wife and twelve children.",
+     "spoken": "Back home in Springhill, Nova Scotia... he had a wife, and twelve children.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide",
+      "stamp": "SPRINGHILL, NOVA SCOTIA"
+     }
+    },
+    {
+     "text": "One October evening in nineteen fifty-eight, he's more than two miles down a sloping tunnel.",
+     "spoken": "One October evening, in nineteen fifty-eight... he's more than two miles, down a sloping tunnel.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide",
+      "stamp": "NO. 2 MINE, 1958"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "Oct 23, 1958, evening"
+     }
+    },
+    {
+     "text": "Then the rock moves.",
+     "spoken": "Then... the rock moves.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "tag": "THE BUMP"
+    },
+    {
+     "text": "The floor and the roof slam together. Miners call it a bump, an underground earthquake.",
+     "spoken": "The floor and the roof, slam together. Miners call it a bump... an underground earthquake.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "174 men underground"
+     }
+    },
+    {
+     "text": "Seventy-five men die. Ruddick and seven others are sealed in a pocket of rock.",
+     "spoken": "Seventy-five men die. Ruddick, and seven others, are sealed in a pocket of rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "8 men sealed in"
+     }
+    },
+    {
+     "text": "Percy Rector's arm is pinned under the timbers. They can't free it.",
+     "spoken": "Percy Rector's arm, is pinned under the timbers. They can't free it.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "tag": "ONE MAN PINNED"
+    },
+    {
+     "text": "There's no way out, and nobody up top knows they're alive.",
+     "spoken": "There's no way out... and nobody up top, knows they're alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "So they share what the dead left behind.",
+     "spoken": "So... they share what the dead left behind.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Sandwich scraps. Water from the dead men's lunch cans and flasks.",
+     "spoken": "Sandwich scraps. Water, from the dead men's lunch cans... and flasks.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "living on lunch cans"
+     }
+    },
+    {
+     "text": "In the dark, Ruddick starts to sing.",
+     "spoken": "In the dark... Ruddick starts to sing.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 2,
+      "unit": "DAYS",
+      "sub": "still no rescue"
+     }
+    },
+    {
+     "text": "His throat is so dry his voice cracks.",
+     "spoken": "His throat is so dry, his voice cracks.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 2,
+      "unit": "DAYS",
+      "sub": "eight men, one pocket"
+     }
+    },
+    {
+     "text": "Then the water runs out.",
+     "spoken": "Then... the water runs out.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "tag": "NO WATER LEFT"
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "With no water, a pinned man they dare not cut free, and hymns in the dark, the men wait as the days pass and Rector dies.",
+   "titles": [
+    "He Kept Singing in the Dark Beside a Dying Man (Part 2)",
+    "No Water, a Saw, and a Man Pinned Under the Timbers (Part 2)",
+    "8 Days Buried. Then the Rescuers Heard Scratching (Part 2)"
+   ],
+   "description": "Eight men were sealed in rock deep in Springhill's No. 2 mine, with no water left. Percy Rector's arm was pinned under the timbers, and the men had a saw but feared cutting him free would kill him. Maurice Ruddick stayed by his side and led the others in hymns while some chewed bark from the timbers. On the fifth day, Rector died. Days passed with no rescue. Then, on the other side of the rock, rescuers heard a scratching sound. Would they find the men in time?\n\nPart 2 of 3. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mining",
+    "minedisaster",
+    "trapped",
+    "springhill",
+    "novascotia",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Eight men sealed in rock, with no water. And one of them is pinned.",
+     "spoken": "Eight men, sealed in rock, with no water. And one of them... is pinned.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "no water left"
+     }
+    },
+    {
+     "text": "Percy Rector's arm is still trapped under the timbers.",
+     "spoken": "Percy Rector's arm, is still trapped under the timbers.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "They have a saw. But they're afraid cutting him free would kill him.",
+     "spoken": "They have a saw. But they're afraid... cutting him free, would kill him.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "a saw, and no doctor"
+     }
+    },
+    {
+     "text": "So they give him a few aspirins, and Ruddick stays by his side.",
+     "spoken": "So they give him a few aspirins... and Ruddick stays by his side.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "two_figures",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "nursing a pinned man"
+     }
+    },
+    {
+     "text": "Some men chew bark off the mine timbers. Others drink their own urine.",
+     "spoken": "Some men chew bark, off the mine timbers. Others, drink their own urine.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "tag": "NO FOOD, NO WATER"
+    },
+    {
+     "text": "Ruddick leads them in hymns, like The Old Rugged Cross.",
+     "spoken": "Ruddick leads them in hymns... like, The Old Rugged Cross.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "When doubt creeps in, the men shout at each other in the dark.",
+     "spoken": "When doubt creeps in... the men shout at each other, in the dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Ruddick later said he cried in the dark, quietly, so nobody heard.",
+     "spoken": "Ruddick later said, he cried in the dark... quietly, so nobody heard.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "On the fifth day, Percy Rector dies beside them.",
+     "spoken": "On the fifth day... Percy Rector dies beside them.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 5,
+      "unit": "DAYS",
+      "sub": "Percy Rector dies"
+     }
+    },
+    {
+     "text": "Now seven men lie in the dark, next to his body.",
+     "spoken": "Now, seven men lie in the dark... next to his body.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "wide"
+     },
+     "tag": "SEVEN LEFT"
+    },
+    {
+     "text": "They sleep on bare rock, breathing the smell of the dead.",
+     "spoken": "They sleep on bare rock... breathing the smell of the dead.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 6,
+      "unit": "DAYS",
+      "sub": "seven still alive"
+     }
+    },
+    {
+     "text": "Day after day, nobody comes.",
+     "spoken": "Day after day... nobody comes.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "calendar",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 7,
+      "unit": "DAYS",
+      "sub": "no sign of rescue"
+     }
+    },
+    {
+     "text": "Then, on the other side of the rock, rescuers hear scratching.",
+     "spoken": "Then, on the other side of the rock... rescuers hear scratching.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 8,
+      "unit": "DAYS",
+      "sub": "eight days buried"
+     }
+    },
+    {
+     "text": "They think it's rats.",
+     "spoken": "They think... it's rats.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "The 'rats' are a miner digging; seven come out alive, and the singer is told to stay apart on a holiday meant to honour him.",
+   "titles": [
+    "The Singing Miner Survived. Then a Governor Told Him to Stay Apart (Part 3)",
+    "His First Words After 8 Days Buried Alive (Part 3)",
+    "They Saved the Singing Miner, Then Segregated Him (Part 3)"
+   ],
+   "description": "After eight days buried in Springhill's No. 2 mine, the scratching rescuers heard turned out to be miner Barney Martin digging at the rock. About an hour later they reached the seven survivors, including Maurice Ruddick, after eight and a half days in the dark. Ruddick asked for a glass of water and offered a song. When Georgia's governor invited the survivors on a holiday, he ordered Ruddick kept apart in a trailer because he was Black. Ruddick went anyway, for the others' sake. Canadian newspaper readers then voted him Citizen of the Year. He died in Springhill in 1988.\n\nPart 3 of 3. Follow Human Limits for more true survival stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "mining",
+    "minedisaster",
+    "trapped",
+    "springhill",
+    "novascotia",
+    "history",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Seven men, eight days buried. Rescuers think they're rats.",
+     "spoken": "Seven men, eight days buried. Rescuers think... they're rats.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 8,
+      "unit": "DAYS",
+      "sub": "rescuers hear scratching"
+     }
+    },
+    {
+     "text": "But it isn't rats. It's a trapped miner, Barney Martin, digging at the rock.",
+     "spoken": "But it isn't rats. It's a trapped miner, Barney Martin... digging at the rock.",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 8,
+      "unit": "DAYS",
+      "sub": "the scratching is a man"
+     }
+    },
+    {
+     "text": "The rescuers dig toward him for another hour.",
+     "spoken": "The rescuers dig toward him, for another hour.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 8,
+      "unit": "DAYS",
+      "sub": "one more hour of digging"
+     }
+    },
+    {
+     "text": "Just beyond him, they find the others. Maurice Ruddick is alive.",
+     "spoken": "Just beyond him, they find the others. Maurice Ruddick... is alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 8.5,
+      "unit": "DAYS",
+      "sub": "seven found alive"
+     }
+    },
+    {
+     "text": "After eight and a half days, they're brought up.",
+     "spoken": "After eight and a half days... they're brought up.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 8.5,
+      "unit": "DAYS",
+      "sub": "seven men brought out"
+     },
+     "tag": "SEVEN ALIVE"
+    },
+    {
+     "text": "Ruddick's first words to his rescuers?",
+     "spoken": "Ruddick's first words, to his rescuers?",
+     "reveal": true,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "\"Give me a glass of water and I'll sing you a song.\"",
+     "spoken": "Give me a glass of water... and I'll sing you a song.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Georgia's governor invites the survivors on a free holiday.",
+     "spoken": "Georgia's governor, invites the survivors on a free holiday.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "JEKYLL ISLAND, GEORGIA"
+     }
+    },
+    {
+     "text": "Then he learns one of the miners is Black.",
+     "spoken": "Then he learns... one of the miners is Black.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Ruddick, he says, must stay apart. A trailer. A separate beach.",
+     "spoken": "Ruddick, he says, must stay apart. A trailer. A separate beach.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "tag": "SEGREGATED"
+    },
+    {
+     "text": "Some of the miners say they won't go without him.",
+     "spoken": "Some of the miners say... they won't go without him.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "So Ruddick says yes, for their sake, and takes his family south.",
+     "spoken": "So Ruddick says yes, for their sake... and takes his family south.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "He hoped it might open some people's eyes.",
+     "spoken": "He hoped, it might open some people's eyes.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "That winter, newspaper readers voted him Canada's Citizen of the Year.",
+     "spoken": "That winter, newspaper readers voted him... Canada's Citizen of the Year.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close"
+     },
+     "tag": "CITIZEN OF THE YEAR"
+    },
+    {
+     "text": "The man who sang in the dark was finally heard.",
+     "spoken": "The man who sang in the dark... was finally heard.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "dusk",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "mine",
+      "time": "night",
+      "weather": "dust",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  }
+ ]
+}
