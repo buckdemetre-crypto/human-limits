@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-30",
+ "story": "Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)",
+ "made": "2026-12-30T07:45:15+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.",
+  "Mine collapse after last night's cave dive (topic mix, new sub-type), with one hero and a lone-group survival arc like Ada Blackjack and Perseus, avoiding the big roll-call casts that made Beaconsfield and Sago our weakest nights.",
+  "Commas or '...' in every longer spoken line and plain English names only (no phonetic spellings needed), since rushed lines and words-off came back on 4 of the last 5 nights; parts held at about 145 to 150 words."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "Buried Alive With No Water, He Kept Singing (Part 1)",
+   "words": 146,
+   "beats": 14,
+   "hook": "Buried alive with no water, one miner kept on singing.",
+   "last_line": "Then the water runs out.",
+   "hook_words": 10,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 3,
+    "rushed": 0,
+    "words_off": 3,
+    "words_off_with_numbers": 2
+   },
+   "seconds": 59.5
+  },
+  {
+   "part": 2,
+   "title": "He Kept Singing in the Dark Beside a Dying Man (Part 2)",
+   "words": 148,
+   "beats": 14,
+   "hook": "Eight men sealed in rock, with no water.",
+   "last_line": "They think it's rats.",
+   "hook_words": 8,
+   "hud_beats": 7,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 1,
+    "words_off": 3,
+    "words_off_with_numbers": 0
+   },
+   "seconds": 55.7
+  },
+  {
+   "part": 3,
+   "title": "The Singing Miner Survived. Then a Governor Told Him to Stay Apart (Part 3)",
+   "words": 152,
+   "beats": 16,
+   "hook": "Seven men, eight days buried.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 5,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 6,
+    "rushed": 5,
+    "words_off": 1,
+    "words_off_with_numbers": 0
+   },
+   "seconds": 58.2
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3: 5 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}

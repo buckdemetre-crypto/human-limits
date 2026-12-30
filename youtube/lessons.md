@@ -1,18 +1,15 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-30 05:40 UTC. Views last fetched: 2026-12-29T07:56+00:00.
+Updated 2026-12-30 07:45 UTC. Views last fetched: 2026-12-29T07:56+00:00.
 
 ## Last night's production check
 
-2026-12-29: Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017)
-- Part 1: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 1: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
+2026-12-30: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)
 - Part 2: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
 - Part 2: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 3: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- That night tried: Tonight's experiment: every first title leads with the hour count ('60 Hours...'), retesting the one change that has won so far (Dec 27's day-count titles, 116 views at a day against an 87 average).; Back to a cave dive after last night's mine collapse (topic mix, new sub-type), borrowing the trapped-cave-diver topic from the 12M-view 'This Cave Diver Almost Drowned In Cave' and the 6.7M-view 'Five Divers Swam Into This Cave' on the viral list, but with a survival arc like our best nights.; One hero, at most two names per part, a personal stake (his son and daughter) by beat 3 and the air-for-one clock by beat 2, per the gripping-story rules; parts held at about 145 to 150 words since 154 ran 67 s and 140 to 147 landed at 57 to 58 s.; Commas or '...' in every longer spoken line and phonetic Catalan names (Cheesko, Ghee-yem, Sah Pee-keh-tah), since rushed lines and words-off came back on 3 and 4 of the last 5 nights.
+- Part 3: 5 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- That night tried: Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.; Mine collapse after last night's cave dive (topic mix, new sub-type), with one hero and a lone-group survival arc like Ada Blackjack and Perseus, avoiding the big roll-call casts that made Beaconsfield and Sago our weakest nights.; Commas or '...' in every longer spoken line and plain English names only (no phonetic spellings needed), since rushed lines and words-off came back on 4 of the last 5 nights; parts held at about 145 to 150 words.
 
 ## How each night did on YouTube
 
@@ -20,8 +17,9 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2026-12-30 | Maurice Ruddick, the Singing Miner, trapped eight and a half | – | – | – | Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.; Mine collapse aft |
 | 2026-12-29 | Xisco Gràcia, 60 hours alone in an air pocket inside Mallorc | – | – | – | Tonight's experiment: every first title leads with the hour count ('60 Hours...'), retesting the one change that has won so far (Dec 27's da |
-| 2026-12-28 | Lassing mine disaster, Georg Hainzl buried nine days 200 ft  | 17 (27h) | 1 (26h) | 0 (25h) | Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 M |
+| 2026-12-28 | Lassing mine disaster, Georg Hainzl buried nine days 200 ft  | 17 (29h) | 1 (28h) | 0 (27h) | Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 M |
 | 2026-12-27 | Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand  | 120 (2d) | 40 (2d) | 57 (2d) | Back to a caving story after last night's sunken sub (topic mix), and a new sub-type: a man pinned in a tight crawl, not a cave dive, mine o |
 | 2026-12-26 | AS-28 Priz, seven Russian sailors trapped 625 ft down off Ka | 28 (3d) | 2 (3d) | 8 (3d) | Back to a sunken-sub story on a non-cave night, because Pisces III and HMS Perseus are still the channel's most watched nights and Kursk Sho |
 | 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 90 (4d) | 15 (4d) | 19 (4d) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
@@ -29,7 +27,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (6d) | 25 (6d) | 13 (6d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (7d) | 2 (7d) | 18 (7d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
 | 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (8d) | 53 (8d) | 40 (8d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
-| 2026-12-20 | Chris Lemons, thirty minutes on the North Sea floor without  | 127 (9d) | 53 (9d) | 251 (9d) | Back to deep water and a lone person cut off from the surface, because Pisces III and HMS Perseus are the two most watched nights.; Part 1 o |
 
 ## What worked and what didn't
 
@@ -53,7 +50,6 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 
 | Night | Change tested | Part 1 at ~1 day | Before (avg) | Result |
 |---|---|---|---|---|
-| 2026-12-20 | Part 1 gives away the survival in beat 2 ('And he lived.') so the question is how, instead of last night's fate-twist te | 126 | 596 | worse |
 | 2026-12-21 | Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels | 127 | 519 | worse |
 | 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 222 | waiting |
 | 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
@@ -63,6 +59,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-27 | Every first title leads with the day count ('17 Days...') instead of a person pattern, a place name or a borrowed name l | 116 | 87 | better |
 | 2026-12-28 | Part 1's first title is the same sentence as its opening line, in the 'Ten men went down... None came back' pattern from | – | 83 | waiting |
 | 2026-12-29 | Every first title leads with the hour count ('60 Hours Alone in an Air Pocket Inside a Flooded Cave'). | – | 83 | waiting |
+| 2026-12-30 | Every first title leads with the hero's odd trait ('Buried Alive With No Water, He Kept Singing') instead of a number. | – | 83 | waiting |
 
 ## Going viral in this niche right now
 
@@ -90,7 +87,7 @@ Biggest long videos (good for story ideas and title patterns):
 ## Problems that keep coming back
 
 - Rushed voice: 4 of the last 5 nights
-- Voice words off on lines without numbers: 4 of the last 5 nights
+- Voice words off on lines without numbers: 5 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
 

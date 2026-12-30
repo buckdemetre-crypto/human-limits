@@ -89,33 +89,38 @@
   {
    "t": 1798530968910,
    "text": "New batch: Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798616725256,
+   "text": "New batch: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-29T07:56:08Z",
+ "updatedAt": "2026-12-30T07:45:25Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 29): Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017).",
+  "Latest batch (Dec 30): Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 29",
-  "desc": "Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-29",
+  "status": "Dec 30",
+  "desc": "Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-30",
   "details": [
-   "Part 1: Half a mile into a flooded maze off Mallorca, the guide line is gone, the gas is low, and only one diver can swim out.",
-   "Part 2: Alone in the dark as the air turns bad, he hears nothing while silt blocks the divers and the drill fails, and he decides his partner must be dead.",
-   "Part 3: A helmet breaks the surface, friends bring food, and nearly sixty hours after he went in he swims out on his own, then goes back a month later.",
-   "Check: Age: 54 (mallorcadiario, NZ Herald, Cultura Colectiva) or 55 (Scuba Diving, Periódico de Ibiza). Script leaves his age out.",
-   "Check: Distance from the exit: about 800 m (Periódico de Ibiza) or 2,952 ft / 900 m (Scuba Diving, Divernet). Script says 'half a mile'.",
-   "Check: Chamber size: 80 x 20 m with 12 m of air (NZ Herald, Cultura Colectiva) versus 'about 330 by 130 feet' (Scuba Diving). Script leaves the size out; the Part 2 description uses 260 feet (80 m).",
+   "Part 1: An underground earthquake seals a hymn-singing father of twelve and seven other men two miles down, one of them pinned, and the water runs out.",
+   "Part 2: With no water, a pinned man they dare not cut free, and hymns in the dark, the men wait as the days pass and Rector dies.",
+   "Part 3: The 'rats' are a miner digging; seven come out alive, and the singer is told to stay apart on a holiday meant to honour him.",
+   "Check: Group size: Wikipedia says Ruddick and six others (seven); the Canadian Mining Journal counts Percy Rector as an eighth man in the same pocket. The script says eight sealed in, seven came out.",
+   "Check: Depth: sources give 4,000 ft vertical, the 13,000-ft level on the slope, 3 km, and 'over 4 km'. The script only says 'more than two miles down a sloping tunnel' (the 13,000-ft level is about 2.5 miles).",
+   "Check: Time trapped: 'nine days' (Wikipedia, Canadian Encyclopedia) vs 'eight and a half days' (Cumberland County, CBC). The script uses eight and a half.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 2 never got a clean take (rushed): \"There was only enough air left for one of them to get out.\"",
-   "Voice note: Part 1, beat 3 never got a clean take (words off (0.72)): \"Xisco Gràcia taught geology on Mallorca, with a son and a da\"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.86)): \"For twenty-four years, he had mapped the island's flooded ca\""
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.87)): \"One October evening in nineteen fifty-eight, he's more than \"",
+   "Voice note: Part 1, beat 7 never got a clean take (words off (0.90)): \"Seventy-five men die. Ruddick and seven others are sealed in\"",
+   "Voice note: Part 1, beat 12 never got a clean take (words off (0.86)): \"In the dark, Ruddick starts to sing.\""
   ]
  },
  "story_log": [
+  "Dec 30: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)",
   "Dec 29: Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017)",
   "Dec 28: Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)",
   "Dec 27: Floyd Collins, pinned by a 27-pound rock in Kentucky's Sand Cave for 17 days while crowds partied above (1925)",
@@ -146,19 +151,19 @@
  ],
  "next": [
   {
-   "t": 1798597800000,
+   "t": 1798684200000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798601400000,
+   "t": 1798687800000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798605000000,
+   "t": 1798691400000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798611420000,
+   "t": 1798697820000,
    "text": "Next nightly batch"
   }
  ]
