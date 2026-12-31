@@ -1,31 +1,25 @@
 {
- "fetched": "2026-12-30T05:39+00:00",
+ "fetched": "2026-12-31T05:39+00:00",
  "errors": [
   "feed Atlas One: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Scary Interesting: HTTPError: HTTP Error 503: Service Unavailable",
   "feed I Shouldn't Be Alive: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed How to Survive Show: HTTPError: HTTP Error 503: Service Unavailable",
   "feed On The Verge: HTTPError: HTTP Error 503: Service Unavailable",
   "feed True Survival Stories: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Be The Captain: HTTPError: HTTP Error 503: Service Unavailable",
   "feed eXtreme: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Extreme Survival Stories: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Max Edge: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Yesterday: HTTPError: HTTP Error 503: Service Unavailable",
   "feed DocuReal: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Landfall: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Uncovering: HTTPError: HTTP Error 503: Service Unavailable",
   "feed MasterofRoflness: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed poi: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Back 2 Basics Adventures: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Netflix: HTTPError: HTTP Error 503: Service Unavailable",
   "feed SmartHER News: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed fern: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Simple Paint: HTTPError: HTTP Error 503: Service Unavailable",
+  "feed Headlamp Guy: HTTPError: HTTP Error 503: Service Unavailable",
+  "feed Scare Surge: HTTPError: HTTP Error 503: Service Unavailable",
   "feed Fatally Curious: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Gapa Vision: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed The Fool: HTTPError: HTTP Error 503: Service Unavailable",
-  "feed Headlamp Guy: HTTPError: HTTP Error 503: Service Unavailable"
+  "feed Gapa Vision: HTTPError: HTTP Error 503: Service Unavailable"
  ],
  "search_top": [
   {
@@ -68,6 +62,19 @@
    "per_day": 92000000
   },
   {
+   "id": "bQKgjcNLubE",
+   "title": "The Teen who Survived a Plane Crash AND 11 Days in the Amazon",
+   "views": 16000000,
+   "length": null,
+   "age": "8mo ago",
+   "channel": "",
+   "channel_id": "",
+   "short": true,
+   "query": "true survival story",
+   "days": 0.25,
+   "per_day": 64000000
+  },
+  {
    "id": "Qku-7s7jS-4",
    "title": "Lacueva cave diving tragedy 2 #usa #divng #facts #shorts",
    "views": 16000000,
@@ -79,32 +86,6 @@
    "query": "cave diving gone wrong",
    "days": 0.25,
    "per_day": 64000000
-  },
-  {
-   "id": "bQKgjcNLubE",
-   "title": "The Teen who Survived a Plane Crash AND 11 Days in the Amazon",
-   "views": 16000000,
-   "length": null,
-   "age": "8mo ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "plane crash survivor story",
-   "days": 0.25,
-   "per_day": 64000000
-  },
-  {
-   "id": "ouiaBGFg1iI",
-   "title": "A 9/11 Survivor Finally Shares the Story She Kept Private for 25 Years",
-   "views": 13592378,
-   "length": 1869,
-   "age": "3mo ago",
-   "channel": "SmartHER News",
-   "channel_id": "UCQ2Zh_7fnOSW9BegOmkwOtg",
-   "query": "plane crash survivor story",
-   "days": 0.25,
-   "per_day": 54369512,
-   "short": false
   },
   {
    "id": "O_yB2fZyeWs",
@@ -120,22 +101,9 @@
    "per_day": 48000000
   },
   {
-   "id": "23qJ9LEj6jY",
-   "title": "Cave Divers When They Miss The Elevator",
-   "views": 8500000,
-   "length": null,
-   "age": "1y ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "cave diving gone wrong",
-   "days": 365,
-   "per_day": 23287
-  },
-  {
    "id": "D7RkUQ9LoXw",
    "title": "Five Divers Swam Into This Cave. None of Them Came Back 🦈",
-   "views": 6700000,
+   "views": 6800000,
    "length": null,
    "age": "1mo ago",
    "channel": "",
@@ -143,7 +111,7 @@
    "short": true,
    "query": "cave diving gone wrong",
    "days": 0.25,
-   "per_day": 26800000
+   "per_day": 27200000
   },
   {
    "id": "-hkSbxpqDv4",
@@ -157,19 +125,6 @@
    "query": "true survival story",
    "days": 0.25,
    "per_day": 25200000
-  },
-  {
-   "id": "vvBB_a4yVOI",
-   "title": "5 Day Island Survival",
-   "views": 5700000,
-   "length": null,
-   "age": "5mo ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "stranded alone survival story",
-   "days": 0.25,
-   "per_day": 22800000
   },
   {
    "id": "WjnF8yu_S2U",
@@ -219,60 +174,21 @@
    "channel": "",
    "channel_id": "",
    "short": true,
-   "query": "true survival story",
+   "query": "stranded alone survival story",
    "days": 365,
    "per_day": 10136
   },
   {
-   "id": "LjzdU8s2FEs",
-   "title": "Solo Survival on Desert Island for 5 Days (No Food, Water or Shelter)",
-   "views": 3548192,
-   "length": 3084,
-   "age": "9mo ago",
-   "channel": "Madison Clysdale",
-   "channel_id": "UCqpNHx_gjAV70G-H1jZMpOg",
-   "query": "stranded alone survival story",
-   "days": 0.25,
-   "per_day": 14192768,
-   "short": false
-  },
-  {
    "id": "1mK3B2HLLg0",
    "title": "They Were Left On An Island For 15 Years: True Survival Story",
-   "views": 3513363,
+   "views": 3516807,
    "length": 1299,
    "age": "3mo ago",
    "channel": "Atlas One",
    "channel_id": "UCFGbFxED1ZssIePFzToxRxA",
    "query": "true survival story",
    "days": 0.25,
-   "per_day": 14053452,
-   "short": false
-  },
-  {
-   "id": "fmuKCoaoL00",
-   "title": "Sole survivor of Air India crash speaks out: “I don’t know how I survived”",
-   "views": 3206745,
-   "length": 125,
-   "age": "1y ago",
-   "channel": "Global News",
-   "channel_id": "UChLtXXpo4Ge1ReTEboVvTDg",
-   "query": "plane crash survivor story",
-   "days": 365,
-   "per_day": 8785,
-   "short": true
-  },
-  {
-   "id": "ziw03BIcqdU",
-   "title": "STRANDED: Survival Island | AI Short Film",
-   "views": 3050077,
-   "length": 918,
-   "age": "7mo ago",
-   "channel": "Karma ai films",
-   "channel_id": "UCxvWabMqFL0kQ27H3pGgz5w",
-   "query": "survival story shorts",
-   "days": 0.25,
-   "per_day": 12200308,
+   "per_day": 14067228,
    "short": false
   },
   {
@@ -291,27 +207,14 @@
   {
    "id": "3Qz0VTowHVs",
    "title": "Stranded After a Plane Crash — Alone on a Remote Island",
-   "views": 2968391,
+   "views": 2990068,
    "length": 1329,
    "age": "6mo ago",
    "channel": "Max Edge",
    "channel_id": "UCxcRUaURwolndbnyExToyhw",
-   "query": "plane crash survivor story",
+   "query": "stranded alone survival story",
    "days": 0.25,
-   "per_day": 11873564,
-   "short": false
-  },
-  {
-   "id": "uI8oJYmCaz0",
-   "title": "How One Man Survived Air India 171",
-   "views": 2906207,
-   "length": 1285,
-   "age": "8mo ago",
-   "channel": "fern",
-   "channel_id": "UCODHrzPMGbNv67e84WDZhQQ",
-   "query": "plane crash survivor story",
-   "days": 0.25,
-   "per_day": 11624828,
+   "per_day": 11960272,
    "short": false
   },
   {
@@ -341,19 +244,6 @@
    "per_day": 7123
   },
   {
-   "id": "k221Ddnx0Cg",
-   "title": "She Fell 10,000 ft And Survived The Jungle: The Juliane Koepcke Story",
-   "views": 2571077,
-   "length": 1103,
-   "age": "6mo ago",
-   "channel": "How to Survive Show",
-   "channel_id": "UCOch_vMp7AKaiGE7e6kSHfg",
-   "query": "plane crash survivor story",
-   "days": 0.25,
-   "per_day": 10284308,
-   "short": false
-  },
-  {
    "id": "gw1txOws8VI",
    "title": "Cave Dive Gone Horribly Wrong",
    "views": 2500000,
@@ -369,28 +259,15 @@
   {
    "id": "TM4LteCLS_I",
    "title": "They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her",
-   "views": 2464234,
+   "views": 2476964,
    "length": 1259,
-   "age": "4w ago",
+   "age": "1mo ago",
    "channel": "True Survival Stories",
    "channel_id": "UCAZUJvLJRgGPcTflQNQOkvQ",
    "query": "true survival story",
-   "days": 28,
-   "per_day": 88008,
-   "short": false
-  },
-  {
-   "id": "Ibg_lIrBn2U",
-   "title": "Alone on an island with no food, water or shelter. Day 2: water collection #solosurvival #bushcraft",
-   "views": 2400000,
-   "length": null,
-   "age": "9mo ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "stranded alone survival story",
    "days": 0.25,
-   "per_day": 9600000
+   "per_day": 9907856,
+   "short": false
   },
   {
    "id": "jaoXyrSsmtA",
@@ -406,107 +283,133 @@
    "per_day": 6301
   },
   {
-   "id": "45yT4KTUE-4",
-   "title": "The Longest Survival at Sea in History",
-   "views": 2300000,
-   "length": null,
-   "age": "1y ago",
-   "channel": "",
-   "channel_id": "",
-   "short": true,
-   "query": "lost at sea survival story",
-   "days": 365,
-   "per_day": 6301
-  },
-  {
    "id": "hBg_KWScamc",
    "title": "Flight 571: The Most Terrifying Survival Story Ever",
-   "views": 2070164,
+   "views": 2144543,
    "length": 1981,
-   "age": "5mo ago",
+   "age": "6mo ago",
    "channel": "Yesterday",
    "channel_id": "UCE08yuKd8vfMhtC0YoUYBSw",
    "query": "plane crash survivor story",
    "days": 0.25,
-   "per_day": 8280656,
+   "per_day": 8578172,
    "short": false
   },
   {
    "id": "4HL28zAK0Xc",
    "title": "The 119-Day Survival Story That NOBODY Believed!! | SV Rose-Noëlle",
-   "views": 1659307,
+   "views": 1660662,
    "length": 2267,
    "age": "5mo ago",
    "channel": "Be The Captain",
    "channel_id": "UCwVBc3YzxbJjTJVrlL77MrQ",
    "query": "lost at sea survival story",
    "days": 0.25,
-   "per_day": 6637228,
+   "per_day": 6642648,
    "short": false
   },
   {
    "id": "HgzYcmuZWDo",
    "title": "Horrors of Mount Everest",
-   "views": 1575614,
+   "views": 1576381,
    "length": 3948,
    "age": "8mo ago",
    "channel": "poi",
    "channel_id": "UCRVXfhLRsLWi3_IKnMDiI1Q",
    "query": "mountain climbing disaster story",
    "days": 0.25,
-   "per_day": 6302456,
+   "per_day": 6305524,
    "short": false
   },
   {
    "id": "dYOEfnfYahk",
    "title": "2026’s First Everest Deaths are Nearly Unbelievable",
-   "views": 1518821,
+   "views": 1523950,
    "length": 2788,
    "age": "6mo ago",
    "channel": "eXtreme",
    "channel_id": "UCr17eO9Sbr1Jh1jcGexcXQA",
    "query": "mountain climbing disaster story",
    "days": 0.25,
-   "per_day": 6075284,
+   "per_day": 6095800,
    "short": false
   },
   {
    "id": "HHyWyPx00Ys",
    "title": "48 Hours Solo SUrvival CHallenge (Shipwreck on Desert Island)",
-   "views": 1468323,
+   "views": 1484178,
    "length": 3841,
    "age": "1mo ago",
    "channel": "Back 2 Basics Adventures",
    "channel_id": "UCEpl_q2OEDwUllLKhkjV9Zw",
    "query": "stranded alone survival story",
    "days": 0.25,
-   "per_day": 5873292,
+   "per_day": 5936712,
    "short": false
   },
   {
    "id": "nBefglZCSLI",
    "title": "The Horrifying End of the World’s Deepest Diving Submarine",
-   "views": 1409738,
+   "views": 1414605,
    "length": 1294,
    "age": "1mo ago",
    "channel": "Scary Interesting",
    "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
    "query": "submarine disaster story",
    "days": 0.25,
-   "per_day": 5638952,
+   "per_day": 5658420,
+   "short": false
+  },
+  {
+   "id": "jBWan8SzDl4",
+   "title": "They Kept Eating Breakfast. Then the Cave Filled From the Bottom #shorts",
+   "views": 1400000,
+   "length": null,
+   "age": "1d ago",
+   "channel": "",
+   "channel_id": "",
+   "short": true,
+   "query": "survival story shorts",
+   "days": 1,
+   "per_day": 1400000
+  },
+  {
+   "id": "zqWWyMqLZEU",
+   "title": "The Impossible Laos Cave Rescue",
+   "views": 1340267,
+   "length": 1266,
+   "age": "6mo ago",
+   "channel": "Uncovering",
+   "channel_id": "UCrsm1dqSALPG5BCCiI0Ebug",
+   "query": "miners trapped rescue story",
+   "days": 0.25,
+   "per_day": 5361068,
    "short": false
   },
   {
    "id": "aKlZBY35cyQ",
    "title": "OceanGate Disaster: Minute by Minute | Full Film",
-   "views": 1324216,
+   "views": 1327156,
    "length": 3289,
    "age": "8mo ago",
    "channel": "DocuReal",
    "channel_id": "UCmWP4f7x5sO4EaJvmCAi0vw",
    "query": "submarine disaster story",
    "days": 0.25,
-   "per_day": 5296864,
+   "per_day": 5308624,
+   "short": false
+  },
+  {
+   "id": "qBBrDvSzooU",
+   "title": "4 Scary TRUE Stranded Horror Stories",
+   "views": 1309705,
+   "length": 1805,
+   "age": "5mo ago",
+   "channel": "Mr. Nightmare",
+   "channel_id": "UCnM02drQP-dF7WMgtJHR4Xw",
+   "query": "stranded alone survival story",
+   "days": 0.25,
+   "per_day": 5238820,
    "short": false
   },
   {
@@ -525,29 +428,265 @@
   {
    "id": "NRWPzfUP_wg",
    "title": "The Most Agonizing Submarine Disaster in History",
-   "views": 1270238,
+   "views": 1270955,
    "length": 1144,
    "age": "9mo ago",
    "channel": "Scary Interesting",
    "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
    "query": "submarine disaster story",
    "days": 0.25,
-   "per_day": 5080952,
+   "per_day": 5083820,
    "short": false
+  },
+  {
+   "id": "KC1AzL6qS58",
+   "title": "Every Cave Diving video be like",
+   "views": 1256413,
+   "length": 123,
+   "age": "1y ago",
+   "channel": "MasterofRoflness",
+   "channel_id": "UCFPeP6HuRmAr_Q2Vfbxnlww",
+   "query": "cave diving gone wrong",
+   "days": 365,
+   "per_day": 3442,
+   "short": true
   },
   {
    "id": "NDGgsd65eCg",
    "title": "She Fell 33,000 Feet and Survived: The Vesna Vulovic Story",
-   "views": 1217811,
+   "views": 1219479,
    "length": 1160,
    "age": "4mo ago",
    "channel": "How to Survive Show",
    "channel_id": "UCOch_vMp7AKaiGE7e6kSHfg",
    "query": "plane crash survivor story",
    "days": 0.25,
-   "per_day": 4871244,
+   "per_day": 4877916,
    "short": false
+  },
+  {
+   "id": "QNsrhUBCWoI",
+   "title": "The Deadliest Stretch of Ice on Mount Everest",
+   "views": 1211447,
+   "length": 1573,
+   "age": "2mo ago",
+   "channel": "Scary Interesting",
+   "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
+   "query": "mountain climbing disaster story",
+   "days": 0.25,
+   "per_day": 4845788,
+   "short": false
+  },
+  {
+   "id": "Smzvl7AxpiE",
+   "title": "How to Rescue 33 Men From Half a Mile Underground ⛏️",
+   "views": 1200000,
+   "length": null,
+   "age": "1mo ago",
+   "channel": "",
+   "channel_id": "",
+   "short": true,
+   "query": "miners trapped rescue story",
+   "days": 0.25,
+   "per_day": 4800000
+  },
+  {
+   "id": "GiOduvRt2Z4",
+   "title": "The Most Dangerous Mountain You've Never Heard Of",
+   "views": 1143533,
+   "length": 1776,
+   "age": "4mo ago",
+   "channel": "Scary Interesting",
+   "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
+   "query": "mountain climbing disaster story",
+   "days": 0.25,
+   "per_day": 4574132,
+   "short": false
+  },
+  {
+   "id": "cjUdpnBlC4s",
+   "title": "Stranded for 8 YEARS on a Patch of Sand",
+   "views": 1056920,
+   "length": 1330,
+   "age": "5mo ago",
+   "channel": "Scary Interesting",
+   "channel_id": "UCNXvmGafmrtJ7VPSqjRRbwg",
+   "query": "stranded alone survival story",
+   "days": 0.25,
+   "per_day": 4227680,
+   "short": false
+  },
+  {
+   "id": "bg1k9B8w7Dg",
+   "title": "Boiling Point: 52 Days Survival (Full Movie)",
+   "views": 955763,
+   "length": 2611,
+   "age": "1mo ago",
+   "channel": "Headlamp Guy",
+   "channel_id": "UCEwbkI91uCLJnbf9Wf67X9w",
+   "query": "survival story shorts",
+   "days": 0.25,
+   "per_day": 3823052,
+   "short": false
+  },
+  {
+   "id": "ZfWyIAys8Og",
+   "title": "The Cave Diving Accident That Trapped Parker Turner #shorts #history",
+   "views": 938000,
+   "length": null,
+   "age": "2mo ago",
+   "channel": "",
+   "channel_id": "",
+   "short": true,
+   "query": "cave diving gone wrong",
+   "days": 0.25,
+   "per_day": 3752000
   }
  ],
- "rising": []
+ "rising": [
+  {
+   "id": "j-KZo7zlGlM",
+   "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
+   "views": 155293,
+   "days": 6.5,
+   "per_day": 23763,
+   "short": false,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "gtqFbFP5PDE",
+   "title": "15 Sailors Died in One Night | Fastnet 1979 Survivor Tells the True Story LIVE",
+   "views": 50410,
+   "days": 4.3,
+   "per_day": 11601,
+   "short": false,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "ifAJVv2v2hE",
+   "title": "The Incredible Survivors of Grenfell Tower",
+   "views": 17707,
+   "days": 4.5,
+   "per_day": 3911,
+   "short": false,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "kIwINOn_1X4",
+   "title": "Why They Didn't Survive: The Deadliest Crowd Crushes",
+   "views": 44958,
+   "days": 11.5,
+   "per_day": 3900,
+   "short": false,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "Qs4wJEVb1qA",
+   "title": "She Survived the Deadliest Plane Crash in History: The Tenerife Disaster",
+   "views": 92114,
+   "days": 25.5,
+   "per_day": 3608,
+   "short": false,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "9tt15SX9mY0",
+   "title": "The Secret Submarine \"Knock Code\" for SOS",
+   "views": 15243,
+   "days": 8.5,
+   "per_day": 1796,
+   "short": true,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "JAgtVIn7msk",
+   "title": "The One Open Valve That Doomed the Kursk Submarine",
+   "views": 8998,
+   "days": 6.5,
+   "per_day": 1387,
+   "short": true,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "y_9_VK_eLps",
+   "title": "How a Rescue Sub Seals Onto a Sunken Submarine",
+   "views": 11494,
+   "days": 9.5,
+   "per_day": 1211,
+   "short": true,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "EZSZUbogZHY",
+   "title": "23 Men Survived the Kursk Blast. Then Came This Note",
+   "views": 6068,
+   "days": 6.5,
+   "per_day": 935,
+   "short": true,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "JEQvZjyp_hs",
+   "title": "How 21 Runners Froze to Death During a Mountain Race",
+   "views": 15849,
+   "days": 18.5,
+   "per_day": 855,
+   "short": false,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "tH8tPvtlC6Y",
+   "title": "The Deadly Flaw in Russian Submarine Oxygen Plates",
+   "views": 6043,
+   "days": 7.5,
+   "per_day": 807,
+   "short": true,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "YzXe7JMmWYU",
+   "title": "The Incredible Survivors of Grenfell Tower #Shorts #GrenfellTower #London #UK",
+   "views": 890,
+   "days": 1.4,
+   "per_day": 641,
+   "short": true,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "F5lVFfl3vTk",
+   "title": "23 Men in a Room Built for 3: The Submarine Survival Rule",
+   "views": 2676,
+   "days": 5.5,
+   "per_day": 487,
+   "short": true,
+   "channel": "Be The Captain"
+  },
+  {
+   "id": "Eu6f_XE8xNo",
+   "title": "Why They Didn't Survive: The Deadliest Crowd Crushes #Shorts #Crowd",
+   "views": 1135,
+   "days": 7.5,
+   "per_day": 150,
+   "short": true,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "_F23oMYAthk",
+   "title": "How 21 Runners Froze in a Deadly Ultramarathon: The Gansu Tragedy #Shorts #Ultramarathon #Survival",
+   "views": 2034,
+   "days": 15.4,
+   "per_day": 132,
+   "short": true,
+   "channel": "How to Survive Show"
+  },
+  {
+   "id": "yttTvhiuFNc",
+   "title": "He Learned to Sail on YouTube. He Just Rounded Cape Horn Alone | Oliver Widger LIVE",
+   "views": 0,
+   "days": 1.3,
+   "per_day": 0,
+   "short": false,
+   "channel": "Be The Captain"
+  }
+ ]
 }
