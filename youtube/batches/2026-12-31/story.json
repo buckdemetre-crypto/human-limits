@@ -1,0 +1,811 @@
+{
+ "story": "Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997)",
+ "summary": "A former Bristol nightclub owner racing alone around the world survives four days in the dark inside his upside-down yacht, until navy sailors knock on the hull and he has to swim out to reach them.",
+ "date": "2026-12-31",
+ "pick_scores": [
+  {
+   "story": "Tony Bullimore, four days in an air pocket inside his capsized yacht (1997)",
+   "scores": [
+    5,
+    5,
+    4,
+    5,
+    5
+   ],
+   "total": 24
+  },
+  {
+   "story": "USS S-5, sub stuck nose-down with its stern out of the sea, crew cut a hole and waved a shirt at a passing ship (1920)",
+   "scores": [
+    3,
+    5,
+    4,
+    5,
+    5
+   ],
+   "total": 22
+  },
+  {
+   "story": "Kursk, Dmitri Kolesnikov's note from the flooded stern (2000), on the viral list but no survivors",
+   "scores": [
+    3,
+    4,
+    4,
+    2,
+    1
+   ],
+   "total": 14
+  },
+  {
+   "story": "Nutty Putty Cave, John Jones (2009), viral but no survival arc and done everywhere",
+   "scores": [
+    5,
+    3,
+    4,
+    2,
+    1
+   ],
+   "total": 15
+  }
+ ],
+ "lessons_applied": [
+  "Tonight's experiment: every first title leads with the day count again ('4 Days Trapped Upside Down Inside His Own Boat'), a second test of Dec 27's day-count titles, the only change that has scored better so far.",
+  "Non-cave night after seven underground nights out of eight, picking the closest relative that does well: a man trapped in a wreck in deep water, with one hero like Pisces III and Perseus; the turning point is knocking on the hull, borrowed from the fastest-growing niche Short on the list ('The Secret Submarine Knock Code for SOS').",
+  "Commas or '...' in every spoken line and no phonetic spellings needed, because rushed lines came back last night (5 in Part 3 at 16 beats); parts held at 13 to 15 beats and about 145 to 155 words."
+ ],
+ "experiment": {
+  "change": "Every first title leads with the day count ('4 Days ...') instead of a person pattern, place name or odd trait.",
+  "why": "Day-count titles are the only experiment scored 'better' (Dec 27: 116 vs 87); Dec 29's hour count and Dec 30's odd-trait titles are still waiting, and last night was not a time-count test, so this is a fair second test. A second win makes day-count titles the new normal."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tony_Bullimore",
+  "https://seapower.navy.gov.au/node/3364",
+  "https://navyhistory.au/occasional-paper-98-life-line-the-rescue-of-tony-bullimore/",
+  "https://www.sbs.com.au/news/article/british-sailor-tony-bullimore-dies/ctrx4jt8p",
+  "https://www.wral.com/archive/17753429/",
+  "https://www.pressreader.com/uk/the-week/20180811/282471414688091",
+  "https://www.bristol247.com/news-and-features/news/bristol-legend-broke-racial-barriers/",
+  "https://www.irishtimes.com/news/british-yachtsman-rescued-1.20219",
+  "https://eldia.com.do/como-sobrevivi-4-dias-atrapado-en-un-barco-que-volco-en-el-mar/"
+ ],
+ "check": [
+  "Most sources say four days in the hull; Yachting Monthly and an Irish Times feature say five. The script says four days.",
+  "Distance: Wikipedia and the navy paper say about 2,500 km off the Australian coast; the RAN Semaphore says about 1,400 nautical miles south-south-west of Perth. The script says about 1,500 miles and 1,400 nautical miles.",
+  "The net tied in place, tying himself in, hearing a plane, and the water running out after three days come from one translated first-person account (El Dia). SBS confirms the makeshift hammock and rising water.",
+  "The sonar buoy picking up tapping is from SBS (AAP); the navy accounts don't mention it."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A solo round-the-world sailor's keel snaps in a Southern Ocean storm, the boat flips, and he's left in the dark in an air pocket with one chocolate bar as the water rises.",
+   "titles": [
+    "4 Days Trapped Upside Down Inside His Own Boat (Part 1)",
+    "His Keel Snapped 1,500 Miles From Land. Then the Boat Flipped (Part 1)",
+    "The Man Who Lived Inside His Capsized Yacht (Part 1)"
+   ],
+   "description": "On January 5, 1997, Tony Bullimore was racing alone around the world when a storm hit him in the Southern Ocean, about 1,500 miles from Australia. The keel of his yacht snapped off and the boat flipped upside down. The sea poured in, a hatch cut off the tip of his finger, and his food was swept away. He was left in total darkness, breathing a pocket of air trapped in the hull, with one bar of chocolate. Could anyone find him in time?\n\nPart 1 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "sailing",
+    "ocean",
+    "shipwreck",
+    "trapped",
+    "capsized",
+    "southernocean",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "For four days, a man lived inside his upside-down boat.",
+     "spoken": "For four days... a man lived inside his upside-down boat.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Tony Bullimore once ran a Bristol nightclub where Bob Marley played.",
+     "spoken": "Tony Bullimore once ran a Bristol nightclub, where Bob Marley played.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": "BRISTOL"
+     }
+    },
+    {
+     "text": "Now he's racing alone, non-stop around the world, and his wife is waiting at home.",
+     "spoken": "Now he's racing alone, non-stop around the world... and his wife is waiting at home.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "map",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "He's about fifteen hundred miles from Australia, deep in the Southern Ocean.",
+     "spoken": "He's about fifteen hundred miles from Australia... deep in the Southern Ocean.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "SOUTHERN OCEAN, JAN 1997"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "1,500 mi from Australia"
+     }
+    },
+    {
+     "text": "Winds are gusting to a hundred miles an hour.",
+     "spoken": "Winds are gusting, to a hundred miles an hour.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "winds up to 100 mph"
+     }
+    },
+    {
+     "text": "Then the keel snaps off.",
+     "spoken": "Then... the keel snaps off.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "close"
+     },
+     "tag": "KEEL GONE"
+    },
+    {
+     "text": "He said it went \"like breaking a matchstick.\" In seconds, the boat flips over.",
+     "spoken": "He said it went, like breaking a matchstick. In seconds... the boat flips over.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "upside down in seconds"
+     }
+    },
+    {
+     "text": "The boom smashes a window. The icy sea pours in.",
+     "spoken": "The boom smashes a window. The icy sea, pours in.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "A hatch slams shut on his hand and cuts off the tip of his finger.",
+     "spoken": "A hatch slams shut on his hand... and cuts off the tip of his finger.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "fingertip cut off"
+     },
+     "tag": "FINGERTIP LOST"
+    },
+    {
+     "text": "The lights die. His food is sucked out into the ocean.",
+     "spoken": "The lights die. His food, is sucked out into the ocean.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "All he has left is a bar of chocolate and a little water.",
+     "spoken": "All he has left, is a bar of chocolate... and a little water.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "1 chocolate bar"
+     },
+     "tag": "ONE CHOCOLATE BAR"
+    },
+    {
+     "text": "He climbs onto a narrow shelf, half in the freezing water.",
+     "spoken": "He climbs onto a narrow shelf... half in the freezing water.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Every breath now comes from a pocket of air trapped under the hull.",
+     "spoken": "Every breath now, comes from a pocket of air, trapped under the hull.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 0,
+      "unit": "DAYS",
+      "sub": "breathing trapped air"
+     }
+    },
+    {
+     "text": "And the water is still rising.",
+     "spoken": "And the water... is still rising.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "His beacons go off and a plane finds the hull but no sign of life, so a navy frigate sets out on a 1,400-mile run while he ties himself into a net in the dark and runs out of water.",
+   "titles": [
+    "4 Days in an Air Pocket. Then His Water Ran Out (Part 2)",
+    "The Plane Found His Boat. It Looked Empty (Part 2)",
+    "He Tied Himself In So He Wouldn't Drown in His Sleep (Part 2)"
+   ],
+   "description": "Tony Bullimore is trapped in the dark inside his upside-down yacht. His beacons go off and an Australian plane finds the hull, but there's no sign of him. The navy frigate HMAS Adelaide sets out on a run of about 1,400 nautical miles through mountainous seas. Inside, Bullimore ties himself into a net above the rising water so he won't drown in his sleep. After three days his water runs out, and nobody outside knows he's still alive.\n\nPart 2 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "sailing",
+    "ocean",
+    "shipwreck",
+    "trapped",
+    "capsized",
+    "southernocean",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "One man, one chocolate bar, and a pocket of air under a capsized boat.",
+     "spoken": "One man, one chocolate bar... and a pocket of air, under a capsized boat.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "air pocket under the hull"
+     }
+    },
+    {
+     "text": "Outside, his emergency beacons are going off.",
+     "spoken": "Outside, his emergency beacons, are going off.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "radio",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "beacons detected"
+     }
+    },
+    {
+     "text": "Race officials fear he's already drowned.",
+     "spoken": "Race officials fear... he's already drowned.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "feared drowned"
+     }
+    },
+    {
+     "text": "An Australian plane finds the hull. But nothing can be seen of him.",
+     "spoken": "An Australian plane finds the hull. But nothing, can be seen of him.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "plane",
+      "shot": "wide"
+     },
+     "tag": "NO SIGN OF LIFE"
+    },
+    {
+     "text": "From above, the boat looks empty.",
+     "spoken": "From above... the boat looks empty.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "So the navy frigate HMAS Adelaide sails from Fremantle.",
+     "spoken": "So the navy frigate, H M A S Adelaide, sails from Fremantle.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "FREMANTLE"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "HMAS Adelaide sails"
+     }
+    },
+    {
+     "text": "Ahead lie about fourteen hundred nautical miles of mountainous seas.",
+     "spoken": "Ahead lie about fourteen hundred nautical miles... of mountainous seas.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 1,
+      "unit": "DAYS",
+      "sub": "1,400 nautical miles to go"
+     }
+    },
+    {
+     "text": "Inside, Bullimore is wearing a survival suit. It's the only thing holding off hypothermia.",
+     "spoken": "Inside, Bullimore is wearing a survival suit. It's the only thing, holding off hypothermia.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He rigs a net above the water and crawls into it.",
+     "spoken": "He rigs a net above the water... and crawls into it.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "He ties himself in, so he won't drown if he falls asleep.",
+     "spoken": "He ties himself in... so he won't drown, if he falls asleep.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 2,
+      "unit": "DAYS",
+      "sub": "tied in, in the dark"
+     }
+    },
+    {
+     "text": "He nibbles the chocolate. He rations every sip of water.",
+     "spoken": "He nibbles the chocolate. He rations, every sip of water.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 2,
+      "unit": "DAYS",
+      "sub": "rationing every sip"
+     }
+    },
+    {
+     "text": "His toes turn black with frostbite.",
+     "spoken": "His toes, turn black with frostbite.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "tag": "FROSTBITE"
+    },
+    {
+     "text": "Then, after three days, the water runs out.",
+     "spoken": "Then, after three days... the water runs out.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "calendar",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "no water left"
+     },
+     "tag": "NO WATER LEFT"
+    },
+    {
+     "text": "He starts to believe this is the end.",
+     "spoken": "He starts to believe... this is the end.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "alone in the dark"
+     }
+    },
+    {
+     "text": "And nobody outside knows he's still alive.",
+     "spoken": "And nobody outside... knows he's still alive.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "The frigate reaches the silent hull, sailors bang on it, and Bullimore has to leave his air pocket and dive under the boat to reach them.",
+   "titles": [
+    "4 Days Later, Sailors Knocked on His Hull (Part 3)",
+    "To Be Rescued, He Had to Leave His Last Air (Part 3)",
+    "The Upside-Down Boat Was Silent. Then Someone Knocked Back (Part 3)"
+   ],
+   "description": "On January 9, 1997, HMAS Adelaide reached Tony Bullimore's capsized yacht, four days after it flipped. A helicopter circled and the ship sounded its siren, with no response. Then sailors in a small boat banged on the hull. Inside, Bullimore heard them, left his air pocket and dived out under the hull. He came up alive, with frostbite and a missing fingertip, and asked for a cup of tea. He was back at sea within weeks, and kept sailing until he died in 2018 at 79.\n\nPart 3 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "sailing",
+    "ocean",
+    "shipwreck",
+    "trapped",
+    "capsized",
+    "southernocean",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "No water, no light, and a rescue ship racing through mountainous seas.",
+     "spoken": "No water. No light. And a rescue ship, racing through mountainous seas.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "map",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 3,
+      "unit": "DAYS",
+      "sub": "no water left"
+     }
+    },
+    {
+     "text": "On January ninth, HMAS Adelaide finally reaches the hull.",
+     "spoken": "On January ninth... H M A S Adelaide finally reaches the hull.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "JANUARY 9, 1997"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "Adelaide reaches the hull"
+     }
+    },
+    {
+     "text": "A helicopter circles it. The ship sounds its siren. Nothing.",
+     "spoken": "A helicopter circles it. The ship sounds its siren... Nothing.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "plane",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "no response"
+     }
+    },
+    {
+     "text": "A sonar buoy had picked up faint tapping. Was it him, or loose rigging?",
+     "spoken": "A sonar buoy had picked up faint tapping. Was it him... or loose rigging?",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "radio",
+      "shot": "medium"
+     },
+     "tag": "FAINT TAPPING"
+    },
+    {
+     "text": "So a small boat goes over, and the crew bang hard on the hull.",
+     "spoken": "So a small boat goes over... and the crew bang hard on the hull.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Inside, Bullimore hears knocking and voices. He bangs and shouts back.",
+     "spoken": "Inside, Bullimore hears knocking, and voices. He bangs, and shouts back.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "he hears them"
+     }
+    },
+    {
+     "text": "But to reach them, he has to leave his air pocket.",
+     "spoken": "But to reach them... he has to leave his air pocket.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "rain",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He swims through the black cabin and dives down under the hull.",
+     "spoken": "He swims through the black cabin... and dives down, under the hull.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Then his head breaks the surface, right beside the boat.",
+     "spoken": "Then, his head breaks the surface... right beside the boat.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "close"
+     },
+     "tag": "HE'S ALIVE"
+    },
+    {
+     "text": "He has frostbite, hypothermia and a missing fingertip. But he's alive.",
+     "spoken": "He has frostbite, hypothermia, and a missing fingertip. But he's alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 4,
+      "unit": "DAYS",
+      "sub": "rescued alive"
+     }
+    },
+    {
+     "text": "His first request on board? A cup of tea.",
+     "spoken": "His first request on board? A cup of tea.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Back in England, his wife learns he's alive.",
+     "spoken": "Back in England... his wife learns he's alive.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "rain",
+      "subject": "radio",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "He kept his toes. Within weeks, he was back at sea.",
+     "spoken": "He kept his toes. Within weeks... he was back at sea.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "The ocean took his boat, his food and his fingertip. It never took him.",
+     "spoken": "The ocean took his boat, his food, and his fingertip. It never took him.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
