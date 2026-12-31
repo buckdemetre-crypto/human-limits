@@ -93,33 +93,38 @@
   {
    "t": 1798616725256,
    "text": "New batch: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798702365112,
+   "text": "New batch: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-30T07:45:25Z",
+ "updatedAt": "2026-12-31T07:32:45Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 30): Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958).",
+  "Latest batch (Dec 31): Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 30",
-  "desc": "Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-30",
+  "status": "Dec 31",
+  "desc": "Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-31",
   "details": [
-   "Part 1: An underground earthquake seals a hymn-singing father of twelve and seven other men two miles down, one of them pinned, and the water runs out.",
-   "Part 2: With no water, a pinned man they dare not cut free, and hymns in the dark, the men wait as the days pass and Rector dies.",
-   "Part 3: The 'rats' are a miner digging; seven come out alive, and the singer is told to stay apart on a holiday meant to honour him.",
-   "Check: Group size: Wikipedia says Ruddick and six others (seven); the Canadian Mining Journal counts Percy Rector as an eighth man in the same pocket. The script says eight sealed in, seven came out.",
-   "Check: Depth: sources give 4,000 ft vertical, the 13,000-ft level on the slope, 3 km, and 'over 4 km'. The script only says 'more than two miles down a sloping tunnel' (the 13,000-ft level is about 2.5 miles).",
-   "Check: Time trapped: 'nine days' (Wikipedia, Canadian Encyclopedia) vs 'eight and a half days' (Cumberland County, CBC). The script uses eight and a half.",
+   "Part 1: A solo round-the-world sailor's keel snaps in a Southern Ocean storm, the boat flips, and he's left in the dark in an air pocket with one chocolate bar as the water rises.",
+   "Part 2: His beacons go off and a plane finds the hull but no sign of life, so a navy frigate sets out on a 1,400-mile run while he ties himself into a net in the dark and runs out of water.",
+   "Part 3: The frigate reaches the silent hull, sailors bang on it, and Bullimore has to leave his air pocket and dive under the boat to reach them.",
+   "Check: Most sources say four days in the hull; Yachting Monthly and an Irish Times feature say five. The script says four days.",
+   "Check: Distance: Wikipedia and the navy paper say about 2,500 km off the Australian coast; the RAN Semaphore says about 1,400 nautical miles south-south-west of Perth. The script says about 1,500 miles and 1,400 nautical miles.",
+   "Check: The net tied in place, tying himself in, hearing a plane, and the water running out after three days come from one translated first-person account (El Dia). SBS confirms the makeshift hammock and rising water.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.87)): \"One October evening in nineteen fifty-eight, he's more than \"",
-   "Voice note: Part 1, beat 7 never got a clean take (words off (0.90)): \"Seventy-five men die. Ruddick and seven others are sealed in\"",
-   "Voice note: Part 1, beat 12 never got a clean take (words off (0.86)): \"In the dark, Ruddick starts to sing.\""
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.87)): \"He's about fifteen hundred miles from Australia, deep in the\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.82)): \"Winds are gusting to a hundred miles an hour.\"",
+   "Voice note: Part 1, beat 7 never got a clean take (rushed): \"He said it went \"like breaking a matchstick.\" In seconds, th\""
   ]
  },
  "story_log": [
+  "Dec 31: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997)",
   "Dec 30: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)",
   "Dec 29: Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017)",
   "Dec 28: Lassing mine disaster, Georg Hainzl buried nine days 200 ft down in Austria while the ten men who went to help him vanished (1998)",
@@ -151,19 +156,19 @@
  ],
  "next": [
   {
-   "t": 1798684200000,
+   "t": 1798770600000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798687800000,
+   "t": 1798774200000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798691400000,
+   "t": 1798777800000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798697820000,
+   "t": 1798784220000,
    "text": "Next nightly batch"
   }
  ]

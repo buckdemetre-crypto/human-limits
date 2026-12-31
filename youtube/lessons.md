@@ -1,15 +1,16 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2026-12-31 05:39 UTC. Views last fetched: 2026-12-29T07:56+00:00.
+Updated 2026-12-31 07:32 UTC. Views last fetched: 2026-12-29T07:56+00:00.
 
 ## Last night's production check
 
-2026-12-30: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)
-- Part 2: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+2026-12-31: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997)
+- Part 1: 3 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- Part 2: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
 - Part 2: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3: 5 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- That night tried: Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.; Mine collapse after last night's cave dive (topic mix, new sub-type), with one hero and a lone-group survival arc like Ada Blackjack and Perseus, avoiding the big roll-call casts that made Beaconsfield and Sago our weakest nights.; Commas or '...' in every longer spoken line and plain English names only (no phonetic spellings needed), since rushed lines and words-off came back on 4 of the last 5 nights; parts held at about 145 to 150 words.
+- Part 3: 4 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- That night tried: Tonight's experiment: every first title leads with the day count again ('4 Days Trapped Upside Down Inside His Own Boat'), a second test of Dec 27's day-count titles, the only change that has scored better so far.; Non-cave night after seven underground nights out of eight, picking the closest relative that does well: a man trapped in a wreck in deep water, with one hero like Pisces III and Perseus; the turning point is knocking on the hull, borrowed from the fastest-growing niche Short on the list ('The Secret Submarine Knock Code for SOS').; Commas or '...' in every spoken line and no phonetic spellings needed, because rushed lines came back last night (5 in Part 3 at 16 beats); parts held at 13 to 15 beats and about 145 to 155 words.
 
 ## How each night did on YouTube
 
@@ -17,6 +18,7 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2026-12-31 | Tony Bullimore, four days in an air pocket inside his capsiz | – | – | – | Tonight's experiment: every first title leads with the day count again ('4 Days Trapped Upside Down Inside His Own Boat'), a second test of  |
 | 2026-12-30 | Maurice Ruddick, the Singing Miner, trapped eight and a half | – | – | – | Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.; Mine collapse aft |
 | 2026-12-29 | Xisco Gràcia, 60 hours alone in an air pocket inside Mallorc | – | – | – | Tonight's experiment: every first title leads with the hour count ('60 Hours...'), retesting the one change that has won so far (Dec 27's da |
 | 2026-12-28 | Lassing mine disaster, Georg Hainzl buried nine days 200 ft  | 17 (2d) | 1 (2d) | 0 (2d) | Tonight's experiment: Part 1's first title and its first spoken line are the same sentence in the 'N went in. None came back' pattern ('10 M |
@@ -26,7 +28,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 8 (6d) | 5 (6d) | 10 (6d) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
 | 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (7d) | 25 (7d) | 13 (7d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
 | 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (8d) | 2 (8d) | 18 (8d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
-| 2026-12-21 | Johann Westhauser, trapped 1,000 m down in Germany's Riesend | 136 (9d) | 53 (9d) | 40 (9d) | Back to a caver trapped deep underground, because the user asked for more caving stories and Bushman's Hole is one of the channel's best; la |
 
 ## What worked and what didn't
 
@@ -50,7 +51,6 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 
 | Night | Change tested | Part 1 at ~1 day | Before (avg) | Result |
 |---|---|---|---|---|
-| 2026-12-21 | Every part's first title repeats the same headline number (3,000 Feet) and Part 2 opens by restating it, so Part 2 feels | 127 | 519 | worse |
 | 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 222 | waiting |
 | 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
 | 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | 7 | 222 | worse |
@@ -60,6 +60,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-28 | Part 1's first title is the same sentence as its opening line, in the 'Ten men went down... None came back' pattern from | – | 83 | waiting |
 | 2026-12-29 | Every first title leads with the hour count ('60 Hours Alone in an Air Pocket Inside a Flooded Cave'). | – | 83 | waiting |
 | 2026-12-30 | Every first title leads with the hero's odd trait ('Buried Alive With No Water, He Kept Singing') instead of a number. | – | 83 | waiting |
+| 2026-12-31 | Every first title leads with the day count ('4 Days ...') instead of a person pattern, place name or odd trait. | – | 83 | waiting |
 
 ## Going viral in this niche right now
 
