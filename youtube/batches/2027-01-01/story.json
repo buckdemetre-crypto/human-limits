@@ -1,0 +1,860 @@
+{
+ "story": "Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023)",
+ "summary": "An American cave rescuer starts bleeding inside his stomach 1,040 m down in Turkey's Morca Cave; his fiancée climbs out for help, doctors give him blood underground, and about 200 cavers haul him out over days.",
+ "date": "2027-01-01",
+ "pick_scores": [
+  {
+   "story": "Mark Dickey, cave rescuer stricken 3,400 ft down in Morca Cave, Turkey (2023)",
+   "scores": [
+    5,
+    5,
+    4,
+    4,
+    5
+   ],
+   "total": 23
+  },
+  {
+   "story": "Ottavia Piana, trapped twice in the same Italian cave, Bueno Fonteno (2023 and 2024)",
+   "scores": [
+    5,
+    5,
+    3,
+    4,
+    3
+   ],
+   "total": 20
+  },
+  {
+   "story": "Michel Siffre, two months alone in the Scarasson ice cave, lost track of 25 days (1962)",
+   "scores": [
+    5,
+    4,
+    3,
+    5,
+    4
+   ],
+   "total": 21
+  },
+  {
+   "story": "Cueva Alpazat, six British soldiers trapped by floods in Mexico (2004)",
+   "scores": [
+    3,
+    3,
+    4,
+    2,
+    4
+   ],
+   "total": 16
+  }
+ ],
+ "lessons_applied": [
+  "Tonight's experiment: every first title uses the hero's name in the 'Name's Terrifying ...' pattern ('Mark Dickey's Terrifying Bleed, 3,400 Feet Inside a Cave'), copied from the fastest-growing Shorts on the viral list (eXtreme's 'Chloé Graftiaux's Terrifying Last Descent', 11,000 views a day).",
+  "Back to a caving story after last night's wreck (topic mix), new sub-type: a caver struck by illness deep underground and hauled out, with one hero, an ironic hook (the rescuer who needs rescue) and the clock (bleeding, 3,400 ft, 15 hours to climb) in the first eight beats.",
+  "Rushed lines came back on four of the last five nights, so beats are kept to one short sentence where possible (14, 16 and 16 beats), with commas or '...' in every spoken line; parts held at about 140 to 150 words so Part 3 stays under 60 seconds; only Morca is respelled ('Morka')."
+ ],
+ "experiment": {
+  "change": "Every first title uses the hero's name in the 'Name's Terrifying ...' pattern instead of a day count, a person pattern or an odd trait.",
+  "why": "It is the title pattern of the fastest-growing Shorts in the niche right now (eXtreme: 11,134, 676, 594 and 538 views a day), and we have never tested a name-led title. Day-count titles were retested last night, so they can't run again back to back."
+ },
+ "sources": [
+  "https://www.nationalgeographic.com/environment/article/american-cave-rescue-mission-turkey",
+  "https://www.npr.org/2023/09/11/1198826931/american-stuck-in-cave-rescued-turkey",
+  "https://abc7.com/close-to-fading-american-caver-speaks-out-about-rescue-from-turk/13782995/",
+  "https://www.ksl.com/article/sports/national/what-to-know-about-the-successful-rescue-of-a-us-researcher-who-was-trapped-in-a-deep-turkish-cave/50727953",
+  "https://www.outsideonline.com/outdoor-adventure/exploration-survival/mark-dickey-turkey-cave-rescue-trapped-underground",
+  "https://www.cbsnews.com/news/turkey-cave-rescue-mark-dickey-on-death-defying-adventure-why-hell-never-stop",
+  "https://www.fox4news.com/news/american-researcher-mark-dickey-turkish-cave"
+ ],
+ "check": [
+  "Date he fell ill: AP, NPR and CBS say September 2, 2023; ABC and Outside say August 31 (with the alert on September 2). The script gives no exact date.",
+  "Blood given: National Geographic says four units of blood and plasma; AP (via KSL) says 4 liters of blood. The script says four units of blood and plasma.",
+  "Rescuers: AP/NPR say about 190 from several countries (ECRA says seven countries); National Geographic says about 200 from nine. The script says about two hundred from nine countries.",
+  "Depth: 1,040 m (3,412 ft) in AP; ABC says more than 3,400 ft; National Geographic gives 3,000 to 3,400 ft. The script uses 3,400 ft.",
+  "Cave temperature 39 to 42°F is from Outside; the script says thirty-nine degrees.",
+  "The 15-hour climb for a fit caver in ideal conditions is from a Turkish caving federation tweet quoted by CBS.",
+  "'Too weak to climb' is a summary: sources say he could not get out on his own and was carried on a stretcher once doctors said he could be moved.",
+  "Days underground: most sources say about 11 days; ABC's headline says 12. The script says about eleven."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "An American cave rescuer starts bleeding inside 3,400 ft down in Turkey's Morca Cave, and his fiancée has to leave him to climb out for help.",
+   "titles": [
+    "Mark Dickey's Terrifying Bleed, 3,400 Feet Inside a Cave (Part 1)",
+    "He Started Vomiting Blood 3,400 Feet Underground (Part 1)",
+    "The Cave Rescuer Who Needed Rescuing (Part 1)"
+   ],
+   "description": "In 2023, American caver Mark Dickey was helping map Morca Cave in Turkey's Taurus Mountains, one of the deepest caves in the country. He was no beginner: he was a cave rescuer himself, on the medical committee of Europe's cave rescue association. About 3,400 feet below the entrance, his stomach started to bleed, and nobody knew why. A fit caver needs around fifteen hours to climb out of Morca, and Mark was too weak to climb at all. His fiancée Jessica, a paramedic, gave him one last hug and started up for help. Would anyone reach him in time?\n\nPart 1 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "caverescue",
+    "trapped",
+    "underground",
+    "turkey",
+    "cave",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He started vomiting blood, three thousand four hundred feet underground.",
+     "spoken": "He started vomiting blood... three thousand four hundred feet underground.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "1,040 m below the entrance"
+     }
+    },
+    {
+     "text": "And Mark Dickey was no beginner.",
+     "spoken": "And Mark Dickey, was no beginner.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "He was a cave rescuer himself, and his fiancée, Jessica, was right beside him.",
+     "spoken": "He was a cave rescuer himself... and his fiancée, Jessica, was right beside him.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     },
+     "tag": "CAVE RESCUER HIMSELF"
+    },
+    {
+     "text": "In twenty twenty-three, he was mapping Morca Cave, in Turkey's Taurus Mountains.",
+     "spoken": "In twenty twenty-three, he was mapping Morka Cave... in Turkey's Taurus Mountains.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "day",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide",
+      "stamp": "TAURUS MOUNTAINS, TURKEY"
+     }
+    },
+    {
+     "text": "It drops more than four thousand feet into the mountain.",
+     "spoken": "It drops, more than four thousand feet, into the mountain.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 4186,
+      "unit": "FT",
+      "sub": "Morca Cave's full depth"
+     }
+    },
+    {
+     "text": "Then his stomach starts to bleed. Nobody knows why.",
+     "spoken": "Then, his stomach starts to bleed. Nobody knows why.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "stomach bleeding, cause unknown"
+     },
+     "tag": "INTERNAL BLEEDING"
+    },
+    {
+     "text": "Jessica is a paramedic. She knows it's internal bleeding.",
+     "spoken": "Jessica is a paramedic. She knows, it's internal bleeding.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The cave is thirty-nine degrees, wet, and pitch dark.",
+     "spoken": "The cave is thirty-nine degrees... wet, and pitch dark.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "rain",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "about 39°F, wet, dark"
+     }
+    },
+    {
+     "text": "A fit caver needs about fifteen hours to climb out.",
+     "spoken": "A fit caver, needs about fifteen hours, to climb out.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "about 15 hours to the surface"
+     }
+    },
+    {
+     "text": "The last rescue this deep, in Germany, took more than seven hundred people.",
+     "spoken": "The last rescue this deep, in Germany... took more than seven hundred people.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Mark is too weak to climb.",
+     "spoken": "Mark... is too weak to climb.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "So Jessica makes the hardest choice.",
+     "spoken": "So Jessica, makes the hardest choice.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "She gives him one last hug.",
+     "spoken": "She gives him, one last hug.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then she starts the long climb up, for help.",
+     "spoken": "Then she starts the long climb up... for help.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "Jessica climbs toward the surface"
+     }
+    },
+    {
+     "text": "Up top, there's barely a phone signal.",
+     "spoken": "Up top... there's barely a phone signal.",
+     "reveal": false,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "radio",
+      "shot": "wide",
+      "stamp": "6,800 FT ABOVE SEA LEVEL"
+     },
+     "tag": "WEAK SIGNAL"
+    },
+    {
+     "text": "Word won't reach the outside world until the next morning.",
+     "spoken": "Word won't reach the outside world... until the next morning.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Down below, Mark keeps bleeding.",
+     "spoken": "Down below... Mark keeps bleeding.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "still bleeding"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "A doctor climbs down seven hours to give Mark blood deep underground, and about 200 rescuers from nine countries prepare to haul him out, until he starts to get worse.",
+   "titles": [
+    "Mark Dickey's Terrifying Transfusion 3,400 Feet Underground (Part 2)",
+    "They Gave Him Blood 1,000 Meters Inside a Cave (Part 2)",
+    "200 Rescuers, 9 Countries, One Bleeding Caver (Part 2)"
+   ],
+   "description": "Mark Dickey was bleeding 3,400 feet down in Turkey's Morca Cave, and his fiancée had climbed out to raise the alarm. Cave rescuers across Europe dropped everything. A Hungarian doctor spent seven hours climbing down to him, gave him drugs to slow the bleeding, then gave him blood and plasma in the cave, with the bags warmed on a camp stove. About two hundred rescuers from nine countries widened passages with small blasts, hammers and chisels, working twenty-hour shifts. A week after he fell ill, the haul began. Then, on the way up, Mark started to get worse.\n\nPart 2 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "caverescue",
+    "trapped",
+    "underground",
+    "turkey",
+    "cave",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "A cave rescuer, bleeding, three thousand four hundred feet down.",
+     "spoken": "A cave rescuer, bleeding... three thousand four hundred feet down.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 1,
+      "unit": "",
+      "sub": "Mark falls ill"
+     }
+    },
+    {
+     "text": "Jessica's call goes out, and cavers across Europe drop everything.",
+     "spoken": "Jessica's call goes out... and cavers across Europe, drop everything.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide"
+     },
+     "tag": "CALL FOR HELP"
+    },
+    {
+     "text": "A Hungarian doctor heads down. The descent takes seven hours.",
+     "spoken": "A Hungarian doctor heads down. The descent, takes seven hours.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 2,
+      "unit": "",
+      "sub": "the first doctor reaches him"
+     }
+    },
+    {
+     "text": "She gives him drugs to slow the bleeding.",
+     "spoken": "She gives him drugs, to slow the bleeding.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then she does something few doctors ever have to.",
+     "spoken": "Then, she does something few doctors, ever have to.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "She gives him blood, one thousand meters underground.",
+     "spoken": "She gives him blood... one thousand meters underground.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 2,
+      "unit": "",
+      "sub": "a transfusion 1,000 m down"
+     },
+     "tag": "TRANSFUSION UNDERGROUND"
+    },
+    {
+     "text": "The bags are warmed on a camp gas stove.",
+     "spoken": "The bags are warmed, on a camp gas stove.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Four units of blood and plasma go in.",
+     "spoken": "Four units of blood and plasma... go in.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 2,
+      "unit": "",
+      "sub": "4 units of blood and plasma"
+     }
+    },
+    {
+     "text": "Slowly, he steadies.",
+     "spoken": "Slowly... he steadies.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "But getting him out is another problem.",
+     "spoken": "But getting him out... is another problem.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Some passages are too tight for a stretcher.",
+     "spoken": "Some passages, are too tight for a stretcher.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Bulgarian cavers widen them with small blasts, hammers and chisels.",
+     "spoken": "Bulgarian cavers widen them... with small blasts, hammers, and chisels.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "tag": "WIDENING THE CAVE"
+    },
+    {
+     "text": "About two hundred rescuers from nine countries join in.",
+     "spoken": "About two hundred rescuers, from nine countries, join in.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "map",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "They work twenty-hour shifts and sleep on the wet rock.",
+     "spoken": "They work twenty-hour shifts... and sleep on the wet rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "rain",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "A week after he fell ill, the haul begins.",
+     "spoken": "A week after he fell ill... the haul begins.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "raft",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 8,
+      "unit": "",
+      "sub": "the stretcher haul begins"
+     }
+    },
+    {
+     "text": "Then, on the way up, Mark starts to get worse.",
+     "spoken": "Then, on the way up... Mark starts to get worse.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DAY",
+      "value": 8,
+      "unit": "",
+      "sub": "his condition falters"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "Too weak for a second transfusion, Mark has to crawl the tightest squeezes himself, then ninety people haul him up for two days until he reaches the night air.",
+   "titles": [
+    "Mark Dickey's Terrifying Climb Out of a 3,400-Foot Cave (Part 3)",
+    "Ninety People Carried Him Out of the Cave (Part 3)",
+    "11 Days Underground, and He Wants to Go Back (Part 3)"
+   ],
+   "description": "Mark Dickey was on a stretcher deep in Turkey's Morca Cave, getting weaker, and a second transfusion was impossible in the narrow passages. He later said he was pretty close to fading. The tightest squeezes would take too long to widen, so doctors agreed he would have to crawl through them himself. Then teams hauled him up shaft after shaft, resting at camps along the way, and ninety people moved him for over two days. At 12:37 in the morning he came out into the night air, after about eleven days underground. He says his fiancée Jessica saved his life, and that he will keep caving.\n\nPart 3 of 3 in the story. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "caving",
+    "caverescue",
+    "trapped",
+    "underground",
+    "turkey",
+    "cave",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "He's on a stretcher, getting weaker, still deep in the rock.",
+     "spoken": "He's on a stretcher... getting weaker, still deep in the rock.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "raft",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 3400,
+      "unit": "FT",
+      "sub": "the haul starts 1,040 m down"
+     }
+    },
+    {
+     "text": "A second transfusion is impossible in a passage this narrow.",
+     "spoken": "A second transfusion, is impossible, in a passage this narrow.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "tag": "NO SECOND TRANSFUSION"
+    },
+    {
+     "text": "He later said he was \"pretty close to fading.\"",
+     "spoken": "He later said, he was... pretty close to fading.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The tightest squeezes would take too long to widen.",
+     "spoken": "The tightest squeezes, would take too long to widen.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "So the doctors make a call.",
+     "spoken": "So the doctors, make a call.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The patient has to crawl through them himself.",
+     "spoken": "The patient... has to crawl through them, himself.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "A man who's been bleeding for days squeezes through the rock on his own.",
+     "spoken": "A man who's been bleeding for days... squeezes through the rock, on his own.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "Then it's back on the stretcher, hauled up shaft after shaft on ropes.",
+     "spoken": "Then it's back on the stretcher... hauled up shaft after shaft, on ropes.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 2300,
+      "unit": "FT",
+      "sub": "camp at 700 m"
+     }
+    },
+    {
+     "text": "He rests at camps along the way, a doctor always beside him.",
+     "spoken": "He rests at camps along the way... a doctor always beside him.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "raft",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 590,
+      "unit": "FT",
+      "sub": "camp at 180 m"
+     }
+    },
+    {
+     "text": "Ninety people pass him upward for over two days.",
+     "spoken": "Ninety people pass him upward... for over two days.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 330,
+      "unit": "FT",
+      "sub": "100 m to go"
+     }
+    },
+    {
+     "text": "At twelve thirty-seven in the morning, he comes out into the night air.",
+     "spoken": "At twelve thirty-seven in the morning... he comes out, into the night air.",
+     "reveal": true,
+     "scene": {
+      "setting": "mountain",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "wide",
+      "stamp": "MORCA CAVE, 12:37 AM"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "out of the cave"
+     },
+     "tag": "OUT ALIVE"
+    },
+    {
+     "text": "He had been underground for about eleven days.",
+     "spoken": "He had been underground, for about eleven days.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He says Jessica, the fiancée who climbed for help, saved his life.",
+     "spoken": "He says Jessica... the fiancée who climbed for help, saved his life.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "two_figures",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "And the rescuer who had to be rescued?",
+     "spoken": "And the rescuer... who had to be rescued?",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "He says he's going back down.",
+     "spoken": "He says... he's going back down.",
+     "reveal": true,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "cave",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    }
+   ]
+  }
+ ]
+}
