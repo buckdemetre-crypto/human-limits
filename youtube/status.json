@@ -97,33 +97,38 @@
   {
    "t": 1798702365112,
    "text": "New batch: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798788010024,
+   "text": "New batch: Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2026-12-31T07:32:45Z",
+ "updatedAt": "2027-01-01T07:20:10Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Dec 31): Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997).",
+  "Latest batch (Jan 1): Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Dec 31",
-  "desc": "Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2026-12-31",
+  "status": "Jan 1",
+  "desc": "Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2027-01-01",
   "details": [
-   "Part 1: A solo round-the-world sailor's keel snaps in a Southern Ocean storm, the boat flips, and he's left in the dark in an air pocket with one chocolate bar as the water rises.",
-   "Part 2: His beacons go off and a plane finds the hull but no sign of life, so a navy frigate sets out on a 1,400-mile run while he ties himself into a net in the dark and runs out of water.",
-   "Part 3: The frigate reaches the silent hull, sailors bang on it, and Bullimore has to leave his air pocket and dive under the boat to reach them.",
-   "Check: Most sources say four days in the hull; Yachting Monthly and an Irish Times feature say five. The script says four days.",
-   "Check: Distance: Wikipedia and the navy paper say about 2,500 km off the Australian coast; the RAN Semaphore says about 1,400 nautical miles south-south-west of Perth. The script says about 1,500 miles and 1,400 nautical miles.",
-   "Check: The net tied in place, tying himself in, hearing a plane, and the water running out after three days come from one translated first-person account (El Dia). SBS confirms the makeshift hammock and rising water.",
+   "Part 1: An American cave rescuer starts bleeding inside 3,400 ft down in Turkey's Morca Cave, and his fiancée has to leave him to climb out for help.",
+   "Part 2: A doctor climbs down seven hours to give Mark blood deep underground, and about 200 rescuers from nine countries prepare to haul him out, until he starts to get worse.",
+   "Part 3: Too weak for a second transfusion, Mark has to crawl the tightest squeezes himself, then ninety people haul him up for two days until he reaches the night air.",
+   "Check: Date he fell ill: AP, NPR and CBS say September 2, 2023; ABC and Outside say August 31 (with the alert on September 2). The script gives no exact date.",
+   "Check: Blood given: National Geographic says four units of blood and plasma; AP (via KSL) says 4 liters of blood. The script says four units of blood and plasma.",
+   "Check: Rescuers: AP/NPR say about 190 from several countries (ECRA says seven countries); National Geographic says about 200 from nine. The script says about two hundred from nine countries.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.87)): \"He's about fifteen hundred miles from Australia, deep in the\"",
-   "Voice note: Part 1, beat 5 never got a clean take (words off (0.82)): \"Winds are gusting to a hundred miles an hour.\"",
-   "Voice note: Part 1, beat 7 never got a clean take (rushed): \"He said it went \"like breaking a matchstick.\" In seconds, th\""
+   "Voice note: Part 1, beat 1 never got a clean take (words off (0.78)): \"He started vomiting blood, three thousand four hundred feet \"",
+   "Voice note: Part 1, beat 4 never got a clean take (words off (0.75)): \"In twenty twenty-three, he was mapping Morca Cave, in Turkey\"",
+   "Voice note: Part 1, beat 8 never got a clean take (words off (0.84)): \"The cave is thirty-nine degrees, wet, and pitch dark.\""
   ]
  },
  "story_log": [
+  "Jan 1: Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023)",
   "Dec 31: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997)",
   "Dec 30: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)",
   "Dec 29: Xisco Gràcia, 60 hours alone in an air pocket inside Mallorca's flooded Sa Piqueta cave (2017)",
@@ -156,19 +161,19 @@
  ],
  "next": [
   {
-   "t": 1798770600000,
+   "t": 1798857000000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798774200000,
+   "t": 1798860600000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798777800000,
+   "t": 1798864200000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798784220000,
+   "t": 1798870620000,
    "text": "Next nightly batch"
   }
  ]

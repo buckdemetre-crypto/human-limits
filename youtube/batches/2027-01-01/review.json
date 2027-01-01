@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-01",
+ "story": "Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023)",
+ "made": "2027-01-01T07:19:47+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Tonight's experiment: every first title uses the hero's name in the 'Name's Terrifying ...' pattern ('Mark Dickey's Terrifying Bleed, 3,400 Feet Inside a Cave'), copied from the fastest-growing Shorts on the viral list (eXtreme's 'Chloé Graftiaux's Terrifying Last Descent', 11,000 views a day).",
+  "Back to a caving story after last night's wreck (topic mix), new sub-type: a caver struck by illness deep underground and hauled out, with one hero, an ironic hook (the rescuer who needs rescue) and the clock (bleeding, 3,400 ft, 15 hours to climb) in the first eight beats.",
+  "Rushed lines came back on four of the last five nights, so beats are kept to one short sentence where possible (14, 16 and 16 beats), with commas or '...' in every spoken line; parts held at about 140 to 150 words so Part 3 stays under 60 seconds; only Morca is respelled ('Morka')."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "Mark Dickey's Terrifying Bleed, 3,400 Feet Inside a Cave (Part 1)",
+   "words": 152,
+   "beats": 17,
+   "hook": "He started vomiting blood, three thousand four hundred feet underground.",
+   "last_line": "Down below, Mark keeps bleeding.",
+   "hook_words": 10,
+   "hud_beats": 7,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 0,
+    "words_off": 4,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 63.6
+  },
+  {
+   "part": 2,
+   "title": "Mark Dickey's Terrifying Transfusion 3,400 Feet Underground (Part 2)",
+   "words": 138,
+   "beats": 16,
+   "hook": "A cave rescuer, bleeding, three thousand four hundred feet down.",
+   "last_line": "Then, on the way up, Mark starts to get worse.",
+   "hook_words": 10,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 1,
+    "words_off": 4,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 58.7
+  },
+  {
+   "part": 3,
+   "title": "Mark Dickey's Terrifying Climb Out of a 3,400-Foot Cave (Part 3)",
+   "words": 152,
+   "beats": 16,
+   "hook": "He's on a stretcher, getting weaker, still deep in the rock.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 11,
+   "hud_beats": 5,
+   "tags": 2,
+   "art": {},
+   "voice": {
+    "problems": 4,
+    "rushed": 1,
+    "words_off": 3,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 58.7
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1 ran 64 seconds (aim for 55 to 60).",
+  "Part 2: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 3: 1 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats."
+ ],
+ "good": []
+}

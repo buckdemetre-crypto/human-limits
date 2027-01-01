@@ -1,16 +1,15 @@
 # Lessons from past nights
 
 Written by youtube/pipeline/lessons.py. Do not edit by hand; it is rebuilt every night. The nightly story task reads this before writing, and keeps its own notes in youtube/lessons_notes.md.
-Updated 2027-01-01 05:44 UTC. Views last fetched: 2026-12-29T07:56+00:00.
+Updated 2027-01-01 07:20 UTC. Views last fetched: 2026-12-29T07:56+00:00.
 
 ## Last night's production check
 
-2026-12-31: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997)
-- Part 1: 3 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 2: 2 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- Part 2: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in "spoken" (the checker can be wrong, so only if it keeps happening).
-- Part 3: 4 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
-- That night tried: Tonight's experiment: every first title leads with the day count again ('4 Days Trapped Upside Down Inside His Own Boat'), a second test of Dec 27's day-count titles, the only change that has scored better so far.; Non-cave night after seven underground nights out of eight, picking the closest relative that does well: a man trapped in a wreck in deep water, with one hero like Pisces III and Perseus; the turning point is knocking on the hull, borrowed from the fastest-growing niche Short on the list ('The Secret Submarine Knock Code for SOS').; Commas or '...' in every spoken line and no phonetic spellings needed, because rushed lines came back last night (5 in Part 3 at 16 beats); parts held at 13 to 15 beats and about 145 to 155 words.
+2027-01-01: Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023)
+- Part 1 ran 64 seconds (aim for 55 to 60).
+- Part 2: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- Part 3: 1 beat(s) sounded rushed. Add commas or "..." in "spoken", or split long beats.
+- That night tried: Tonight's experiment: every first title uses the hero's name in the 'Name's Terrifying ...' pattern ('Mark Dickey's Terrifying Bleed, 3,400 Feet Inside a Cave'), copied from the fastest-growing Shorts on the viral list (eXtreme's 'Chloé Graftiaux's Terrifying Last Descent', 11,000 views a day).; Back to a caving story after last night's wreck (topic mix), new sub-type: a caver struck by illness deep underground and hauled out, with one hero, an ironic hook (the rescuer who needs rescue) and the clock (bleeding, 3,400 ft, 15 hours to climb) in the first eight beats.; Rushed lines came back on four of the last five nights, so beats are kept to one short sentence where possible (14, 16 and 16 beats), with commas or '...' in every spoken line; parts held at about 140 to 150 words so Part 3 stays under 60 seconds; only Morca is respelled ('Morka').
 
 ## How each night did on YouTube
 
@@ -18,6 +17,7 @@ Views are public counts from the channel feed. Young videos have had less time, 
 
 | Night | Story | Part 1 | Part 2 | Part 3 | Tried that night |
 |---|---|---|---|---|---|
+| 2027-01-01 | Mark Dickey, the cave rescuer who had to be rescued from 3,4 | – | – | – | Tonight's experiment: every first title uses the hero's name in the 'Name's Terrifying ...' pattern ('Mark Dickey's Terrifying Bleed, 3,400  |
 | 2026-12-31 | Tony Bullimore, four days in an air pocket inside his capsiz | – | – | – | Tonight's experiment: every first title leads with the day count again ('4 Days Trapped Upside Down Inside His Own Boat'), a second test of  |
 | 2026-12-30 | Maurice Ruddick, the Singing Miner, trapped eight and a half | – | – | – | Tonight's experiment: every first title leads with the hero's odd trait (he kept singing) instead of a day or hour count.; Mine collapse aft |
 | 2026-12-29 | Xisco Gràcia, 60 hours alone in an air pocket inside Mallorc | – | – | – | Tonight's experiment: every first title leads with the hour count ('60 Hours...'), retesting the one change that has won so far (Dec 27's da |
@@ -27,7 +27,6 @@ Views are public counts from the channel feed. Young videos have had less time, 
 | 2026-12-25 | Emily Davis Mobley, broken leg 1,000 ft down in Lechuguilla  | 90 (6d) | 15 (6d) | 19 (6d) | Tonight's experiment: every first title uses the 'The Woman Who...' person pattern, copied from the 16M-view 'The Teen who Survived a Plane  |
 | 2026-12-24 | Sago Mine disaster, twelve miners announced alive when only  | 8 (7d) | 5 (7d) | 10 (7d) | Every part cut to about 122 to 134 words in 12 or 13 beats, because the British narrator ran 70 to 74 seconds at 154 words last night and 57 |
 | 2026-12-23 | Plura cave, two Finnish divers lost 360 ft under the ice in  | 73 (8d) | 25 (8d) | 13 (8d) | Cave dive tonight after last night's mine collapse, since the user wants more caving and the viral list is full of cave diving tragedies (Nu |
-| 2026-12-22 | Beaconsfield mine collapse, two miners trapped 925 m down fo | 3 (9d) | 2 (9d) | 18 (9d) | Mine collapse instead of a cave, because last night was a trapped caver and the topic mix asks for a different underground sub-type each nig |
 
 ## What worked and what didn't
 
@@ -51,7 +50,6 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 
 | Night | Change tested | Part 1 at ~1 day | Before (avg) | Result |
 |---|---|---|---|---|
-| 2026-12-22 | Part 1 hook leads with a strange human object (one muesli bar shared by two men) instead of a bare depth or death count. | – | 222 | waiting |
 | 2026-12-23 | First titles on all three parts use the viral 'The Plura Cave Tragedy' naming pattern (place name plus 'Cave Tragedy') i | – | 222 | waiting |
 | 2026-12-24 | All three parts kept short, about 122 to 134 words, aiming for 50 to 58 seconds instead of 60 to 74. | 7 | 222 | worse |
 | 2026-12-25 | First titles on all three parts use the 'The Woman Who...' person pattern instead of a count or place headline. | – | 87 | waiting |
@@ -61,6 +59,7 @@ Score: part 1 views about one day after posting, against the average of the 3 ni
 | 2026-12-29 | Every first title leads with the hour count ('60 Hours Alone in an Air Pocket Inside a Flooded Cave'). | – | 83 | waiting |
 | 2026-12-30 | Every first title leads with the hero's odd trait ('Buried Alive With No Water, He Kept Singing') instead of a number. | – | 83 | waiting |
 | 2026-12-31 | Every first title leads with the day count ('4 Days ...') instead of a person pattern, place name or odd trait. | – | 83 | waiting |
+| 2027-01-01 | Every first title uses the hero's name in the 'Name's Terrifying ...' pattern instead of a day count, a person pattern o | – | 83 | waiting |
 
 ## Going viral in this niche right now
 
@@ -94,8 +93,8 @@ Biggest long videos (good for story ideas and title patterns):
 
 ## Problems that keep coming back
 
-- Rushed voice: 4 of the last 5 nights
-- Voice words off on lines without numbers: 5 of the last 5 nights
+- Rushed voice: 5 of the last 5 nights
+- Voice words off on lines without numbers: 4 of the last 5 nights
 
 Note: the voice checker often marks lines with spelled-out numbers as "words off" when they sound fine. Those are left out of the counts above.
 
