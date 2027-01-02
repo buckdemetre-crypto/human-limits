@@ -84,3 +84,8 @@ crossed out with a short reason, never silently deleted.
 - Experiment: every first title uses the hero's name in the "Name's Terrifying ..." pattern ("Mark Dickey's Terrifying Bleed, 3,400 Feet Inside a Cave"), copied from the fastest-growing niche Shorts (eXtreme's "Chloé Graftiaux's Terrifying Last Descent", 11,134 views a day). Score by Part 1 views vs Dec 29, 30, 31.
 - Also: back to caving after last night's wreck, new sub-type (illness deep underground, stretcher haul); ironic hook (the rescuer who needs rescue) and the clock (bleeding, 3,400 ft, 15-hour climb) by beat 9; beats cut to one short sentence where possible (17/16/16 beats, 152/138/152 words) to fight rushed lines; only "Morka" respelled.
 - Next night: check whether one-sentence beats cut the rushed count and Part 1 stays under 60 s at 17 beats; pick deep water, a sub or a mine next, not another stricken caver.
+
+## 2027-01-02 (USS S-5, the sunken sub her crew stood on its nose and cut their way out of, 1920)
+- Experiment: Part 1's first title reuses our own top-three pattern from HMS Perseus ("61 Men Sank in This Submarine. Only One Came Up", 1,033 views): "38 Men Sank in This Submarine. So They Stood It on Its Nose". Score by Part 1 views vs Dec 30, 31, Jan 1.
+- Also: sunken sub after last night's stricken caver (non-cave night; closest relative to Pisces III / Perseus), one hero (Cooke), every-man-lives ending; parts 154/150/155 words in 15-16 short beats with commas or "..." in every spoken line; only "Go-thuls" respelled; tags trimmed to 3 per part.
+- Next night: check Part 1 runs under 60 s at 154 words / 15 beats and whether rushed lines drop; go back underground (a cave dive, tight-space or long-stay story, not a sub or a stricken caver).

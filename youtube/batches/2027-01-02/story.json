@@ -1,0 +1,839 @@
+{
+ "story": "USS S-5, the sunken sub her crew stood on its nose, then cut their way out of the tail (1920)",
+ "summary": "A new Navy submarine floods on a practice dive and sinks 194 feet; her captain blows the stern tanks so the tail sticks out of the sea, and 38 men hand-cut a hole in the hull until a passing freighter with no radio, and then a liner's engineer, get them all out alive.",
+ "date": "2027-01-02",
+ "pick_scores": [
+  {
+   "story": "USS S-5, sub stuck nose-down with its tail out of the sea, crew cut a hole and waved a shirt at a passing ship (1920)",
+   "scores": [
+    4,
+    5,
+    4,
+    5,
+    5
+   ],
+   "total": 23
+  },
+  {
+   "story": "Moose River gold mine, Dr David Robertson and Alfred Scadding trapped 10 days while the first 24-hour live radio broadcast ran above them (1936)",
+   "scores": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "total": 20
+  },
+  {
+   "story": "Michel Siffre, two months alone in the Scarasson glacier cave with no clock, came out thinking it was a month earlier (1962)",
+   "scores": [
+    5,
+    5,
+    3,
+    5,
+    3
+   ],
+   "total": 21
+  },
+  {
+   "story": "John Jones, Nutty Putty Cave (2009), huge on the viral list but no survival arc",
+   "scores": [
+    5,
+    3,
+    4,
+    2,
+    1
+   ],
+   "total": 15
+  }
+ ],
+ "lessons_applied": [
+  "Tonight's experiment: Part 1's first title copies our own top-three title pattern ('61 Men Sank in This Submarine. Only One Came Up', 1,033 views): '38 Men Sank in This Submarine. So They Stood It on Its Nose', and Parts 2 and 3 keep the '38 Men...' number lead.",
+  "Non-cave night after a stricken caver: a sunken sub, the closest relative to the channel's most watched nights (Pisces III, HMS Perseus), with one hero (Cooke) and a new ending type (every man lives).",
+  "Part 1 ran 64 seconds at 152 words last night, and rushed lines came back again, so parts are 150 to 154 words in 15 to 16 short beats, with commas or '...' in every spoken line and only one name respelled ('Go-thuls')."
+ ],
+ "experiment": {
+  "change": "Part 1's first title reuses our own best title pattern, 'N Men Sank in This Submarine. <twist>' ('38 Men Sank in This Submarine. So They Stood It on Its Nose'), instead of a day count, hero's name or odd-trait lead.",
+  "why": "HMS Perseus's '61 Men Sank in This Submarine. Only One Came Up' is one of the channel's three most watched parts (1,033 views); last night tested the 'Name's Terrifying' pattern, so this is not a back-to-back retest, and it has never been tested on its own."
+ },
+ "sources": [
+  "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/s-5.html",
+  "https://oceanexplorer.noaa.gov/projects/01s5/history/history.html",
+  "https://ussnautilus.org/the-loss-of-uss-s-5-ss-110-part-i/",
+  "https://ussnautilus.org/the-loss-of-uss-s-5-ss-110-part-ii/",
+  "https://en.wikipedia.org/wiki/USS_S-5",
+  "https://www.wearethemighty.com/history/how-these-navy-submariners-worked-to-save-themselves-after-their-sub-sank/",
+  "https://encyclopediaofarkansas.net/entries/charles-maynard-savvy-cooke-jr-2545/",
+  "https://paperspast.natlib.govt.nz/newspapers/NZTIM19200907.2.50"
+ ],
+ "check": [
+  "Depth: Navy DANFS and Wikipedia say about 194 ft; NOAA and We Are The Mighty say 180 ft; the Submarine Force Museum says nearly 200 ft. The script says 194.",
+  "Crew: We Are The Mighty says 38 (Wikipedia's standard complement is 4 officers and 34 men); the Submarine Force Museum says a 40-man crew. The script says 38.",
+  "Hole size after the crew's cutting: DANFS/Wikipedia say 3 inches across after 36 hours; the Submarine Force Museum says about 6 by 8 inches after 24 hours. The script says 'a few inches wide'.",
+  "Cooke's reply: Submarine Force Museum gives 'Hell by compass'; We Are The Mighty gives 'To hell, by compass!'.",
+  "Timing of the Alanthus sighting: a 1920 wire report says about 25 hours after the accident (the next afternoon); HUD uses 25 hours.",
+  "The sub sank for good when the battleship Ohio's towline parted (DANFS, Submarine Force Museum); NOAA describes it as raised and sinking again off Cape May."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "summary": "A new Navy sub floods on a practice dive and hits the bottom 194 feet down; her captain stands it on its nose, but the only hatch is underwater.",
+   "titles": [
+    "38 Men Sank in This Submarine. So They Stood It on Its Nose (Part 1)",
+    "A Jammed Valve Sent Their Sub 194 Feet Down in 4 Minutes (Part 1)",
+    "The Sub That Ended Up With Its Tail Out of the Sea (Part 1)"
+   ],
+   "description": "In September 1920, the brand-new Navy submarine S-5 was on trials off the New Jersey coast when her captain, Charles Cooke, ordered a practice crash dive. The main air valve jammed open and the sea poured in. In about four minutes the sub hit the bottom, 194 feet down, with 38 men inside. The pumps failed and chlorine gas began to form. So Cooke blew his air into the stern tanks and stood the sub on its nose, with seventeen feet of tail in the open air. But the only hatch was still underwater. How do you get out through solid steel?\n\nPart 1 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "navy",
+    "history",
+    "trapped",
+    "ocean",
+    "ussS5",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Their submarine sank. So they stood it on its nose.",
+     "spoken": "Their submarine sank. So... they stood it on its nose.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Charles Cooke had been captain of the S-5 for just four months.",
+     "spoken": "Charles Cooke had been captain of the S 5... for just four months.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium",
+      "stamp": "USS S-5"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 194,
+      "unit": "FT",
+      "sub": "captain since May 1920"
+     }
+    },
+    {
+     "text": "Now she's on the sea floor, one hundred ninety-four feet down, with thirty-eight men.",
+     "spoken": "Now she's on the sea floor, one hundred ninety-four feet down... with thirty-eight men.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 194,
+      "unit": "FT",
+      "sub": "38 men inside"
+     },
+     "tag": "38 MEN TRAPPED"
+    },
+    {
+     "text": "No way to call for help. And the air is going bad.",
+     "spoken": "No way to call for help. And the air... is going bad.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 194,
+      "unit": "FT",
+      "sub": "no way to signal"
+     }
+    },
+    {
+     "text": "It began with a practice dive, in September, nineteen twenty.",
+     "spoken": "It began with a practice dive... in September, nineteen twenty.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "OFF NEW JERSEY, 1920"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 0,
+      "unit": "FT",
+      "sub": "crash dive, about 1 p.m."
+     }
+    },
+    {
+     "text": "But the main air valve was still open.",
+     "spoken": "But... the main air valve was still open.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The man on the lever was distracted. He yanked it. It jammed.",
+     "spoken": "The man on the lever was distracted. He yanked it... It jammed.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The sea roared in. In four minutes, they hit the bottom.",
+     "spoken": "The sea roared in. In four minutes... they hit the bottom.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "boat",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 194,
+      "unit": "FT",
+      "sub": "bottom in 4 minutes"
+     }
+    },
+    {
+     "text": "The pumps failed.",
+     "spoken": "The pumps... failed.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "gauge",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "So Cooke blew his air into the back tanks.",
+     "spoken": "So Cooke blew his air... into the back tanks.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "cross_section",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 194,
+      "unit": "FT",
+      "sub": "bow stuck in the mud"
+     }
+    },
+    {
+     "text": "The stern shot up. The sub tipped to sixty degrees.",
+     "spoken": "The stern shot up. The sub tipped, to sixty degrees.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "bubbles",
+      "subject": "boat",
+      "shot": "wide"
+     },
+     "tag": "60 DEGREES"
+    },
+    {
+     "text": "Men, tools and water tumbled down.",
+     "spoken": "Men, tools, and water... tumbled down.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Seawater hit the batteries. Chlorine gas. They slammed a door on it.",
+     "spoken": "Seawater hit the batteries... Chlorine gas. They slammed a door on it.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "tag": "CHLORINE GAS"
+    },
+    {
+     "text": "The tail now stood seventeen feet out of the water.",
+     "spoken": "The tail now stood, seventeen feet out of the water.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "DEPTH",
+      "value": 194,
+      "unit": "FT",
+      "sub": "stern 17 ft above the sea"
+     }
+    },
+    {
+     "text": "But the nearest hatch was thirty feet underwater. Between them and the sky: solid steel.",
+     "spoken": "But the nearest hatch, was thirty feet underwater. Between them and the sky... solid steel.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "summary": "With hand tools and foul air the crew cuts for a day and waves an undershirt out of a tiny hole, and a small freighter turns toward them, but it has no radio.",
+   "titles": [
+    "38 Men Cut Through Their Sunken Sub by Hand (Part 2)",
+    "They Waved a Shirt Out of a Sunken Submarine. Then a Ship Came (Part 2)",
+    "Trapped in a Sub Standing on Its Nose, They Started Cutting (Part 2)"
+   ],
+   "description": "The S-5 was stuck with her nose in the sea floor and her tail out of the water, and 38 men were sealed inside. The steel was three quarters of an inch thick, and they had only hand tools, almost no fresh water and foul air. Men cut in turns until some passed out. By the next afternoon they had a hole a few inches wide and pushed out a pipe with a white undershirt tied on. A small wooden freighter, the Alanthus, saw it and came alongside. But she had no way to call for help, and the hole was still too small. Who else would find them?\n\nPart 2 of 3 in the story. Follow Human Limits for the rest.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "navy",
+    "history",
+    "trapped",
+    "ocean",
+    "ussS5",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Thirty-eight men, sealed in a sub standing on its nose.",
+     "spoken": "Thirty-eight men, sealed in a sub... standing on its nose.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 7,
+      "unit": "HOURS",
+      "sub": "since the 1 p.m. dive"
+     }
+    },
+    {
+     "text": "Just past the steel is open air. So they start cutting.",
+     "spoken": "Just past the steel, is open air. So... they start cutting.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "rope_hands",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "The steel is three quarters of an inch thick. They have hand tools.",
+     "spoken": "The steel is three quarters of an inch thick. They have... hand tools.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 7,
+      "unit": "HOURS",
+      "sub": "3/4-inch steel hull"
+     },
+     "tag": "HAND TOOLS ONLY"
+    },
+    {
+     "text": "Cooke guesses it will take three days.",
+     "spoken": "Cooke guesses... it will take three days.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "calendar",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 7,
+      "unit": "HOURS",
+      "sub": "cutting starts, 8 p.m."
+     }
+    },
+    {
+     "text": "There's almost no fresh water. The air is foul.",
+     "spoken": "There's almost no fresh water. The air... is foul.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "lamp_face",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "A man can cut for a couple of minutes. Then he's spent.",
+     "spoken": "A man can cut for a couple of minutes. Then... he's spent.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Some of them pass out.",
+     "spoken": "Some of them... pass out.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "close"
+     }
+    },
+    {
+     "text": "By the next afternoon, the hole is just a few inches wide.",
+     "spoken": "By the next afternoon... the hole is just a few inches wide.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "gauge",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 25,
+      "unit": "HOURS",
+      "sub": "a hole a few inches wide"
+     }
+    },
+    {
+     "text": "They push out a pipe with a white undershirt tied on.",
+     "spoken": "They push out a pipe... with a white undershirt tied on.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "Then, a ship.",
+     "spoken": "Then... a ship.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "wide"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 25,
+      "unit": "HOURS",
+      "sub": "a ship on the horizon"
+     }
+    },
+    {
+     "text": "A small wooden freighter, the Alanthus, turns toward them.",
+     "spoken": "A small wooden freighter, the Alanthus... turns toward them.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "SS ALANTHUS"
+     }
+    },
+    {
+     "text": "Her captain rows over and shouts, what ship?",
+     "spoken": "Her captain rows over, and shouts... what ship?",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "raft",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "S-5, Cooke answers. Where bound? \"Hell by compass.\"",
+     "spoken": "S 5, Cooke answers. Where bound? ... Hell, by compass.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "tag": "\"HELL BY COMPASS\""
+    },
+    {
+     "text": "The freighter pumps fresh air in through a hose.",
+     "spoken": "The freighter pumps fresh air in... through a hose.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "But the Alanthus has left her radio operator on shore. Nobody else knows.",
+     "spoken": "But the Alanthus, has left her radio operator on shore. Nobody else knows.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "radio",
+      "shot": "close"
+     },
+     "tag": "NO RADIO"
+    },
+    {
+     "text": "And the hole is still too small for a man.",
+     "spoken": "And the hole... is still too small, for a man.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "summary": "A passing liner radios the Navy and its chief engineer drills and hammers a two-foot hole, and all 38 men climb out alive after more than 36 hours.",
+   "titles": [
+    "38 Men Sank in This Submarine. Then a Stranger Cut Them Out (Part 3)",
+    "He Drilled Through a Sunken Sub's Tail to Free 38 Men (Part 3)",
+    "More Than 36 Hours Inside a Sunken Sub. Not One Man Died (Part 3)"
+   ],
+   "description": "On the evening of September 2, 1920, the freighter Alanthus flagged down the liner General Goethals, which radioed the Navy. Her chief engineer, William Grace, climbed onto the S-5's tail and drilled a ring of holes from about seven p.m. At midnight he broke out a piece of hull about two feet wide with a sledgehammer. The first sailor climbed out at 1:25 a.m., and Captain Charles Cooke came out last at 2:45. After more than 36 hours, all 38 men were alive. The S-5 sank for good when a towline snapped, Cooke went on to become an admiral, and the steel Grace cut out is on display at the Navy Museum in Washington.\n\nPart 3 of 3 in the story. Follow Human Limits for more true stories.",
+   "hashtags": [
+    "survival",
+    "humanlimits",
+    "truestory",
+    "submarine",
+    "navy",
+    "history",
+    "trapped",
+    "ocean",
+    "ussS5",
+    "shorts"
+   ],
+   "beats": [
+    {
+     "text": "Fresh air through a hose. But no radio, and no way out.",
+     "spoken": "Fresh air through a hose. But no radio... and no way out.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "That evening, a passenger liner, the General Goethals, steams past.",
+     "spoken": "That evening, a passenger liner, the General Go-thuls... steams past.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "dusk",
+      "weather": "clear",
+      "subject": "boat",
+      "shot": "wide",
+      "stamp": "SS GENERAL GOETHALS"
+     }
+    },
+    {
+     "text": "The freighter flags her down. At last, a radio message reaches the Navy.",
+     "spoken": "The freighter flags her down. At last... a radio message reaches the Navy.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "radio",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 30,
+      "unit": "HOURS",
+      "sub": "the Navy is told"
+     },
+     "tag": "NAVY ALERTED"
+    },
+    {
+     "text": "Her chief engineer, William Grace, climbs onto the tail with a hand drill.",
+     "spoken": "Her chief engineer, William Grace... climbs onto the tail, with a hand drill.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "From seven p.m., he drills hole after hole in a circle.",
+     "spoken": "From seven p m... he drills hole after hole, in a circle.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "rope_hands",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 30,
+      "unit": "HOURS",
+      "sub": "drilling starts, 7 p.m."
+     }
+    },
+    {
+     "text": "At midnight, he swings a sledgehammer.",
+     "spoken": "At midnight... he swings a sledgehammer.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 35,
+      "unit": "HOURS",
+      "sub": "midnight"
+     }
+    },
+    {
+     "text": "A piece of hull two feet wide breaks loose.",
+     "spoken": "A piece of hull, two feet wide... breaks loose.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "cross_section",
+      "shot": "close"
+     },
+     "tag": "2-FOOT HOLE"
+    },
+    {
+     "text": "At one twenty-five in the morning, the first sailor climbs out.",
+     "spoken": "At one twenty-five in the morning... the first sailor climbs out.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 36,
+      "unit": "HOURS",
+      "sub": "first man out, 1:25 a.m."
+     }
+    },
+    {
+     "text": "One by one, they climb into the night air.",
+     "spoken": "One by one... they climb into the night air.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "group",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Cooke comes out last, at two forty-five.",
+     "spoken": "Cooke comes out last... at two forty-five.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "figure",
+      "shot": "close"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 37,
+      "unit": "HOURS",
+      "sub": "captain out last, 2:45 a.m."
+     }
+    },
+    {
+     "text": "More than thirty-six hours trapped. Not one man died.",
+     "spoken": "More than thirty-six hours trapped. Not one man... died.",
+     "reveal": true,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "calendar",
+      "shot": "medium"
+     },
+     "hud": {
+      "label": "TRAPPED",
+      "value": 37,
+      "unit": "HOURS",
+      "sub": "all 38 alive"
+     },
+     "tag": "ALL 38 ALIVE"
+    },
+    {
+     "text": "Then a towline snapped, and the S-5 sank again, for good.",
+     "spoken": "Then a towline snapped... and the S 5 sank again, for good.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "bubbles",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    },
+    {
+     "text": "Walking off in Philadelphia, some of the crew sang How Dry I Am.",
+     "spoken": "Walking off in Philadelphia, some of the crew sang... How Dry I Am.",
+     "reveal": false,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "group",
+      "shot": "medium",
+      "stamp": "PHILADELPHIA"
+     }
+    },
+    {
+     "text": "Cooke went on to become an admiral.",
+     "spoken": "Cooke went on, to become an admiral.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "day",
+      "weather": "clear",
+      "subject": "figure",
+      "shot": "medium"
+     }
+    },
+    {
+     "text": "And the steel Grace cut out is on display in Washington.",
+     "spoken": "And the steel Grace cut out... is on display, in Washington.",
+     "reveal": true,
+     "scene": {
+      "setting": "city",
+      "time": "day",
+      "weather": "clear",
+      "subject": "cross_section",
+      "shot": "close",
+      "stamp": "NAVY MUSEUM"
+     }
+    },
+    {
+     "text": "Follow Human Limits.",
+     "spoken": "Follow Human Limits.",
+     "reveal": false,
+     "scene": {
+      "setting": "ocean",
+      "time": "night",
+      "weather": "stars",
+      "subject": "boat",
+      "shot": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
