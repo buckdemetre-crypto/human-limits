@@ -1,0 +1,84 @@
+{
+ "date": "2027-01-02",
+ "story": "USS S-5, the sunken sub her crew stood on its nose, then cut their way out of the tail (1920)",
+ "made": "2027-01-02T08:17:26+00:00",
+ "voice_engine": "Chatterbox (voice M: michael, slower)",
+ "lessons_applied": [
+  "Tonight's experiment: Part 1's first title copies our own top-three title pattern ('61 Men Sank in This Submarine. Only One Came Up', 1,033 views): '38 Men Sank in This Submarine. So They Stood It on Its Nose', and Parts 2 and 3 keep the '38 Men...' number lead.",
+  "Non-cave night after a stricken caver: a sunken sub, the closest relative to the channel's most watched nights (Pisces III, HMS Perseus), with one hero (Cooke) and a new ending type (every man lives).",
+  "Part 1 ran 64 seconds at 152 words last night, and rushed lines came back again, so parts are 150 to 154 words in 15 to 16 short beats, with commas or '...' in every spoken line and only one name respelled ('Go-thuls')."
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "title": "38 Men Sank in This Submarine. So They Stood It on Its Nose (Part 1)",
+   "words": 154,
+   "beats": 15,
+   "hook": "Their submarine sank.",
+   "last_line": "But the nearest hatch was thirty feet underwater. Between them and the sky: solid steel.",
+   "hook_words": 3,
+   "hud_beats": 7,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 5,
+    "rushed": 0,
+    "words_off": 5,
+    "words_off_with_numbers": 2
+   },
+   "seconds": 59.0
+  },
+  {
+   "part": 2,
+   "title": "38 Men Cut Through Their Sunken Sub by Hand (Part 2)",
+   "words": 150,
+   "beats": 16,
+   "hook": "Thirty-eight men, sealed in a sub standing on its nose.",
+   "last_line": "And the hole is still too small for a man.",
+   "hook_words": 10,
+   "hud_beats": 5,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 8,
+    "rushed": 3,
+    "words_off": 5,
+    "words_off_with_numbers": 1
+   },
+   "seconds": 59.0
+  },
+  {
+   "part": 3,
+   "title": "38 Men Sank in This Submarine. Then a Stranger Cut Them Out (Part 3)",
+   "words": 156,
+   "beats": 16,
+   "hook": "Fresh air through a hose.",
+   "last_line": "Follow Human Limits.",
+   "hook_words": 5,
+   "hud_beats": 6,
+   "tags": 3,
+   "art": {},
+   "voice": {
+    "problems": 7,
+    "rushed": 0,
+    "words_off": 7,
+    "words_off_with_numbers": 3
+   },
+   "seconds": 62.9
+  }
+ ],
+ "render": {
+  "log_found": true,
+  "fell_back_to_old_renderer": false,
+  "unusable_art": [],
+  "still_scenes": 0
+ },
+ "issues": [
+  "Part 1: 3 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 2: 3 beat(s) sounded rushed. Add commas or \"...\" in \"spoken\", or split long beats.",
+  "Part 2: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3: 4 beat(s) without numbers came out with words off. Spell hard names more phonetically in \"spoken\" (the checker can be wrong, so only if it keeps happening).",
+  "Part 3 ran 63 seconds (aim for 55 to 60)."
+ ],
+ "good": []
+}

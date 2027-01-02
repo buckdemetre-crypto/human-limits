@@ -101,33 +101,38 @@
   {
    "t": 1798788010024,
    "text": "New batch: Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
+  },
+  {
+   "t": 1798877866102,
+   "text": "New batch: USS S-5, the sunken sub her crew stood on its nose, then cut their way out of the tail (1920). Videos made; the uploader posts them at 9:30, 10:30 and 11:30 PM ET."
   }
  ],
  "run_link": "https://github.com/buckdemetre-crypto/human-limits/actions/workflows/human-limits.yml",
- "updatedAt": "2027-01-01T07:20:10Z",
+ "updatedAt": "2027-01-02T08:17:46Z",
  "summary": [
   "Human Limits: true survival stories in 3 one-minute Shorts, made and posted every night by GitHub.",
-  "Latest batch (Jan 1): Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023).",
+  "Latest batch (Jan 2): USS S-5, the sunken sub her crew stood on its nose, then cut their way out of the tail (1920).",
   "Handed to the uploader; posts at 9:30, 10:30 and 11:30 PM ET."
  ],
  "latest": {
-  "status": "Jan 1",
-  "desc": "Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023), 3 parts",
-  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2027-01-01",
+  "status": "Jan 2",
+  "desc": "USS S-5, the sunken sub her crew stood on its nose, then cut their way out of the tail (1920), 3 parts",
+  "link": "https://github.com/buckdemetre-crypto/human-limits/releases/tag/batch-2027-01-02",
   "details": [
-   "Part 1: An American cave rescuer starts bleeding inside 3,400 ft down in Turkey's Morca Cave, and his fiancée has to leave him to climb out for help.",
-   "Part 2: A doctor climbs down seven hours to give Mark blood deep underground, and about 200 rescuers from nine countries prepare to haul him out, until he starts to get worse.",
-   "Part 3: Too weak for a second transfusion, Mark has to crawl the tightest squeezes himself, then ninety people haul him up for two days until he reaches the night air.",
-   "Check: Date he fell ill: AP, NPR and CBS say September 2, 2023; ABC and Outside say August 31 (with the alert on September 2). The script gives no exact date.",
-   "Check: Blood given: National Geographic says four units of blood and plasma; AP (via KSL) says 4 liters of blood. The script says four units of blood and plasma.",
-   "Check: Rescuers: AP/NPR say about 190 from several countries (ECRA says seven countries); National Geographic says about 200 from nine. The script says about two hundred from nine countries.",
+   "Part 1: A new Navy sub floods on a practice dive and hits the bottom 194 feet down; her captain stands it on its nose, but the only hatch is underwater.",
+   "Part 2: With hand tools and foul air the crew cuts for a day and waves an undershirt out of a tiny hole, and a small freighter turns toward them, but it has no radio.",
+   "Part 3: A passing liner radios the Navy and its chief engineer drills and hammers a two-foot hole, and all 38 men climb out alive after more than 36 hours.",
+   "Check: Depth: Navy DANFS and Wikipedia say about 194 ft; NOAA and We Are The Mighty say 180 ft; the Submarine Force Museum says nearly 200 ft. The script says 194.",
+   "Check: Crew: We Are The Mighty says 38 (Wikipedia's standard complement is 4 officers and 34 men); the Submarine Force Museum says a 40-man crew. The script says 38.",
+   "Check: Hole size after the crew's cutting: DANFS/Wikipedia say 3 inches across after 36 hours; the Submarine Force Museum says about 6 by 8 inches after 24 hours. The script says 'a few inches wide'.",
    "Voice: Chatterbox (voice M: michael, slower)",
-   "Voice note: Part 1, beat 1 never got a clean take (words off (0.78)): \"He started vomiting blood, three thousand four hundred feet \"",
-   "Voice note: Part 1, beat 4 never got a clean take (words off (0.75)): \"In twenty twenty-three, he was mapping Morca Cave, in Turkey\"",
-   "Voice note: Part 1, beat 8 never got a clean take (words off (0.84)): \"The cave is thirty-nine degrees, wet, and pitch dark.\""
+   "Voice note: Part 1, beat 2 never got a clean take (words off (0.80)): \"Charles Cooke had been captain of the S-5 for just four mont\"",
+   "Voice note: Part 1, beat 3 never got a clean take (words off (0.59)): \"Now she's on the sea floor, one hundred ninety-four feet dow\"",
+   "Voice note: Part 1, beat 5 never got a clean take (words off (0.84)): \"It began with a practice dive, in September, nineteen twenty\""
   ]
  },
  "story_log": [
+  "Jan 2: USS S-5, the sunken sub her crew stood on its nose, then cut their way out of the tail (1920)",
   "Jan 1: Mark Dickey, the cave rescuer who had to be rescued from 3,400 ft down in Turkey's Morca Cave (2023)",
   "Dec 31: Tony Bullimore, four days in an air pocket inside his capsized yacht in the Southern Ocean (1997)",
   "Dec 30: Maurice Ruddick, the Singing Miner, trapped eight and a half days in the Springhill bump (1958)",
@@ -161,19 +166,19 @@
  ],
  "next": [
   {
-   "t": 1798857000000,
+   "t": 1798943400000,
    "text": "Part 1 posts"
   },
   {
-   "t": 1798860600000,
+   "t": 1798947000000,
    "text": "Part 2 posts"
   },
   {
-   "t": 1798864200000,
+   "t": 1798950600000,
    "text": "Part 3 posts"
   },
   {
-   "t": 1798870620000,
+   "t": 1798957020000,
    "text": "Next nightly batch"
   }
  ]
